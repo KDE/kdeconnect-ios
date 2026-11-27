@@ -30,6 +30,10 @@
 		53A92E6D27ED4F4F0085A10C /* SystemSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53A92E6C27ED4F4F0085A10C /* SystemSound.swift */; };
 		5EA4114427960C1C0044C559 /* libs.json in Resources */ = {isa = PBXBuildFile; fileRef = 5EA4114227960C1C0044C559 /* libs.json */; };
 		5EA4114627960D0B0044C559 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5EA4114527960D0B0044C559 /* Assets.xcassets */; };
+		5EC032C17047B68E8F639379 /* ShareExtensionInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EC0F05FD2EF768B96D2EBE4 /* ShareExtensionInbox.swift */; };
+		5EC037CB2CFD844AA7579ED4 /* ShareExtensionInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EC0F05FD2EF768B96D2EBE4 /* ShareExtensionInbox.swift */; };
+		5EC077833563ED29E783E08D /* KDE Connect Share Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5EC0FCBFD6D2975B6EEAB665 /* KDE Connect Share Extension.appex */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5EC0B2D9A729F4A42AEE90E3 /* ShareToDeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EC02732E4F708567C39F5A4 /* ShareToDeviceView.swift */; };
 		5EFA051C279432CA009C91D2 /* SettingsAboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EFA051B279432CA009C91D2 /* SettingsAboutView.swift */; };
 		5EFFF3082D1B6F3000A3EFCA /* InternalBattery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EFFF3032D1B6F3000A3EFCA /* InternalBattery.swift */; };
 		5EFFF3092D1B6F3000A3EFCA /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EFFF3022D1B6F3000A3EFCA /* AppDelegate.swift */; };
@@ -103,6 +107,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		5EC075644B490732D9A30D62 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A0A04424267BF38700CC21DD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5EC095CFD100029CC1F95C9B;
+			remoteInfo = "KDE Connect Share Extension";
+		};
 		A0A0443E267BF38A00CC21DD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A0A04424267BF38700CC21DD /* Project object */;
@@ -118,6 +129,20 @@
 			remoteInfo = "KDE Connect Test";
 		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		5EC03A3F933D8CAC16217A5C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				5EC077833563ED29E783E08D /* KDE Connect Share Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		1499A8D02698BF0F00FDF493 /* Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Bridging-Header.h"; sourceTree = "<group>"; };
@@ -188,6 +213,9 @@
 		53A92E6C27ED4F4F0085A10C /* SystemSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemSound.swift; sourceTree = "<group>"; };
 		5EA4114227960C1C0044C559 /* libs.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = libs.json; sourceTree = "<group>"; };
 		5EA4114527960D0B0044C559 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5EC02732E4F708567C39F5A4 /* ShareToDeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareToDeviceView.swift; sourceTree = "<group>"; };
+		5EC0F05FD2EF768B96D2EBE4 /* ShareExtensionInbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareExtensionInbox.swift; sourceTree = "<group>"; };
+		5EC0FCBFD6D2975B6EEAB665 /* KDE Connect Share Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "KDE Connect Share Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		5EFA051B279432CA009C91D2 /* SettingsAboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsAboutView.swift; sourceTree = "<group>"; };
 		5EFFF3022D1B6F3000A3EFCA /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		5EFFF3032D1B6F3000A3EFCA /* InternalBattery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternalBattery.swift; sourceTree = "<group>"; };
@@ -269,13 +297,31 @@
 		D2F7776727C99901008F20A1 /* fastlane */ = {isa = PBXFileReference; lastKnownFileType = folder; path = fastlane; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		5EC05F39E87668B6C039D677 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5EC095CFD100029CC1F95C9B /* KDE Connect Share Extension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		5E1BB96C2D1B92AC0024F3FF /* Mac */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Mac; sourceTree = "<group>"; };
 		5E6C9AB82D1B807400F48F25 /* Mac */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Mac; sourceTree = "<group>"; };
 		5E997BBF2D1B7E300052D2C9 /* Mac */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Mac; sourceTree = "<group>"; };
+		5EC01AB269652602D0432E71 /* KDE Connect Share Extension */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (5EC05F39E87668B6C039D677 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = "KDE Connect Share Extension"; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		5EC078A8A045BFF16552459B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A0A04429267BF38700CC21DD /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -403,6 +449,7 @@
 				A0A0442E267BF38700CC21DD /* KDE Connect */,
 				A0A04440267BF38A00CC21DD /* KDE Connect Tests */,
 				A0A0444B267BF38A00CC21DD /* KDE Connect UITests */,
+				5EC01AB269652602D0432E71 /* KDE Connect Share Extension */,
 				D2F7776727C99901008F20A1 /* fastlane */,
 				A0A0442D267BF38700CC21DD /* Products */,
 				D2FBA1F7277179A300EBA686 /* Frameworks */,
@@ -415,6 +462,7 @@
 				A0A0442C267BF38700CC21DD /* KDE Connect.app */,
 				A0A0443D267BF38A00CC21DD /* KDE ConnectTests.xctest */,
 				A0A04448267BF38A00CC21DD /* KDE ConnectUITests.xctest */,
+				5EC0FCBFD6D2975B6EEAB665 /* KDE Connect Share Extension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -485,6 +533,7 @@
 				53A0A1DD283ED78700C7C473 /* LocalizedStringKey+Extensions.swift */,
 				D20ABB0A29A4A04E006F277B /* FileTransferItem.swift */,
 				D27D727E29B051D8002C00B7 /* NetworkChangeMonitor.swift */,
+				5EC0F05FD2EF768B96D2EBE4 /* ShareExtensionInbox.swift */,
 				5EFFF3072D1B6F3000A3EFCA /* Mac */,
 			);
 			path = "Swift Backend";
@@ -532,6 +581,7 @@
 				A0A0445C267BF41200CC21DD /* DevicesDetailView.swift */,
 				A0B87286267F16E100F0EB72 /* DeviceDetailPluginSettingsView.swift */,
 				A0AAA99626E2D967003883A7 /* ConfigureDeviceByIPView.swift */,
+				5EC02732E4F708567C39F5A4 /* ShareToDeviceView.swift */,
 				D2423C3B29148B0200616D70 /* FileTransferStatusSection.swift */,
 			);
 			path = Devices;
@@ -690,6 +740,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		5EC095CFD100029CC1F95C9B /* KDE Connect Share Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5EC0DBCAEE212A26284ACBE7 /* Build configuration list for PBXNativeTarget "KDE Connect Share Extension" */;
+			buildPhases = (
+				5EC08712CAA22BB4ABB6F602 /* Sources */,
+				5EC078A8A045BFF16552459B /* Frameworks */,
+				5EC0B7261229FE34E92DB3C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5EC01AB269652602D0432E71 /* KDE Connect Share Extension */,
+			);
+			name = "KDE Connect Share Extension";
+			packageProductDependencies = (
+			);
+			productName = "KDE Connect Share Extension";
+			productReference = 5EC0FCBFD6D2975B6EEAB665 /* KDE Connect Share Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		A0A0442B267BF38700CC21DD /* KDE Connect */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A0A04451267BF38A00CC21DD /* Build configuration list for PBXNativeTarget "KDE Connect" */;
@@ -697,11 +769,13 @@
 				A0A04428267BF38700CC21DD /* Sources */,
 				A0A04429267BF38700CC21DD /* Frameworks */,
 				A0A0442A267BF38700CC21DD /* Resources */,
+				5EC03A3F933D8CAC16217A5C /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				D2AB56782988E4B9008A2217 /* PBXTargetDependency */,
+				5EC03462A00261A0E79E98F3 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				5E1BB96C2D1B92AC0024F3FF /* Mac */,
@@ -766,6 +840,9 @@
 				LastSwiftUpdateCheck = 1250;
 				LastUpgradeCheck = 1540;
 				TargetAttributes = {
+					5EC095CFD100029CC1F95C9B = {
+						CreatedOnToolsVersion = 16.0;
+					};
 					A0A0442B267BF38700CC21DD = {
 						CreatedOnToolsVersion = 12.5;
 						LastSwiftMigration = 1250;
@@ -823,11 +900,19 @@
 				A0A0442B267BF38700CC21DD /* KDE Connect */,
 				A0A0443C267BF38A00CC21DD /* KDE ConnectTests */,
 				A0A04447267BF38A00CC21DD /* KDE ConnectUITests */,
+				5EC095CFD100029CC1F95C9B /* KDE Connect Share Extension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		5EC0B7261229FE34E92DB3C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A0A0442A267BF38700CC21DD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -857,6 +942,14 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		5EC08712CAA22BB4ABB6F602 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5EC037CB2CFD844AA7579ED4 /* ShareExtensionInbox.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A0A04428267BF38700CC21DD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -898,6 +991,8 @@
 				A0A0445F267BF41B00CC21DD /* SettingsView.swift in Sources */,
 				D264C2DB27C8667800BD8AFB /* AppIconPicker.swift in Sources */,
 				A0A0445B267BF40400CC21DD /* DevicesView.swift in Sources */,
+				5EC032C17047B68E8F639379 /* ShareExtensionInbox.swift in Sources */,
+				5EC0B2D9A729F4A42AEE90E3 /* ShareToDeviceView.swift in Sources */,
 				A0D76FCC26E6B034009D9B03 /* RemoteInputView.swift in Sources */,
 				D2A8720E282C95D700DE980E /* DeviceDiscoveryHelp.swift in Sources */,
 				D271710929F07E51000CDB7F /* FilesHelper.swift in Sources */,
@@ -964,6 +1059,12 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		5EC03462A00261A0E79E98F3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = ios;
+			target = 5EC095CFD100029CC1F95C9B /* KDE Connect Share Extension */;
+			targetProxy = 5EC075644B490732D9A30D62 /* PBXContainerItemProxy */;
+		};
 		A0A0443F267BF38A00CC21DD /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = A0A0442B267BF38700CC21DD /* KDE Connect */;
@@ -1038,6 +1139,66 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
+		5EC04BBB149CB0D52DA1AA75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "KDE Connect Share Extension/KDE Connect Share Extension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5433B4KXM8;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "KDE Connect Share Extension/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.5.8;
+				PRODUCT_BUNDLE_IDENTIFIER = org.kde.kdeconnect.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5EC0E3A62EB04AB29026E8DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "KDE Connect Share Extension/KDE Connect Share Extension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5433B4KXM8;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "KDE Connect Share Extension/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.5.8;
+				PRODUCT_BUNDLE_IDENTIFIER = org.kde.kdeconnect.ShareExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		A0A0444F267BF38A00CC21DD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -1092,6 +1253,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				KDECONNECT_APP_GROUP = group.org.kde.kdeconnect.ios;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -1149,6 +1311,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				KDECONNECT_APP_GROUP = group.org.kde.kdeconnect.ios;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -1324,6 +1487,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		5EC0DBCAEE212A26284ACBE7 /* Build configuration list for PBXNativeTarget "KDE Connect Share Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5EC0E3A62EB04AB29026E8DC /* Debug */,
+				5EC04BBB149CB0D52DA1AA75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		A0A04427267BF38700CC21DD /* Build configuration list for PBXProject "KDE Connect" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

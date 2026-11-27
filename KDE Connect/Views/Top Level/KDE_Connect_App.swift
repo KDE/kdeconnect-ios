@@ -25,6 +25,7 @@ import SwiftUI
     @ObservedObject var kdeConnectSettingsForTopLevel: KdeConnectSettings = .shared
 #if !os(macOS)
     @StateObject var alertManager: AlertManager = AlertManager()
+    @State var pendingShare: PendingShare?
 #else
     @StateObject var inAppNotificationManager: InAppNotificationManager
     @StateObject var notificationManager: NotificationManager
@@ -64,6 +65,7 @@ import SwiftUI
 #endif
                     backgroundService.startDiscovery()
                     motionManager.gyroUpdateInterval = 0.025
+                    ShareExtensionInbox.removeStaleBatches()
                     
                     UIApplication.shared.isIdleTimerDisabled = true
                 }
@@ -88,6 +90,15 @@ import SwiftUI
                     actions: alertManager.currentAlert.buttons,
                     message: alertManager.currentAlert.content
                 )
+                .onOpenURL { url in
+                    // Files shared from other apps through the Share Extension
+                    if let share = PendingShare(url: url) {
+                        pendingShare = share
+                    }
+                }
+                .sheet(item: $pendingShare) { share in
+                    ShareToDeviceView(share: share)
+                }
         }
 #else
         WindowGroup("Connect", id: "connect") {
