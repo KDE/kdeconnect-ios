@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,6 +20,27 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #, fuzzy
+#. Bundle name
+msgid "KDE Connect Share Extension"
+msgstr "KDE Connect Share Extension"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+msgid "Preparing files…"
+msgstr "Preparing files…"
+
+#, fuzzy
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr "Discover and connect to other devices using KDE Connect."
@@ -32,10 +53,6 @@ msgstr "Save received images to your Photo Library instead of the Files app."
 #, fuzzy
 msgid "%@ and %lld other files"
 msgstr "%@ and %lld other files"
-
-#, fuzzy
-msgid "%@ for iOS"
-msgstr "%@ for iOS"
 
 #, fuzzy
 msgid "**KDE Connect** for iOS"
@@ -253,10 +270,6 @@ msgid "Debug"
 msgstr "Debug"
 
 #, fuzzy
-msgid "Debug mode"
-msgstr "Debug mode"
-
-#, fuzzy
 msgid "Debugging device discovery"
 msgstr "Debugging device discovery"
 
@@ -351,10 +364,6 @@ msgstr "Donate"
 #, fuzzy
 msgid "Done"
 msgstr "Done"
-
-#, fuzzy
-msgid "Double tap to activate debug mode"
-msgstr "Double tap to activate debug mode"
 
 #, fuzzy
 msgid "Double tap to activate debugging device discovery"
@@ -660,6 +669,14 @@ msgid "On-Click Haptic Style"
 msgstr "On-Click Haptic Style"
 
 #, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
+#, fuzzy
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "Other"
@@ -868,6 +885,10 @@ msgid "Send"
 msgstr "Send"
 
 #, fuzzy
+msgid "Send %lld file(s) to"
+msgstr "Send %lld file(s) to"
+
+#, fuzzy
 msgid "Send Double Left Click"
 msgstr "Send Double Left Click"
 
@@ -910,6 +931,10 @@ msgstr "Sending file %lld of %lld"
 #, fuzzy
 msgid "Settings"
 msgstr "Settings"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 #, fuzzy
 msgid "Share/File Transfer"
@@ -985,6 +1010,10 @@ msgstr ""
 "take effect."
 
 #, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
+#, fuzzy
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -1029,10 +1058,6 @@ msgid "Troubleshooting"
 msgstr "Troubleshooting"
 
 #, fuzzy
-msgid "Unknown Theme"
-msgstr "Unknown Theme"
-
-#, fuzzy
 msgid "Unpair"
 msgstr "Unpair"
 
@@ -1061,6 +1086,10 @@ msgid "Waiting for %lld other files to start transferring"
 msgstr "Waiting for %lld other files to start transferring"
 
 #, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
+#, fuzzy
 msgid "Waiting for logs..."
 msgstr "Waiting for logs..."
 
@@ -1079,6 +1108,10 @@ msgstr "Wiki & User Manual"
 #, fuzzy
 msgid "Yes, Unpair"
 msgstr "Yes, Unpair"
+
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
 
 #, fuzzy
 msgid ""
