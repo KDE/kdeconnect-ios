@@ -12,7 +12,7 @@ import SwiftUI
 
 // Haptics provider, for a list of the enum values see
 // https://developer.apple.com/documentation/uikit/uiimpactfeedbackgenerator/feedbackstyle
-extension UIImpactFeedbackGenerator.FeedbackStyle: CaseIterable {
+extension UIImpactFeedbackGenerator.FeedbackStyle {
     public var text: Text {
         switch self {
         case .light: return Text("Light", comment: "Light haptic feedback level")
