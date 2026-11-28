@@ -12,7 +12,7 @@
 //
 //===----------------------------------------------------------------------===//
 
-@_implementationOnly import UniformTypeIdentifiers
+internal import UniformTypeIdentifiers
 
 public struct MediaTypeOptions: OptionSet {
     public let rawValue: Int

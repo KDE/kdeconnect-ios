@@ -15,9 +15,9 @@
 #if os(iOS)
 import SwiftUI
 import struct PhotosUI.PHPickerResult
-@_implementationOnly import UniformTypeIdentifiers
-@_implementationOnly import struct AVFoundation.AVError
-@_implementationOnly import os
+internal import UniformTypeIdentifiers
+internal import struct AVFoundation.AVError
+internal import os
 
 private func OSLog(category: String) -> os.OSLog {
 #if DEBUG
