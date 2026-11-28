@@ -128,9 +128,10 @@ OSStatus generateSecIdentityForUUID(NSString *uuid)
 
     // Create p12 format data
     PKCS12 *p12 = NULL;
-    const char *p12Password = "";
 #if TARGET_OS_OSX
-    p12Password = NULL;
+    const char *p12Password = NULL;
+#else
+    const char *p12Password = "";
 #endif
     
     if (@available(iOS 18.0, *)) {

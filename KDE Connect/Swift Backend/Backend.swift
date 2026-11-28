@@ -34,14 +34,13 @@ let kdeConnectSettings: KdeConnectSettings = .shared
 let backgroundService: BackgroundService = {
 #if DEBUG
     let setupScreenshotDevices = ProcessInfo.processInfo.arguments.contains("setupScreenshotDevices")
+    // disconnect background service from connected devices view model if taking screenshots
+    // so the UI testing instances will only access to fake devices
+    let viewModel = setupScreenshotDevices ? nil : connectedDevicesViewModel
 #else
-    let setupScreenshotDevices = false
+    let viewModel = connectedDevicesViewModel
 #endif
-    return BackgroundService(
-        // disconnect background service from connected devices view model if taking screenshots
-        // so the UI testing instances will only access to fake devices
-        connectedDeviceViewModel: setupScreenshotDevices ? nil : connectedDevicesViewModel
-    )
+    return BackgroundService(connectedDeviceViewModel: viewModel)
 }()
 
 #if !os(macOS)
