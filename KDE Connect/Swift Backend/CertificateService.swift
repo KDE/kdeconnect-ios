@@ -31,8 +31,9 @@ import CryptoKit
             kSecAttrLabel: KdeConnectSettings.getUUID() as Any,
             kSecReturnRef: true,
         ] as CFDictionary
-        var identityApp: AnyObject? = nil
-        let status: OSStatus = SecItemCopyMatching(keychainItemQuery, &identityApp)
+        var identityItem: CFTypeRef?
+        let status: OSStatus = SecItemCopyMatching(keychainItemQuery, &identityItem)
+        var identityApp = identityItem as! SecIdentity?
         Logger().info("getIdentityFromKeychain completed with \(status)")
 #else
         var identityApp: SecIdentity? = nil
@@ -62,7 +63,7 @@ import CryptoKit
 #endif
         if let identity = identityApp {
             var cert: SecCertificate? = nil
-            SecIdentityCopyCertificate(identity as! SecIdentity, &cert)
+            SecIdentityCopyCertificate(identity, &cert)
             if cert == nil || !isCertificateCurrentlyValid(cert!) {
                 // Other devices refuse to connect to us if our certificate is expired or not valid yet
                 // The old identity gets removed from the keychain before generating the new one below
@@ -78,7 +79,9 @@ import CryptoKit
 #if !os(macOS)
             generationStatus = generateSecIdentityForUUID(KdeConnectSettings.getUUID())
             if generationStatus == noErr {
-                SecItemCopyMatching(keychainItemQuery, &identityApp)
+                identityItem = nil
+                SecItemCopyMatching(keychainItemQuery, &identityItem)
+                identityApp = identityItem as! SecIdentity?
             }
 #else
             // remove old identity on macOS
@@ -93,7 +96,7 @@ import CryptoKit
         guard let identity = identityApp else {
             fatalError("Could not load or generate the host identity (generation status: \(generationStatus))")
         }
-        return (identity as! SecIdentity, wasRegenerated)
+        return (identity, wasRegenerated)
     }
     
     @objc static func isCertificateValid(_ cert: SecCertificate) -> Bool {
