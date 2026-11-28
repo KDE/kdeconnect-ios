@@ -82,7 +82,6 @@ import CryptoKit
             }
 #else
             // remove old identity on macOS
-            // normally will print error -25300 at the first launch as there is no identity
             deleteHostCertificateFromKeychain()
             generationStatus = generateSecIdentityForUUID(KdeConnectSettings.getUUID())
             if (generationStatus == noErr) {
@@ -177,14 +176,17 @@ import CryptoKit
         return arrayOf2CharStrings.joined(separator: ":")
     }
     
-    // @discardableResult
-    @objc static func deleteHostCertificateFromKeychain() -> OSStatus {
+    @objc static func deleteHostCertificateFromKeychain() {
+        let logger = Logger()
 #if !os(macOS)
         let keychainItemQuery: CFDictionary = [
             kSecAttrLabel: KdeConnectSettings.getUUID() as Any,
             kSecClass: kSecClassIdentity,
         ] as CFDictionary
-        return SecItemDelete(keychainItemQuery)
+        let status = SecItemDelete(keychainItemQuery)
+        if status != errSecSuccess && status != errSecItemNotFound {
+            logger.warning("Failed to delete host identity with status \(status, privacy: .public)")
+        }
 #else
         let deleteCertQuery: NSDictionary = [
             kSecAttrLabel: KdeConnectSettings.getUUID() as Any,
@@ -192,19 +194,17 @@ import CryptoKit
         ] as NSDictionary
         let deleteCertStatus = SecItemDelete(deleteCertQuery)
         guard deleteCertStatus == errSecSuccess else {
-            print("deleteHostCertificateFromKeychain deleteCert failed with status \(deleteCertStatus)")
-            return deleteCertStatus
+            logger.warning("Failed to delete host certificate with status \(deleteCertStatus, privacy: .public)")
+            return
         }
         let deleteKeyQuery: NSDictionary = [
             kSecAttrLabel: "KDE Connect" as Any,
             kSecClass: kSecClassKey,
         ] as NSDictionary
         let deleteKeyStatus = SecItemDelete(deleteKeyQuery)
-        guard deleteKeyStatus == errSecSuccess else {
-            print("deleteHostCertificateFromKeychain deleteKey failed with status \(deleteKeyStatus)")
-            return deleteKeyStatus
+        if deleteKeyStatus != errSecSuccess && deleteKeyStatus != errSecItemNotFound {
+            logger.warning("Failed to delete host private key with status \(deleteKeyStatus, privacy: .public)")
         }
-        return errSecSuccess
 #endif
     }
     
@@ -264,31 +264,31 @@ import CryptoKit
         return (status == 0)
     }
     
-    @objc func deleteRemoteDeviceSavedCert(deviceId: String) -> Bool {
+    @objc func deleteRemoteDeviceSavedCert(deviceId: String) {
         let keychainItemQuery: CFDictionary = [
             kSecAttrLabel: deviceId as Any,
             kSecClass: kSecClassCertificate,
         ] as CFDictionary
         // NOTE: cannot remove from tempRemoteCerts
-        return (SecItemDelete(keychainItemQuery) == 0)
+        let status = SecItemDelete(keychainItemQuery)
+        if status != errSecSuccess && status != errSecItemNotFound {
+            logger.warning("Failed to delete saved certificate for device \(deviceId, privacy: .private(mask: .hash)) with status \(status, privacy: .public)")
+        }
     }
     
-    @objc func deleteAllItemsFromKeychain() -> Bool {
+    @objc func deleteAllItemsFromKeychain() {
 #if !os(macOS)
         let allSecItemClasses: [CFString] = [kSecClassGenericPassword, kSecClassInternetPassword, kSecClassCertificate, kSecClassKey, kSecClassIdentity]
         for itemClass in allSecItemClasses {
             let keychainItemQuery: CFDictionary = [kSecClass: itemClass] as CFDictionary
             let status: OSStatus = SecItemDelete(keychainItemQuery)
-            if (status != errSecSuccess) {
-                print("Failed to remove 1 certificate in \(itemClass) keychain with error code \(status), continuing to attempt to remove all")
+            if status != errSecSuccess && status != errSecItemNotFound {
+                logger.warning("Failed to delete keychain items of class \(itemClass as String, privacy: .public) with status \(status, privacy: .public)")
             }
         }
 #else
         print("deleteAllItemsFromKeychain - host cert")
-        let deleteHostCertificateFromKeychainStatus = Self.deleteHostCertificateFromKeychain()
-        if deleteHostCertificateFromKeychainStatus != errSecSuccess {
-            print("deleteAllItemsFromKeychain failed to remove host cert with status \(deleteHostCertificateFromKeychainStatus)")
-        }
+        Self.deleteHostCertificateFromKeychain()
         print("deleteAllItemsFromKeychain - other certs")
         let getCertsQuery: NSDictionary = [
             kSecClass: kSecClassCertificate,
@@ -298,8 +298,8 @@ import CryptoKit
         var certs: AnyObject? = nil
         let getCertsQueryStatus: OSStatus = SecItemCopyMatching(getCertsQuery, &certs)
         guard getCertsQueryStatus == errSecSuccess else {
-            print("deleteAllItemsFromKeychain getCertsQueryStatus failed with status \(getCertsQueryStatus)")
-            return (getCertsQueryStatus != 0)
+            logger.warning("Failed to fetch saved certificates for deletion with status \(getCertsQueryStatus, privacy: .public)")
+            return
         }
         let numCerts = (certs as! NSArray).count
         for certIndex in 0...(numCerts - 1) {
@@ -313,8 +313,8 @@ import CryptoKit
                     kSecMatchLimit: kSecMatchLimitOne,
                 ] as NSDictionary
                 let removeCertQueryStatus: OSStatus = SecItemDelete(removeCertQuery)
-                if removeCertQueryStatus != errSecSuccess {
-                    print("deleteAllItemsFromKeychain failed to remove this cert with status \(removeCertQueryStatus)")
+                if removeCertQueryStatus != errSecSuccess && removeCertQueryStatus != errSecItemNotFound {
+                    logger.warning("Failed to delete saved certificate with status \(removeCertQueryStatus, privacy: .public)")
                 }
             }
         }
@@ -324,11 +324,10 @@ import CryptoKit
             kSecAttrLabel: "kdeconnect-uuid",
         ] as NSDictionary
         let removeUUIDQueryStatus: OSStatus = SecItemDelete(removeUUIDQuery)
-        if removeUUIDQueryStatus != errSecSuccess {
-            print("deleteAllItemsFromKeychain failed to remove UUID with status \(removeUUIDQueryStatus)")
+        if removeUUIDQueryStatus != errSecSuccess && removeUUIDQueryStatus != errSecItemNotFound {
+            logger.warning("Failed to delete saved UUID with status \(removeUUIDQueryStatus, privacy: .public)")
         }
 #endif
-        return (errSecSuccess != 0)
     }
 
     // FIXME: the temp remote cert functions are here because I dind't find a way to do this from Objective-C inside LanLink.

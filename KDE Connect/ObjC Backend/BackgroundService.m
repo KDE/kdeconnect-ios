@@ -420,8 +420,8 @@
     os_log_with_type(logger, OS_LOG_TYPE_INFO, "bg on device unpair %{mask.hash}@", deviceId);
     [_settings removeObjectForKey:deviceId];
     [[NSUserDefaults standardUserDefaults] setObject:_settings forKey:@"savedDevices"];
-    BOOL status = [[CertificateService shared] deleteRemoteDeviceSavedCertWithDeviceId:deviceId];
-    os_log_with_type(logger, OS_LOG_TYPE_INFO, "Device remove, stored cert also removed with status %d", status);
+    [[CertificateService shared] deleteRemoteDeviceSavedCertWithDeviceId:deviceId];
+    os_log_with_type(logger, OS_LOG_TYPE_INFO, "Device removed");
     if (_backgroundServiceDelegate) {
         [_backgroundServiceDelegate onDevicesListUpdatedWithDevicesListsMap:[self getDevicesLists]];
     }
