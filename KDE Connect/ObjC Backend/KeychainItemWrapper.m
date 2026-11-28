@@ -132,9 +132,11 @@ Keychain API expects as a validly constructed container class.
         
         NSDictionary *tempQuery = [NSDictionary dictionaryWithDictionary:genericPasswordQuery];
         
-        NSMutableDictionary *outDictionary = nil;
+        CFTypeRef result = NULL;
+        OSStatus status = SecItemCopyMatching((CFDictionaryRef)tempQuery, &result);
+        NSDictionary *outDictionary = CFBridgingRelease(result);
         
-        if (SecItemCopyMatching((CFDictionaryRef)tempQuery, (CFTypeRef)&outDictionary) != noErr)
+        if (status != noErr)
         {
             // Stick these default values into keychain item if nothing found.
             [self resetKeychainItem];
@@ -256,7 +258,9 @@ Keychain API expects as a validly constructed container class.
 #if TARGET_OS_OSX
     status = ((passwordData = [returnDictionary objectForKey:(id)kSecValueData]));
 #else
-    status = SecItemCopyMatching((CFDictionaryRef)returnDictionary, (CFTypeRef)&passwordData) == noErr;
+    CFTypeRef result = NULL;
+    status = SecItemCopyMatching((CFDictionaryRef)returnDictionary, &result) == noErr;
+    passwordData = CFBridgingRelease(result);
 #endif
     if (status)
     {
@@ -285,7 +289,10 @@ Keychain API expects as a validly constructed container class.
     NSMutableDictionary *updateItem = NULL;
 	OSStatus result;
     
-    if (SecItemCopyMatching((CFDictionaryRef)genericPasswordQuery, (CFTypeRef)&attributes) == noErr)
+    CFTypeRef matchingAttributes = NULL;
+    OSStatus matchingStatus = SecItemCopyMatching((CFDictionaryRef)genericPasswordQuery, &matchingAttributes);
+    attributes = CFBridgingRelease(matchingAttributes);
+    if (matchingStatus == noErr)
     {
         // First we need the attributes from the Keychain.
         updateItem = [NSMutableDictionary dictionaryWithDictionary:attributes];
