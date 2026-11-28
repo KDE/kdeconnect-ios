@@ -88,15 +88,13 @@
 
 #if TARGET_OS_OSX
 // https://stackoverflow.com/questions/11113735/how-to-identify-a-mac-system-uniquely
-+ (NSString *) getMacUUID {
++ (nullable NSString *) getMacUUID {
     io_service_t platformExpert = IOServiceGetMatchingService(kIOMainPortDefault,IOServiceMatching("IOPlatformExpertDevice"));
     if (!platformExpert) return nil;
 
     CFTypeRef serialNumberAsCFString = IORegistryEntryCreateCFProperty(platformExpert,CFSTR(kIOPlatformUUIDKey),kCFAllocatorDefault, 0);
-    if (!serialNumberAsCFString) return nil;
-
     IOObjectRelease(platformExpert);
-    return (__bridge NSString *)(serialNumberAsCFString);
+    return CFBridgingRelease(serialNumberAsCFString);
 }
 #endif
 

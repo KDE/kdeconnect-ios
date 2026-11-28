@@ -106,7 +106,7 @@ FOUNDATION_EXPORT NetworkPacketType const NetworkPacketTypeRunCommand;
 + (NetworkPacket *) createPairRequestPacket:(NSInteger)pairingTimestamp;
 + (NetworkPacket *) createPairAcceptPacket:(BOOL)accept;
 #if TARGET_OS_OSX
-+ (NSString *) getMacUUID;
++ (nullable NSString *) getMacUUID;
 #endif
 
 - (BOOL)bodyHasKey:(nonnull NSString *)key;

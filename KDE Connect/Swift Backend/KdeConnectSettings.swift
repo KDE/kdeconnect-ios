@@ -48,7 +48,9 @@ class KdeConnectSettings: NSObject, ObservableObject {
                     wrapper.setObject(cachedUuid, forKey: kSecValueData as String)
                 }
 #else
-                let identifierForVendor = NetworkPacket.getMacUUID()
+                guard let identifierForVendor = NetworkPacket.getMacUUID() else {
+                    fatalError("Could not read the Mac hardware UUID")
+                }
                 cachedUuid = identifierForVendor.replacingOccurrences(of: "-", with: "_").lowercased()
                 wrapper.setObject(cachedUuid, forKey: kSecValueData as String)
 #endif
