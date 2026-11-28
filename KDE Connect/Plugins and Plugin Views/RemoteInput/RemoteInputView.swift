@@ -15,6 +15,7 @@
 #if !os(macOS)
 
 import SwiftUI
+import os
 
 struct RemoteInputView: View {
     @Environment(\.colorScheme) var colorScheme

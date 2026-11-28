@@ -14,6 +14,7 @@
 #if !os(macOS)
 
 import SwiftUI
+import os
 
 struct OpenReceivedDocumentsFolderButton: View {
     @Environment(\.openURL) var openURL

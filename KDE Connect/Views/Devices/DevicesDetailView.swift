@@ -15,6 +15,7 @@
 #if !os(macOS)
 
 import SwiftUI
+import os
 import UniformTypeIdentifiers
 import MediaPicker
 

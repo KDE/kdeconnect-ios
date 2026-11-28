@@ -14,6 +14,7 @@
 #if !os(macOS)
 
 import SwiftUI
+import os
 import Photos
 
 struct FilesTab: View {

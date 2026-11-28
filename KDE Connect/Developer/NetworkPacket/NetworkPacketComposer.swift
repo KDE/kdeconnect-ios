@@ -8,6 +8,7 @@
 #if !os(macOS)
 
 import SwiftUI
+import os
 import Introspect
 
 struct NetworkPacketComposer: View {

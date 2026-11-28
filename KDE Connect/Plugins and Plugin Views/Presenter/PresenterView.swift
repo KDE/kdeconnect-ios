@@ -15,6 +15,7 @@
 #if !os(macOS)
 
 import SwiftUI
+import os
 import UIKit.UIDevice
 
 struct PresenterView: View {

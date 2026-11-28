@@ -8,6 +8,7 @@
 #if !os(macOS)
 
 import SwiftUI
+import os
 
 struct SettingsAdvancedView: View {
     @EnvironmentObject private var kdeConnectSettings: KdeConnectSettings
