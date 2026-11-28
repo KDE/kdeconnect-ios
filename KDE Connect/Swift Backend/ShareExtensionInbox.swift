@@ -8,7 +8,8 @@
 //
 // The Share Extension can't talk to other devices itself: the connections live
 // in the app. Instead it copies the shared files into a "batch" folder in the
-// App Group container, then opens the app with a URL that names that batch.
+// App Group container, then marks it ready and opens the app with a URL naming it.
+// The app also checks for ready batches when opened manually.
 // The app then lets the user pick a device and sends the files.
 
 import Foundation
@@ -20,6 +21,7 @@ enum ShareExtensionInbox {
     static let urlScheme = "kdeconnect"
     static let shareHost = "share"
     private static let batchQueryItem = "batch"
+    private static let pendingMarkerName = ".pending"
     
     /// Folder that holds one sub-folder per pending share.
     static var rootDirectory: URL? {
@@ -37,6 +39,41 @@ enum ShareExtensionInbox {
         let batch = root.appendingPathComponent(UUID().uuidString, isDirectory: true)
         try FileManager.default.createDirectory(at: batch, withIntermediateDirectories: true)
         return batch
+    }
+
+    /// Publish only after copying finishes, so the app never imports a partial batch.
+    static func markBatchReady(_ batchDirectory: URL) throws {
+        try Data().write(to: pendingMarker(inBatch: batchDirectory), options: .atomic)
+    }
+
+    static func isPending(_ batchDirectory: URL) -> Bool {
+        FileManager.default.fileExists(atPath: pendingMarker(inBatch: batchDirectory).path)
+    }
+
+    /// Stop offering a batch without removing files that may still be sending.
+    static func markBatchHandled(_ batchDirectory: URL) {
+        try? FileManager.default.removeItem(at: pendingMarker(inBatch: batchDirectory))
+    }
+
+    static func pendingBatchDirectories(in root: URL? = rootDirectory) -> [URL] {
+        guard let root,
+              let batches = try? FileManager.default.contentsOfDirectory(
+                at: root, includingPropertiesForKeys: [.isDirectoryKey]
+              )
+        else {
+            return []
+        }
+        return batches
+            .filter {
+                UUID(uuidString: $0.lastPathComponent) != nil
+                    && (try? $0.resourceValues(forKeys: [.isDirectoryKey]).isDirectory) == true
+                    && isPending($0)
+            }
+            .sorted { $0.path < $1.path }
+    }
+
+    private static func pendingMarker(inBatch batchDirectory: URL) -> URL {
+        batchDirectory.appendingPathComponent(pendingMarkerName)
     }
     
     /// URL that opens the app and asks it to send the files in `batchDirectory`.
@@ -71,7 +108,7 @@ enum ShareExtensionInbox {
         return batch
     }
     
-    /// All regular files inside a batch folder.
+    /// All shared regular files inside a batch folder, excluding handoff metadata.
     static func files(inBatch batchDirectory: URL) -> [URL] {
         guard let enumerator = FileManager.default.enumerator(
             at: batchDirectory,
@@ -79,10 +116,16 @@ enum ShareExtensionInbox {
         ) else {
             return []
         }
-        return enumerator
-            .compactMap { $0 as? URL }
-            .filter { (try? $0.resourceValues(forKeys: [.isRegularFileKey]).isRegularFile) == true }
-            .sorted { $0.path < $1.path }
+        var files: [URL] = []
+        for case let file as URL in enumerator {
+            if enumerator.level == 1 && file.lastPathComponent == pendingMarkerName {
+                continue
+            }
+            if (try? file.resourceValues(forKeys: [.isRegularFileKey]).isRegularFile) == true {
+                files.append(file)
+            }
+        }
+        return files.sorted { $0.path < $1.path }
     }
     
     static func removeBatch(_ batchDirectory: URL) {

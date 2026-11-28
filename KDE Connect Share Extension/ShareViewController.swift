@@ -90,6 +90,15 @@ final class ShareViewController: UIViewController {
             return
         }
         
+        do {
+            try ShareExtensionInbox.markBatchReady(batch)
+        } catch {
+            ShareExtensionInbox.removeBatch(batch)
+            logger.error("Can't save pending share: \(error.localizedDescription, privacy: .public)")
+            showError(NSLocalizedString("KDE Connect can't access its shared storage.", comment: ""))
+            return
+        }
+
         if openContainingApp(url) {
             extensionContext?.completeRequest(returningItems: nil)
         } else {

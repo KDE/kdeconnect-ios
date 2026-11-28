@@ -19,6 +19,11 @@ struct PendingShare: Identifiable {
         guard let batchDirectory = ShareExtensionInbox.batchDirectory(from: url) else {
             return nil
         }
+        self.init(batchDirectory: batchDirectory)
+    }
+
+    init?(batchDirectory: URL) {
+        guard ShareExtensionInbox.isPending(batchDirectory) else { return nil }
         let files = ShareExtensionInbox.files(inBatch: batchDirectory)
         guard !files.isEmpty else {
             ShareExtensionInbox.removeBatch(batchDirectory)
@@ -114,6 +119,7 @@ struct ShareToDeviceView: View {
         // The files are left in place: they are read while being sent,
         // and removed later by ShareExtensionInbox.removeStaleBatches().
         sharePlugin.prepAndInitFileSend(fileURLs: share.files)
+        ShareExtensionInbox.markBatchHandled(share.batchDirectory)
         notificationHapticsGenerator.notificationOccurred(.success)
         dismiss()
     }

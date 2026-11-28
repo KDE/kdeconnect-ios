@@ -66,12 +66,14 @@ import SwiftUI
                     backgroundService.startDiscovery()
                     motionManager.gyroUpdateInterval = 0.025
                     ShareExtensionInbox.removeStaleBatches()
+                    recoverPendingShare()
                     
                     UIApplication.shared.isIdleTimerDisabled = true
                 }
                 .onReceive(NotificationCenter.default.publisher(for: UIApplication.willEnterForegroundNotification)) { _ in
                     // None of the links are kept alive in background
                     backgroundService.refreshDiscovery()
+                    recoverPendingShare()
                 }
                 .onReceive(NotificationCenter.default
                     .publisher(for: UIApplication
@@ -92,12 +94,13 @@ import SwiftUI
                 )
                 .onOpenURL { url in
                     // Files shared from other apps through the Share Extension
-                    if let share = PendingShare(url: url) {
+                    if pendingShare == nil, let share = PendingShare(url: url) {
                         pendingShare = share
                     }
                 }
-                .sheet(item: $pendingShare) { share in
+                .sheet(item: $pendingShare, onDismiss: recoverPendingShare) { share in
                     ShareToDeviceView(share: share)
+                        .interactiveDismissDisabled()
                 }
         }
 #else
@@ -147,4 +150,16 @@ import SwiftUI
         }
 #endif
     }
+
+#if !os(macOS)
+    private func recoverPendingShare() {
+        guard pendingShare == nil else { return }
+        for batch in ShareExtensionInbox.pendingBatchDirectories() {
+            if let share = PendingShare(batchDirectory: batch) {
+                pendingShare = share
+                return
+            }
+        }
+    }
+#endif
 }

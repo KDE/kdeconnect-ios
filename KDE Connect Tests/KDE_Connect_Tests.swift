@@ -31,6 +31,52 @@ class KDE_Connect_Tests: XCTestCase {
         // Use XCTAssert and related functions to verify your tests produce the correct results.
     }
 
+    func testShareHandoffRecovery() throws {
+        let root = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        try FileManager.default.createDirectory(at: root, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: root) }
+
+        let batch = root.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        let item = batch.appendingPathComponent("0", isDirectory: true)
+        try FileManager.default.createDirectory(at: item, withIntermediateDirectories: true)
+        let file = item.appendingPathComponent("photo.jpg")
+        try Data([1, 2, 3]).write(to: file)
+
+        // An app launched while the extension is copying must not import the batch.
+        XCTAssertTrue(ShareExtensionInbox.pendingBatchDirectories(in: root).isEmpty)
+        try ShareExtensionInbox.markBatchReady(batch)
+
+        // Recovery reads persisted state without receiving an open-URL event.
+        XCTAssertEqual(ShareExtensionInbox.pendingBatchDirectories(in: root).map(\.lastPathComponent), [batch.lastPathComponent])
+        let recoveredFiles = ShareExtensionInbox.files(inBatch: batch)
+        XCTAssertEqual(recoveredFiles.map(\.lastPathComponent), [file.lastPathComponent])
+        XCTAssertEqual(try Data(contentsOf: XCTUnwrap(recoveredFiles.first)), Data([1, 2, 3]))
+#if !os(macOS)
+        XCTAssertEqual(PendingShare(batchDirectory: batch)?.files, recoveredFiles)
+#endif
+
+        // Sending clears the handoff but keeps the payload available to the transfer.
+        ShareExtensionInbox.markBatchHandled(batch)
+        XCTAssertTrue(ShareExtensionInbox.pendingBatchDirectories(in: root).isEmpty)
+        XCTAssertEqual(try Data(contentsOf: file), Data([1, 2, 3]))
+#if !os(macOS)
+        XCTAssertNil(PendingShare(batchDirectory: batch))
+#endif
+    }
+
+    func testCancelledShareIsNotRecovered() throws {
+        let root = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        let batch = root.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        try FileManager.default.createDirectory(at: batch, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: root) }
+
+        try ShareExtensionInbox.markBatchReady(batch)
+        ShareExtensionInbox.removeBatch(batch)
+
+        XCTAssertTrue(ShareExtensionInbox.pendingBatchDirectories(in: root).isEmpty)
+        XCTAssertFalse(FileManager.default.fileExists(atPath: batch.path))
+    }
+
     func testPerformanceExample() throws {
         // This is an example of a performance test case.
         self.measure {
