@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-09-26 17:12+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -21,6 +21,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "جسر كِيدِي"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "**جسر كيدي** لنظام آي أو إس"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "يُعد الوسائط…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr "اكتشف الأجهزة الأخرى واكتشف الاتصال بها باستخدام جسر كيدي."
@@ -31,9 +54,6 @@ msgstr "احفظ الصور المستلمة في مكتبة الصور بدلا
 
 msgid "%@ and %lld other files"
 msgstr "%@ و %lld ملفات أخرى"
-
-msgid "%@ for iOS"
-msgstr "%@ لنظام آي أو إس"
 
 msgid "**KDE Connect** for iOS"
 msgstr "**جسر كيدي** لنظام آي أو إس"
@@ -201,9 +221,6 @@ msgstr "مظلمة"
 msgid "Debug"
 msgstr "نقّح"
 
-msgid "Debug mode"
-msgstr "وضع التنقيح"
-
 msgid "Debugging device discovery"
 msgstr "تنقيح اكتشاف الأجهزة"
 
@@ -277,9 +294,6 @@ msgstr "تبرّع"
 
 msgid "Done"
 msgstr "تمّ"
-
-msgid "Double tap to activate debug mode"
-msgstr "انقر مرتين لتفعيل وضع التنقيح"
 
 msgid "Double tap to activate debugging device discovery"
 msgstr "انقر مرتين لتفعيل تنقيح اكتشاف الأجهزة"
@@ -522,6 +536,14 @@ msgstr "حسنًا"
 msgid "On-Click Haptic Style"
 msgstr "نمط الاستجابة اللمسية عند النقر"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "أخرى"
@@ -687,6 +709,11 @@ msgstr "اختر جهازاً من قائمة الأجهزة للبدء."
 msgid "Send"
 msgstr "أرسل"
 
+#, fuzzy
+#| msgid "Failed to send %lld files"
+msgid "Send %lld file(s) to"
+msgstr "فشل إرسال %lld ملفات"
+
 msgid "Send Double Left Click"
 msgstr "أرسل نقرة مزدوجة باليسار"
 
@@ -719,6 +746,10 @@ msgstr "يرسل الملف %lld من %lld"
 
 msgid "Settings"
 msgstr "إعدادات"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 msgid "Share/File Transfer"
 msgstr "المشاركة/نقل الملفات"
@@ -775,6 +806,10 @@ msgid ""
 msgstr ""
 "الخيارات أعلاه لا يمكن التراجع عنها وتتطلب إعادة تشغيل كاملة للتطبيق لتطبيقا."
 
+#, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -808,9 +843,6 @@ msgstr "بدّل لوحة المفاتيح"
 msgid "Troubleshooting"
 msgstr "استكشاف الأخطاء وإصلاحها"
 
-msgid "Unknown Theme"
-msgstr "سمة مجهولة"
-
 msgid "Unpair"
 msgstr "أزل الاقتران"
 
@@ -832,6 +864,10 @@ msgstr "الإصدارة: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "بانتظار %lld ملفات أخرى لبدء النقل"
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "بانتظار السجلات..."
 
@@ -847,6 +883,10 @@ msgstr "الويكي ودليل المستخدم"
 msgid "Yes, Unpair"
 msgstr "نعم، أزل الاقتران"
 
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -860,6 +900,18 @@ msgstr "بلا عنوان"
 
 msgid "© KDE Community & contributors"
 msgstr "© مجتمع كيدي والمساهمون"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "%@ لنظام آي أو إس"
+
+#~ msgid "Debug mode"
+#~ msgstr "وضع التنقيح"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "انقر مرتين لتفعيل وضع التنقيح"
+
+#~ msgid "Unknown Theme"
+#~ msgstr "سمة مجهولة"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "الحافظة: مزامنة"

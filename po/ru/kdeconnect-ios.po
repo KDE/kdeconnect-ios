@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeconnect-ios\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-11-23 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -22,6 +22,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "**KDE Connect** для iOS"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "Подготовка медиаданных…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr ""
@@ -34,9 +57,6 @@ msgstr ""
 
 msgid "%@ and %lld other files"
 msgstr "%@ и ещё %lld файлов"
-
-msgid "%@ for iOS"
-msgstr "%@ для iOS"
 
 msgid "**KDE Connect** for iOS"
 msgstr "**KDE Connect** для iOS"
@@ -204,9 +224,6 @@ msgstr "Тёмное"
 msgid "Debug"
 msgstr "Отладка"
 
-msgid "Debug mode"
-msgstr "Режим отладки"
-
 msgid "Debugging device discovery"
 msgstr "Отладка обнаружения устройств"
 
@@ -282,9 +299,6 @@ msgstr "Поддержать"
 
 msgid "Done"
 msgstr "Готово"
-
-msgid "Double tap to activate debug mode"
-msgstr "Чтобы включить режим отладки, коснитесь дважды"
 
 msgid "Double tap to activate debugging device discovery"
 msgstr "Двойное касание для включения отладки обнаружения устройств"
@@ -529,6 +543,14 @@ msgstr "ОК"
 msgid "On-Click Haptic Style"
 msgstr "Стиль тактильной отдачи при нажатии"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "Другое"
@@ -690,6 +712,11 @@ msgstr "Чтобы начать, выберите устройство из сп
 msgid "Send"
 msgstr "Отправить"
 
+#, fuzzy
+#| msgid "Failed to send %lld files"
+msgid "Send %lld file(s) to"
+msgstr "Не удалось отправить %lld файлов"
+
 msgid "Send Double Left Click"
 msgstr "Отправить двойной щелчок левой кнопкой"
 
@@ -722,6 +749,10 @@ msgstr "Отправка файла %lld из %lld"
 
 msgid "Settings"
 msgstr "Параметры"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 msgid "Share/File Transfer"
 msgstr "Общий доступ/Передача файлов"
@@ -779,6 +810,10 @@ msgstr ""
 "Указанные выше параметры необратимы. Для их применения требуется полный "
 "перезапуск приложения."
 
+#, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -814,9 +849,6 @@ msgstr "Переключить клавиатуру"
 msgid "Troubleshooting"
 msgstr "Устранение неполадок"
 
-msgid "Unknown Theme"
-msgstr "Неизвестное оформление"
-
 msgid "Unpair"
 msgstr "Разорвать сопряжение"
 
@@ -838,6 +870,10 @@ msgstr "Версия: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Ожидание начала передачи остальных файлов (%lld)"
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "Ожидание журналов…"
 
@@ -853,6 +889,10 @@ msgstr "Вики и руководство пользователя"
 msgid "Yes, Unpair"
 msgstr "Да, разорвать сопряжение"
 
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -866,6 +906,18 @@ msgstr "без названия"
 
 msgid "© KDE Community & contributors"
 msgstr "© Сообщество KDE и участники"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "%@ для iOS"
+
+#~ msgid "Debug mode"
+#~ msgstr "Режим отладки"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "Чтобы включить режим отладки, коснитесь дважды"
+
+#~ msgid "Unknown Theme"
+#~ msgstr "Неизвестное оформление"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "Буфер обмена: синхронизация"

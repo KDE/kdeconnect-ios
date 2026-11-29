@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-11-23 16:45+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -20,6 +20,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "iOS için **KDE Connect**"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "Ortam Hazırlanıyor…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr "KDE Connect’i kullanarak başka aygıtları keşfedin ve onlara bağlanın."
@@ -31,9 +54,6 @@ msgstr ""
 
 msgid "%@ and %lld other files"
 msgstr "%@ ve %lld başka dosya"
-
-msgid "%@ for iOS"
-msgstr "iOS için %@"
 
 msgid "**KDE Connect** for iOS"
 msgstr "iOS için **KDE Connect**"
@@ -201,9 +221,6 @@ msgstr "Koyu"
 msgid "Debug"
 msgstr "Hata Ayıkla"
 
-msgid "Debug mode"
-msgstr "Hata ayıklama kipi"
-
 msgid "Debugging device discovery"
 msgstr "Hata ayıklama aygıtı keşfi"
 
@@ -278,9 +295,6 @@ msgstr "Bağış Yap"
 
 msgid "Done"
 msgstr "Bitti"
-
-msgid "Double tap to activate debug mode"
-msgstr "Hata ayıklama kipini etkinleştirmek için iki kez dokunun."
 
 msgid "Double tap to activate debugging device discovery"
 msgstr "Aygıt keşfinde hata ayıklamak için iki kez dokunun."
@@ -525,6 +539,14 @@ msgstr "Tamam"
 msgid "On-Click Haptic Style"
 msgstr "Tıklama Dokunuş Stili"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "Diğer"
@@ -686,6 +708,11 @@ msgstr "Başlamak için Aygıtlar listesinden bir aygıt seçin."
 msgid "Send"
 msgstr "Gönder"
 
+#, fuzzy
+#| msgid "Failed to send %lld files"
+msgid "Send %lld file(s) to"
+msgstr "%lld dosya gönderilemedi"
+
 msgid "Send Double Left Click"
 msgstr "Sol Çift Tık Gönder"
 
@@ -718,6 +745,10 @@ msgstr "%lld / %lld dosya gönderiliyor"
 
 msgid "Settings"
 msgstr "Ayarlar"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 msgid "Share/File Transfer"
 msgstr "Dosya Aktar/Paylaş"
@@ -775,6 +806,10 @@ msgstr ""
 "Yukarıdaki seçenekler geriye çevrilemez ve etkili olmaları için uygulamanın "
 "tümüyle yeniden başlatılması gerekir."
 
+#, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -810,9 +845,6 @@ msgstr "Klavyeyi Aç/Kapat"
 msgid "Troubleshooting"
 msgstr "Hata Tanılama"
 
-msgid "Unknown Theme"
-msgstr "Bilinmeyen Tema"
-
 msgid "Unpair"
 msgstr "Eşleşmeyi Kaldır"
 
@@ -834,6 +866,10 @@ msgstr "Sürüm: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Aktarımın başlatılması için %lld diğer dosya bekleniyor."
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "Günlükler bekleniyor…"
 
@@ -849,6 +885,10 @@ msgstr "Viki ve Kullanıcı Kılavuzu"
 msgid "Yes, Unpair"
 msgstr "Evet, Eşleşmeyi Kaldır"
 
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -863,6 +903,18 @@ msgstr "adsız"
 
 msgid "© KDE Community & contributors"
 msgstr "© KDE topluluğu ve katkıcılar"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "iOS için %@"
+
+#~ msgid "Debug mode"
+#~ msgstr "Hata ayıklama kipi"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "Hata ayıklama kipini etkinleştirmek için iki kez dokunun."
+
+#~ msgid "Unknown Theme"
+#~ msgstr "Bilinmeyen Tema"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "Pano: Eşzamanla"

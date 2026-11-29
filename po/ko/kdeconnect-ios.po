@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-10-03 23:38+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -20,6 +20,28 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "iOS용 **KDE Connect**"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+msgid "Preparing files…"
+msgstr "Preparing Media…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr "KDE Connect를 사용하여 다른 장치를 탐색하고 연결합니다."
@@ -30,9 +52,6 @@ msgstr "받은 그림을 파일 앱 대신 포토 라이브러리에 추가합�
 
 msgid "%@ and %lld other files"
 msgstr "%@ 및 다른 파일 %lld개"
-
-msgid "%@ for iOS"
-msgstr "iOS용 %@"
 
 msgid "**KDE Connect** for iOS"
 msgstr "iOS용 **KDE Connect**"
@@ -209,10 +228,6 @@ msgid "Debug"
 msgstr "디버그"
 
 #, fuzzy
-msgid "Debug mode"
-msgstr "Debug mode"
-
-#, fuzzy
 msgid "Debugging device discovery"
 msgstr "Debugging device discovery"
 
@@ -297,10 +312,6 @@ msgstr "기부하기"
 
 msgid "Done"
 msgstr "완료"
-
-#, fuzzy
-msgid "Double tap to activate debug mode"
-msgstr "Double tap to activate debug mode"
 
 #, fuzzy
 msgid "Double tap to activate debugging device discovery"
@@ -580,6 +591,14 @@ msgstr "확인"
 msgid "On-Click Haptic Style"
 msgstr "On-Click Haptic Style"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "기타"
@@ -767,6 +786,10 @@ msgid "Send"
 msgstr "보내기"
 
 #, fuzzy
+msgid "Send %lld file(s) to"
+msgstr "Failed to send %lld files"
+
+#, fuzzy
 msgid "Send Double Left Click"
 msgstr "Send Double Left Click"
 
@@ -803,6 +826,10 @@ msgstr "Sending file %lld of %lld"
 
 msgid "Settings"
 msgstr "설정"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 #, fuzzy
 msgid "Share/File Transfer"
@@ -873,6 +900,10 @@ msgstr ""
 "take effect."
 
 #, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
+#, fuzzy
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -913,9 +944,6 @@ msgstr "키보드 전환"
 msgid "Troubleshooting"
 msgstr "문제 해결"
 
-msgid "Unknown Theme"
-msgstr "알 수 없는 테마"
-
 msgid "Unpair"
 msgstr "페어링 해제"
 
@@ -938,6 +966,10 @@ msgstr "버전: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Waiting for %lld other files to start transferring"
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "로그 대기 중..."
 
@@ -954,6 +986,10 @@ msgid "Yes, Unpair"
 msgstr "예, 페어링을 해제합니다"
 
 #, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
+#, fuzzy
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -967,6 +1003,20 @@ msgstr "제목 없음"
 
 msgid "© KDE Community & contributors"
 msgstr "© KDE Community & contributors"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "iOS용 %@"
+
+#, fuzzy
+#~ msgid "Debug mode"
+#~ msgstr "Debug mode"
+
+#, fuzzy
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "Double tap to activate debug mode"
+
+#~ msgid "Unknown Theme"
+#~ msgstr "알 수 없는 테마"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "클립보드: 동기화"

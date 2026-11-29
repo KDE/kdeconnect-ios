@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-11-25 10:53+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -20,6 +20,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "**KDE Connect** voor iOS"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "Media voorbereiden…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr "Ontdek andere apparaten en maak er verbinding mee via KDE Connect."
@@ -32,9 +55,6 @@ msgstr ""
 
 msgid "%@ and %lld other files"
 msgstr "%@ en %lld andere bestanden"
-
-msgid "%@ for iOS"
-msgstr "%@ voor iOS"
 
 msgid "**KDE Connect** for iOS"
 msgstr "**KDE Connect** voor iOS"
@@ -201,9 +221,6 @@ msgstr "Donker"
 msgid "Debug"
 msgstr "Debuggen"
 
-msgid "Debug mode"
-msgstr "Modus debug"
-
 msgid "Debugging device discovery"
 msgstr "Fouten opsporen in apparaat ontdekken"
 
@@ -279,9 +296,6 @@ msgstr "Doneren"
 
 msgid "Done"
 msgstr "Gereed"
-
-msgid "Double tap to activate debug mode"
-msgstr "Dubbel tikken om modus debug te activeren"
 
 msgid "Double tap to activate debugging device discovery"
 msgstr "Dubbel tikken om fouten opsporen in apparaat ontdekken te activeren"
@@ -523,6 +537,14 @@ msgstr "OK"
 msgid "On-Click Haptic Style"
 msgstr "Bij klikken in stijl Haptic"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "Overig"
@@ -684,6 +706,11 @@ msgstr "Selecteer een apparaat uit de lijst met apparaten om te beginnen."
 msgid "Send"
 msgstr "Verzenden"
 
+#, fuzzy
+#| msgid "Failed to send %lld files"
+msgid "Send %lld file(s) to"
+msgstr "Verzenden van %lld bestanden is mislukt"
+
 msgid "Send Double Left Click"
 msgstr "Dubbele linker muisklik verzenden"
 
@@ -716,6 +743,10 @@ msgstr "Bestand %lld van %lld wordt verzonden"
 
 msgid "Settings"
 msgstr "Instellingen"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 msgid "Share/File Transfer"
 msgstr "Delen/bestandsoverdracht"
@@ -773,6 +804,10 @@ msgstr ""
 "De bovenstaande opties zijn onomkeerbaar en vereisen een volledige herstart "
 "van de toepassing om van kracht te worden."
 
+#, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -808,9 +843,6 @@ msgstr "Toetsenbord omschakelen"
 msgid "Troubleshooting"
 msgstr "Probleemoplossing"
 
-msgid "Unknown Theme"
-msgstr "Onbekend thema"
-
 msgid "Unpair"
 msgstr "Paar uit elkaar halen"
 
@@ -832,6 +864,10 @@ msgstr "Versie: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Wachten tot de overdracht van %lld andere bestanden begint"
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "Wachten op logboeken..."
 
@@ -847,6 +883,10 @@ msgstr "Wiki & gebruikershandleiding"
 msgid "Yes, Unpair"
 msgstr "Ja, paring ongedaan maken"
 
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -861,6 +901,18 @@ msgstr "zonder titel"
 
 msgid "© KDE Community & contributors"
 msgstr "© KDE-gemeenschap & medewerkers"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "%@ voor iOS"
+
+#~ msgid "Debug mode"
+#~ msgstr "Modus debug"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "Dubbel tikken om modus debug te activeren"
+
+#~ msgid "Unknown Theme"
+#~ msgstr "Onbekend thema"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "Klembord: synchronisatie"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeconnect-ios._static_\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-10-18 23:26+0200\n"
 "Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -20,6 +20,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "**KDE Connect** für iOS"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "Medien werden vorbereitet …"
+
 #. Privacy - Local Network Usage Description
 #, fuzzy
 msgid "Discover and connect to other devices using KDE Connect."
@@ -33,9 +56,6 @@ msgstr "Save received images to your Photo Library instead of the Files app."
 #, fuzzy
 msgid "%@ and %lld other files"
 msgstr "%@ and %lld other files"
-
-msgid "%@ for iOS"
-msgstr "%@ für iOS"
 
 msgid "**KDE Connect** for iOS"
 msgstr "**KDE Connect** für iOS"
@@ -223,10 +243,6 @@ msgid "Debug"
 msgstr "Debug"
 
 #, fuzzy
-msgid "Debug mode"
-msgstr "Debug mode"
-
-#, fuzzy
 msgid "Debugging device discovery"
 msgstr "Debugging device discovery"
 
@@ -310,9 +326,6 @@ msgstr "Spenden"
 
 msgid "Done"
 msgstr "Fertig"
-
-msgid "Double tap to activate debug mode"
-msgstr "Doppelt tippen, um den Fehlersuchmodus zu aktivieren"
 
 #, fuzzy
 msgid "Double tap to activate debugging device discovery"
@@ -592,6 +605,14 @@ msgstr "OK"
 msgid "On-Click Haptic Style"
 msgstr "On-Click Haptic Style"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "Andere"
@@ -775,6 +796,10 @@ msgstr "Select a device from the Devices list to start."
 msgid "Send"
 msgstr "Senden"
 
+#, fuzzy
+msgid "Send %lld file(s) to"
+msgstr "Failed to send %lld files"
+
 msgid "Send Double Left Click"
 msgstr "Linken Doppelklick senden"
 
@@ -809,6 +834,10 @@ msgstr "Sending file %lld of %lld"
 
 msgid "Settings"
 msgstr "Einstellungen"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 #, fuzzy
 msgid "Share/File Transfer"
@@ -875,6 +904,10 @@ msgstr ""
 "take effect."
 
 #, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
+#, fuzzy
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -915,10 +948,6 @@ msgstr "Tastatur umschalten"
 msgid "Troubleshooting"
 msgstr "Problembeseitigung"
 
-#, fuzzy
-msgid "Unknown Theme"
-msgstr "Unknown Theme"
-
 msgid "Unpair"
 msgstr "Entkoppeln"
 
@@ -942,6 +971,10 @@ msgid "Waiting for %lld other files to start transferring"
 msgstr "Waiting for %lld other files to start transferring"
 
 #, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
+#, fuzzy
 msgid "Waiting for logs..."
 msgstr "Waiting for logs..."
 
@@ -959,6 +992,10 @@ msgid "Yes, Unpair"
 msgstr "Ja, entkoppeln"
 
 #, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
+#, fuzzy
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -972,6 +1009,20 @@ msgstr "unbenannt"
 
 msgid "© KDE Community & contributors"
 msgstr "© KDE-Gemeinschaft & Mitwirkende"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "%@ für iOS"
+
+#, fuzzy
+#~ msgid "Debug mode"
+#~ msgstr "Debug mode"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "Doppelt tippen, um den Fehlersuchmodus zu aktivieren"
+
+#, fuzzy
+#~ msgid "Unknown Theme"
+#~ msgstr "Unknown Theme"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "Zwischenablage: Synchronisieren"

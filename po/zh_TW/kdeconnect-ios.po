@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-09-22 03:43+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -20,6 +20,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "iOS 版 **KDE Connect**"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "正在準備媒體…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr "用 KDE Connect 探索並連線到其他裝置。"
@@ -30,9 +53,6 @@ msgstr "將接收到的影像儲存到照片圖庫而非《檔案》應用程式
 
 msgid "%@ and %lld other files"
 msgstr "%@ 和另外 %lld 個檔案"
-
-msgid "%@ for iOS"
-msgstr "iOS 版 %@"
 
 msgid "**KDE Connect** for iOS"
 msgstr "iOS 版 **KDE Connect**"
@@ -200,9 +220,6 @@ msgstr "深色"
 msgid "Debug"
 msgstr "除錯"
 
-msgid "Debug mode"
-msgstr "除錯模式"
-
 msgid "Debugging device discovery"
 msgstr "除錯裝置探索"
 
@@ -274,9 +291,6 @@ msgstr "贊助"
 
 msgid "Done"
 msgstr "完成"
-
-msgid "Double tap to activate debug mode"
-msgstr "連點兩下來啟用除錯模式"
 
 msgid "Double tap to activate debugging device discovery"
 msgstr "連點兩下來啟用除錯裝置探索"
@@ -512,6 +526,14 @@ msgstr "確定"
 msgid "On-Click Haptic Style"
 msgstr "點擊時振動風格"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "其他"
@@ -677,6 +699,11 @@ msgstr "要開始使用，請從裝置清單中選擇裝置。"
 msgid "Send"
 msgstr "傳送"
 
+#, fuzzy
+#| msgid "Failed to send %lld files"
+msgid "Send %lld file(s) to"
+msgstr "傳送 %lld 個檔案失敗"
+
 msgid "Send Double Left Click"
 msgstr "傳送左鍵點兩下"
 
@@ -709,6 +736,10 @@ msgstr "正在傳送檔案 %lld/%lld"
 
 msgid "Settings"
 msgstr "設定"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 msgid "Share/File Transfer"
 msgstr "分享/檔案傳輸"
@@ -764,6 +795,10 @@ msgid ""
 "take effect."
 msgstr "上方的選項是不可逆的，並且需要應用程式完全重啟才會生效。"
 
+#, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -795,9 +830,6 @@ msgstr "切換鍵盤"
 msgid "Troubleshooting"
 msgstr "問題排除"
 
-msgid "Unknown Theme"
-msgstr "未知主題"
-
 msgid "Unpair"
 msgstr "解除配對"
 
@@ -819,6 +851,10 @@ msgstr "版本：%@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "正在等待 %lld 個其他檔案來開始傳輸"
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "正在等待紀錄…"
 
@@ -834,6 +870,10 @@ msgstr "Wiki 與使用者手冊"
 msgid "Yes, Unpair"
 msgstr "是，解除配對"
 
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -847,6 +887,18 @@ msgstr "未命名"
 
 msgid "© KDE Community & contributors"
 msgstr "© KDE 社群與貢獻者"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "iOS 版 %@"
+
+#~ msgid "Debug mode"
+#~ msgstr "除錯模式"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "連點兩下來啟用除錯模式"
+
+#~ msgid "Unknown Theme"
+#~ msgstr "未知主題"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "剪貼簿：同步"

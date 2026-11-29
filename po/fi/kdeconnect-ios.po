@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-10-09 11:09+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -20,6 +20,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "**KDE Connect** iOSille"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "Valmistellaan mediaa…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr "Etsi toisia laitteita ja yhdistä niihin KDE Connectilla."
@@ -30,9 +53,6 @@ msgstr "Tallenna vastaanotetut kuvat kuvakirjastoon Files-sovelluksen sijaan."
 
 msgid "%@ and %lld other files"
 msgstr "%@ ja %lld muuta tiedostoa"
-
-msgid "%@ for iOS"
-msgstr "%@ iOSille"
 
 msgid "**KDE Connect** for iOS"
 msgstr "**KDE Connect** iOSille"
@@ -201,9 +221,6 @@ msgstr "Tumma"
 msgid "Debug"
 msgstr "Virheenpaikannus"
 
-msgid "Debug mode"
-msgstr "Virheenpaikannustila"
-
 msgid "Debugging device discovery"
 msgstr "Laitehaun virheenpaikannus"
 
@@ -278,9 +295,6 @@ msgstr "Lahjoita"
 
 msgid "Done"
 msgstr "Valmis"
-
-msgid "Double tap to activate debug mode"
-msgstr "Aktivoi virheenpaikannustila kaksoisnapauttamalla"
 
 #, fuzzy
 msgid "Double tap to activate debugging device discovery"
@@ -541,6 +555,14 @@ msgstr "OK"
 msgid "On-Click Haptic Style"
 msgstr "On-Click Haptic Style"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 #, fuzzy
 msgid "Other"
@@ -709,6 +731,11 @@ msgstr "Aloita valitsemalla laite luettelosta."
 msgid "Send"
 msgstr "Lähetä"
 
+#, fuzzy
+#| msgid "Failed to send %lld files"
+msgid "Send %lld file(s) to"
+msgstr "%lld tiedoston lähettäminen epäonnistui"
+
 msgid "Send Double Left Click"
 msgstr "Lähetä vasemman painikkeen napsautus"
 
@@ -742,6 +769,10 @@ msgstr "Lähetetään tiedostoa %lld/%lld"
 
 msgid "Settings"
 msgstr "Asetukset"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 msgid "Share/File Transfer"
 msgstr "Jako/tiedostonsiirto"
@@ -801,6 +832,10 @@ msgstr ""
 "Yllä olevia asetuksia ei voi kumota, ja ne vaativat sovelluksen "
 "uudelleenkäynnistyksen tullakseen voimaan."
 
+#, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -840,9 +875,6 @@ msgstr "Toggle Keyboard"
 msgid "Troubleshooting"
 msgstr "Vian etsintä"
 
-msgid "Unknown Theme"
-msgstr "Tuntematon teema"
-
 msgid "Unpair"
 msgstr "Pura paritus"
 
@@ -864,6 +896,10 @@ msgstr "Versio: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Odotetaan %lld muun tiedoston alkavan siirron"
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "Odotetaan lokeja…"
 
@@ -879,6 +915,10 @@ msgstr "Wiki ja käyttöopas"
 msgid "Yes, Unpair"
 msgstr "Kyllä, pura paritus"
 
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -892,6 +932,18 @@ msgstr "nimetön"
 
 msgid "© KDE Community & contributors"
 msgstr "© KDE-yhteisö ja avustajat"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "%@ iOSille"
+
+#~ msgid "Debug mode"
+#~ msgstr "Virheenpaikannustila"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "Aktivoi virheenpaikannustila kaksoisnapauttamalla"
+
+#~ msgid "Unknown Theme"
+#~ msgstr "Tuntematon teema"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "Leikepöytä: tahdistus"

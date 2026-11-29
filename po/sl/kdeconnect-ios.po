@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-09-22 07:09+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: \n"
@@ -20,6 +20,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "**KDE Connect** za iOS"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "Priprava predstavnosti…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr "Odkrijte in povežite se z drugimi napravami z uporabo KDE Connect."
@@ -31,9 +54,6 @@ msgstr ""
 
 msgid "%@ and %lld other files"
 msgstr "%@ in %lld drugih datotek"
-
-msgid "%@ for iOS"
-msgstr "%@ za iOS"
 
 msgid "**KDE Connect** for iOS"
 msgstr "**KDE Connect** za iOS"
@@ -202,9 +222,6 @@ msgstr "Temno"
 msgid "Debug"
 msgstr "Odpravljanje napak"
 
-msgid "Debug mode"
-msgstr "Način odpravljanja napak"
-
 msgid "Debugging device discovery"
 msgstr "Odkrivanje naprav za odpravljanje napak"
 
@@ -279,9 +296,6 @@ msgstr "Doniraj"
 
 msgid "Done"
 msgstr "Končano"
-
-msgid "Double tap to activate debug mode"
-msgstr "Dvakrat se dotaknite za aktivacijo načina odpravljanja napak"
 
 msgid "Double tap to activate debugging device discovery"
 msgstr ""
@@ -530,6 +544,14 @@ msgstr "V redu"
 msgid "On-Click Haptic Style"
 msgstr "Haptični odziv ob kliku"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "Drugo"
@@ -692,6 +714,11 @@ msgstr "Za začetek izberite napravo s seznama naprav."
 msgid "Send"
 msgstr "Pošlji"
 
+#, fuzzy
+#| msgid "Failed to send %lld files"
+msgid "Send %lld file(s) to"
+msgstr "%lld datotek ni bilo mogoče poslati"
+
 msgid "Send Double Left Click"
 msgstr "Pošlji dvojni levi klik"
 
@@ -724,6 +751,10 @@ msgstr "Pošiljanje datoteke %lld od %lld"
 
 msgid "Settings"
 msgstr "Nastavitve"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 msgid "Share/File Transfer"
 msgstr "Deli/Prenos datotek"
@@ -781,6 +812,10 @@ msgstr ""
 "Zgornje možnosti so nepreklicne in zahtevajo popoln ponovni zagon "
 "aplikacije, da začnejo veljati."
 
+#, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -816,9 +851,6 @@ msgstr "Preklopi tipkovnico"
 msgid "Troubleshooting"
 msgstr "Odpravljanje težav"
 
-msgid "Unknown Theme"
-msgstr "Neznana tema"
-
 msgid "Unpair"
 msgstr "Prekini povezavo"
 
@@ -840,6 +872,10 @@ msgstr "Različica: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Čakanje na začetek prenosa %lld drugih datotek"
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "Čakanje na dnevnike..."
 
@@ -855,6 +891,10 @@ msgstr "Wiki in uporabniški priročnik"
 msgid "Yes, Unpair"
 msgstr "Da, prekini povezavo"
 
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -868,6 +908,18 @@ msgstr "brez naslova"
 
 msgid "© KDE Community & contributors"
 msgstr "© Skupnost KDE in sodelavci"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "%@ za iOS"
+
+#~ msgid "Debug mode"
+#~ msgstr "Način odpravljanja napak"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "Dvakrat se dotaknite za aktivacijo načina odpravljanja napak"
+
+#~ msgid "Unknown Theme"
+#~ msgstr "Neznana tema"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "Odložišče: Sinhronizacija"

@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-10-11 03:25+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -33,6 +33,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "iOSerako **KDE Connect**"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "Media prestatzen…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr ""
@@ -46,9 +69,6 @@ msgstr ""
 
 msgid "%@ and %lld other files"
 msgstr "%@ eta beste %lld fitxategi"
-
-msgid "%@ for iOS"
-msgstr "iOSerako %@"
 
 msgid "**KDE Connect** for iOS"
 msgstr "iOSerako **KDE Connect**"
@@ -218,9 +238,6 @@ msgstr "Iluna"
 msgid "Debug"
 msgstr "Arazketa"
 
-msgid "Debug mode"
-msgstr "Arazketa-modua"
-
 msgid "Debugging device discovery"
 msgstr "Gailuak aurkitzeko prozesua araztea"
 
@@ -295,9 +312,6 @@ msgstr "Dohaintza egin"
 
 msgid "Done"
 msgstr "Eginda"
-
-msgid "Double tap to activate debug mode"
-msgstr "Arazketa-modua aktibatzeko, tak bikoitza egin"
 
 msgid "Double tap to activate debugging device discovery"
 msgstr "Gailuak aurkitzeko prozesuaren arazketa aktibatzeko, tak bikoitza egin"
@@ -544,6 +558,14 @@ msgstr "Ados"
 msgid "On-Click Haptic Style"
 msgstr "Klik egitean emandako erantzun haptikoaren estiloa"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "Bestelakoa"
@@ -709,6 +731,11 @@ msgstr "Hasteko, «Gailuak» zerrendako gailu bat hautatu."
 msgid "Send"
 msgstr "Bidali"
 
+#, fuzzy
+#| msgid "Failed to send %lld files"
+msgid "Send %lld file(s) to"
+msgstr "%lld fitxategi bidaltzeak huts egin du"
+
 msgid "Send Double Left Click"
 msgstr "Ezkerreko klik bikoitza bidali"
 
@@ -741,6 +768,10 @@ msgstr "%lld / %lld fitxategia bidaltzen"
 
 msgid "Settings"
 msgstr "Ezarpenak"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 msgid "Share/File Transfer"
 msgstr "Partekatu/Fitxategi-transferentzia"
@@ -798,6 +829,10 @@ msgstr ""
 "Goiko aukerak itzulezinak dira, eta indarrean sartzeko aplikazioa erabat "
 "berrabiarazi behar da."
 
+#, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -833,9 +868,6 @@ msgstr "Teklatua erakutsi/ezkutatu"
 msgid "Troubleshooting"
 msgstr "Arazoak konpontzea"
 
-msgid "Unknown Theme"
-msgstr "Gai ezezaguna"
-
 msgid "Unpair"
 msgstr "Parekatzea desegin"
 
@@ -857,6 +889,10 @@ msgstr "Bertsioa: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Beste %lld fitxategiren transferentzia hasteko zain"
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "Egunkarien zain…"
 
@@ -872,6 +908,10 @@ msgstr "Wikia eta erabiltzailearen eskuliburua"
 msgid "Yes, Unpair"
 msgstr "Bai, parekatzea desegin"
 
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -885,6 +925,18 @@ msgstr "izengabea"
 
 msgid "© KDE Community & contributors"
 msgstr "© KDE komunitatea eta kolaboratzaileak"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "iOSerako %@"
+
+#~ msgid "Debug mode"
+#~ msgstr "Arazketa-modua"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "Arazketa-modua aktibatzeko, tak bikoitza egin"
+
+#~ msgid "Unknown Theme"
+#~ msgstr "Gai ezezaguna"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "Arbela: sinkronizatu"

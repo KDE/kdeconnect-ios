@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kde-l 10n\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-10-28 10:57+0100\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <opensuse-translation@opensuse.org>\n"
@@ -19,6 +19,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "**KDE Connect** pre iOS"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "Pripravujú sa médiá…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr "Objavujte iné zariadenia a pripájajte sa k nim pomocou KDE Connect."
@@ -29,9 +52,6 @@ msgstr "Ukladať prijaté obrázky do knižnice fotiek namiesto aplikácie Súbo
 
 msgid "%@ and %lld other files"
 msgstr "%@ a ďalšie súbory (%lld)"
-
-msgid "%@ for iOS"
-msgstr "%@ pre iOS"
 
 msgid "**KDE Connect** for iOS"
 msgstr "**KDE Connect** pre iOS"
@@ -200,9 +220,6 @@ msgstr "Tmavá"
 msgid "Debug"
 msgstr "Ladenie"
 
-msgid "Debug mode"
-msgstr "Režim ladenia"
-
 msgid "Debugging device discovery"
 msgstr "Ladenie objavovania zariadení"
 
@@ -277,9 +294,6 @@ msgstr "Prispieť"
 
 msgid "Done"
 msgstr "Hotovo"
-
-msgid "Double tap to activate debug mode"
-msgstr "Dvojitým ťuknutím zapnete režim ladenia"
 
 msgid "Double tap to activate debugging device discovery"
 msgstr "Dvojitým ťuknutím zapnete ladenie objavovania zariadení"
@@ -525,6 +539,14 @@ msgstr "OK"
 msgid "On-Click Haptic Style"
 msgstr "Štýl haptickej odozvy pri kliknutí"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "Iné"
@@ -690,6 +712,11 @@ msgstr "Začnite výberom zariadenia zo zoznamu Zariadenia."
 msgid "Send"
 msgstr "Odoslať"
 
+#, fuzzy
+#| msgid "Failed to send %lld files"
+msgid "Send %lld file(s) to"
+msgstr "Nepodarilo sa odoslať súbory (%lld)"
+
 msgid "Send Double Left Click"
 msgstr "Poslať dvojklik ľavým"
 
@@ -722,6 +749,10 @@ msgstr "Odosiela sa súbor %lld z %lld"
 
 msgid "Settings"
 msgstr "Nastavenia"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 msgid "Share/File Transfer"
 msgstr "Zdieľanie/Prenos súborov"
@@ -779,6 +810,10 @@ msgstr ""
 "Voľby vyššie sú nevratné a vyžadujú úplný reštart aplikácie, aby sa "
 "prejavili."
 
+#, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -814,9 +849,6 @@ msgstr "Prepnúť klávesnicu"
 msgid "Troubleshooting"
 msgstr "Riešenie problémov"
 
-msgid "Unknown Theme"
-msgstr "Neznáma téma"
-
 msgid "Unpair"
 msgstr "Zrušiť spárovanie"
 
@@ -838,6 +870,10 @@ msgstr "Verzia: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Čaká sa na začatie prenosu ďalších súborov (%lld)"
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "Čaká sa na záznamy..."
 
@@ -853,6 +889,10 @@ msgstr "Wiki a používateľská príručka"
 msgid "Yes, Unpair"
 msgstr "Áno, zrušiť spárovanie"
 
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -866,6 +906,18 @@ msgstr "bez názvu"
 
 msgid "© KDE Community & contributors"
 msgstr "© komunita KDE a prispievatelia"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "%@ pre iOS"
+
+#~ msgid "Debug mode"
+#~ msgstr "Režim ladenia"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "Dvojitým ťuknutím zapnete režim ladenia"
+
+#~ msgid "Unknown Theme"
+#~ msgstr "Neznáma téma"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "Schránka: synchronizácia"

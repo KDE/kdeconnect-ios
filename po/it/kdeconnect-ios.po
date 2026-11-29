@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-09-21 16:25+0200\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -20,6 +20,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "**KDE Connect** per iOS"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "Preparazione media…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr "Rileva altri dispositivi e connettiti ad essi utilizzando KDE Connect."
@@ -32,9 +55,6 @@ msgstr ""
 
 msgid "%@ and %lld other files"
 msgstr "%@ e altri %lld file"
-
-msgid "%@ for iOS"
-msgstr "%@ per iOS"
 
 msgid "**KDE Connect** for iOS"
 msgstr "**KDE Connect** per iOS"
@@ -205,9 +225,6 @@ msgstr "Scuro"
 msgid "Debug"
 msgstr "Debug"
 
-msgid "Debug mode"
-msgstr "Modalità debug"
-
 msgid "Debugging device discovery"
 msgstr "Debug del rilevamento dei dispositivi"
 
@@ -283,9 +300,6 @@ msgstr "Fai una donazione"
 
 msgid "Done"
 msgstr "Completato"
-
-msgid "Double tap to activate debug mode"
-msgstr "Tocca due volte per attivare la modalità di debug"
 
 msgid "Double tap to activate debugging device discovery"
 msgstr ""
@@ -534,6 +548,14 @@ msgstr "OK"
 msgid "On-Click Haptic Style"
 msgstr "Stile aptico al clic"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "Altro"
@@ -699,6 +721,11 @@ msgstr "Seleziona un dispositivo dall'elenco dei dispositivi per iniziare."
 msgid "Send"
 msgstr "Invia"
 
+#, fuzzy
+#| msgid "Failed to send %lld files"
+msgid "Send %lld file(s) to"
+msgstr "Impossibile inviare %lld file"
+
 msgid "Send Double Left Click"
 msgstr "Invia doppio clic sinistro"
 
@@ -731,6 +758,10 @@ msgstr "Invio del file %lld di %lld"
 
 msgid "Settings"
 msgstr "Impostazioni"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 msgid "Share/File Transfer"
 msgstr "Condivisione/Trasferimento file"
@@ -788,6 +819,10 @@ msgstr ""
 "Le opzioni di cui sopra sono irreversibili e richiedono un riavvio completo "
 "dell'applicazione per diventare effettive."
 
+#, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -823,9 +858,6 @@ msgstr "Attiva/Disattiva tastiera"
 msgid "Troubleshooting"
 msgstr "Risoluzione dei problemi"
 
-msgid "Unknown Theme"
-msgstr "Tema sconosciuto"
-
 msgid "Unpair"
 msgstr "Disassocia"
 
@@ -847,6 +879,10 @@ msgstr "Versione: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "In attesa dell'avvio del trasferimento di altri %lld file"
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "In attesa dei registri..."
 
@@ -862,6 +898,10 @@ msgstr "Wiki e manuale utente"
 msgid "Yes, Unpair"
 msgstr "Sì, disassocia"
 
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -876,6 +916,18 @@ msgstr "senza titolo"
 
 msgid "© KDE Community & contributors"
 msgstr "© - Comunità KDE e collaboratori"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "%@ per iOS"
+
+#~ msgid "Debug mode"
+#~ msgstr "Modalità debug"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "Tocca due volte per attivare la modalità di debug"
+
+#~ msgid "Unknown Theme"
+#~ msgstr "Tema sconosciuto"
 
 #~ msgid "Clipboard: Sync"
 #~ msgstr "Appunti: sincronizzazione"

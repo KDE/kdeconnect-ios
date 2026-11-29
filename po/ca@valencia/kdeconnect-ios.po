@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeconnect-ios static messages\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 14:14+0200\n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
 "PO-Revision-Date: 2026-11-23 11:58+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -26,6 +26,29 @@ msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
+#. Bundle name
+#, fuzzy
+#| msgid "**KDE Connect** for iOS"
+msgid "KDE Connect Share Extension"
+msgstr "**KDE Connect** per a iOS"
+
+#, fuzzy
+msgid "KDE Connect can't access its shared storage."
+msgstr "KDE Connect can't access its shared storage."
+
+#, fuzzy
+msgid "None of the shared items could be read."
+msgstr "None of the shared items could be read."
+
+#, fuzzy
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr "Open KDE Connect to choose the device to send the files to."
+
+#, fuzzy
+#| msgid "Preparing Media…"
+msgid "Preparing files…"
+msgstr "S'està preparant el multimèdia…"
+
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
 msgstr "Descobriu i connecteu amb altres dispositius utilitzant KDE Connect."
@@ -38,9 +61,6 @@ msgstr ""
 
 msgid "%@ and %lld other files"
 msgstr "%@ i %lld altres fitxers"
-
-msgid "%@ for iOS"
-msgstr "%@ per a iOS"
 
 msgid "**KDE Connect** for iOS"
 msgstr "**KDE Connect** per a iOS"
@@ -212,9 +232,6 @@ msgstr "Fosc"
 msgid "Debug"
 msgstr "Depuració"
 
-msgid "Debug mode"
-msgstr "Mode de depuració"
-
 msgid "Debugging device discovery"
 msgstr "Depuració del descobriment de dispositius"
 
@@ -290,9 +307,6 @@ msgstr "Donació"
 
 msgid "Done"
 msgstr "Fet"
-
-msgid "Double tap to activate debug mode"
-msgstr "Toc doble per a activar el mode de depuració"
 
 msgid "Double tap to activate debugging device discovery"
 msgstr "Toc doble per a activar la depuració del descobriment de dispositius"
@@ -544,6 +558,14 @@ msgstr "D'acord"
 msgid "On-Click Haptic Style"
 msgstr "Estil hàptic al clic"
 
+#, fuzzy
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+
 #. Unknown haptic feedback level
 msgid "Other"
 msgstr "Altres"
@@ -708,6 +730,11 @@ msgstr "Trieu un dispositiu de la llista de dispositius per a començar."
 msgid "Send"
 msgstr "Envia"
 
+#, fuzzy
+#| msgid "Failed to send %lld files"
+msgid "Send %lld file(s) to"
+msgstr "Ha fallat mentre s'enviava %lld fitxers"
+
 msgid "Send Double Left Click"
 msgstr "Envia un doble clic esquerre"
 
@@ -740,6 +767,10 @@ msgstr "S'està enviant el fitxer %lld de %lld"
 
 msgid "Settings"
 msgstr "Configuració"
+
+#, fuzzy
+msgid "Share"
+msgstr "Share"
 
 msgid "Share/File Transfer"
 msgstr "Compartiu/transferència de fitxers"
@@ -797,6 +828,10 @@ msgstr ""
 "Les opcions anteriors són irreversibles i requerixen un reinici complet de "
 "l'aplicació perquè tinguen efecte."
 
+#, fuzzy
+msgid "There are no commands registered"
+msgstr "There are no commands registered"
+
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
@@ -833,9 +868,6 @@ msgstr "Canvia el teclat"
 msgid "Troubleshooting"
 msgstr "Solució de problemes"
 
-msgid "Unknown Theme"
-msgstr "Tema desconegut"
-
 msgid "Unpair"
 msgstr "Desaparella"
 
@@ -860,6 +892,10 @@ msgstr "Versió: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "S'està esperant que altres %lld fitxers comencen a transferir-se"
 
+#, fuzzy
+msgid "Waiting for a device to connect…"
+msgstr "Waiting for a device to connect…"
+
 msgid "Waiting for logs..."
 msgstr "S'estan esperant els registres…"
 
@@ -875,6 +911,10 @@ msgstr "Wiki i Manual d'usuari"
 msgid "Yes, Unpair"
 msgstr "Sí, desaparella"
 
+#, fuzzy
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr "You can add new commands in the KDE Connect System Settings"
+
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
@@ -889,3 +929,15 @@ msgstr "sense títol"
 
 msgid "© KDE Community & contributors"
 msgstr "© La comunitat KDE & contributors"
+
+#~ msgid "%@ for iOS"
+#~ msgstr "%@ per a iOS"
+
+#~ msgid "Debug mode"
+#~ msgstr "Mode de depuració"
+
+#~ msgid "Double tap to activate debug mode"
+#~ msgstr "Toc doble per a activar el mode de depuració"
+
+#~ msgid "Unknown Theme"
+#~ msgstr "Tema desconegut"
