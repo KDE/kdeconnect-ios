@@ -1,0 +1,826 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-29 00:12+0200\n"
+"PO-Revision-Date: 2026-11-29 16:33+0100\n"
+"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
+"Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
+
+#. Bundle display name
+#. Bundle name
+msgctxt ""
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+#. Bundle name
+msgid "KDE Connect Share Extension"
+msgstr ""
+
+msgid "KDE Connect can't access its shared storage."
+msgstr ""
+
+msgid "None of the shared items could be read."
+msgstr ""
+
+msgid "Open KDE Connect to choose the device to send the files to."
+msgstr ""
+
+msgid "Preparing files…"
+msgstr ""
+
+#. Privacy - Local Network Usage Description
+msgid "Discover and connect to other devices using KDE Connect."
+msgstr ""
+
+#. Privacy - Photo Library Additions Usage Description
+msgid "Save received images to your Photo Library instead of the Files app."
+msgstr ""
+
+msgid "%@ and %lld other files"
+msgstr ""
+
+msgid "**KDE Connect** for iOS"
+msgstr ""
+
+msgid "+"
+msgstr "+"
+
+msgid "-"
+msgstr "-"
+
+msgid "?"
+msgstr "?"
+
+msgid "About"
+msgstr "შესახებ"
+
+msgid "Actions"
+msgstr "ქმედებები"
+
+msgid ""
+"Add the local IP addresses of other devices here if they're having trouble "
+"appearing in the automatic discovery."
+msgstr ""
+
+msgid "Advanced"
+msgstr "დამატებით"
+
+msgid "Advanced Settings"
+msgstr "დამატებითი პარამეტრები"
+
+msgid "All Messages"
+msgstr "ყველა შეტყობინება"
+
+msgid "Also written by %@"
+msgstr ""
+
+#. Please use 朱智语 in languages with these characters.
+msgid "Apollo Zhu"
+msgstr ""
+
+msgid "App Icon"
+msgstr "აპის ხატულა"
+
+msgid "App Icon:"
+msgstr ""
+
+msgid "App Theme:"
+msgstr ""
+
+msgid "Application"
+msgstr "აპლიკაცია"
+
+msgid ""
+"As an open source project, we believe it is important to be transparent "
+"about our current and future plans to bring KDE Connect iOS into line with "
+"all other platforms."
+msgstr ""
+
+msgid ""
+"Authorize Photos access using the Settings app to save received photos and "
+"videos to your photo library"
+msgstr ""
+
+msgid "Available themes"
+msgstr ""
+
+msgid "Background Activity"
+msgstr "ფონური აქტივობა"
+
+msgid "Battery Level"
+msgstr "ელემენტის მუხტის დონე"
+
+msgid "Battery Plugin Disabled"
+msgstr ""
+
+msgid "Battery Status"
+msgstr ""
+
+msgid "Can't find your devices here?"
+msgstr ""
+
+msgid "Cancel"
+msgstr "გაუქმება"
+
+msgid "Category: %@"
+msgstr ""
+
+msgid "Change System Volume"
+msgstr ""
+
+msgid "Check out the merge requests"
+msgstr ""
+
+msgid "Choose App Icon"
+msgstr ""
+
+msgid "Chores"
+msgstr ""
+
+msgid "Classic"
+msgstr "კლასიკური"
+
+msgid "Clear Cache"
+msgstr "კეშის გასუფთავება"
+
+msgid "Clipboard Sync"
+msgstr "ბუფერის სინქრონიზაცია"
+
+msgid "Clipboard: Push & Receive Text"
+msgstr ""
+
+msgid "Configure Devices By IP"
+msgstr ""
+
+msgid "Configure Devices by IP:"
+msgstr ""
+
+msgid "Connect"
+msgstr "დაკავშირება"
+
+msgid "Connected Devices"
+msgstr "მიერთებული მოწყობილობები"
+
+msgid "Connectivity Report"
+msgstr ""
+
+msgid "Contacts"
+msgstr "კონტაქტები"
+
+msgid "Contribute to KDE Connect"
+msgstr ""
+
+msgid "Contributors"
+msgstr "შემომწირავები"
+
+msgid "Control Multimedia Players"
+msgstr ""
+
+msgid "Copy path to the folder containing received files"
+msgstr ""
+
+msgid "Currently maintained by %@"
+msgstr ""
+
+msgid "Currently, the app must stay in the foreground to work properly"
+msgstr ""
+
+msgid "Cursor Sensitivity"
+msgstr ""
+
+msgid "DANGEROUS OPTIONS"
+msgstr ""
+
+msgid "Dark"
+msgstr "მუქი"
+
+msgid "Debug"
+msgstr "გამართვა"
+
+msgid "Debugging device discovery"
+msgstr ""
+
+msgid "Default"
+msgstr "ნაგულისხმევი"
+
+msgid ""
+"Delete all saved settings and devices. Requires the app to be fully "
+"restarted."
+msgstr ""
+
+msgid "Delete host certificate"
+msgstr ""
+
+msgid ""
+"Delete the host's certificate and re-generate it upon restart. Requires the "
+"app to be fully restarted. NOTE: this will make the device unable to connect "
+"with previously connected devices. You must unpair this device from the "
+"other remote devices and pair them again."
+msgstr ""
+
+msgid "Developer"
+msgstr "პროგრამისტი"
+
+msgid "Device"
+msgstr "მოწყობილობა"
+
+msgid "Device Discovery"
+msgstr ""
+
+msgid "Device IP"
+msgstr "მოწყობილობის IP"
+
+msgid "Device Name"
+msgstr "მოწყობილობის სახელი"
+
+msgid "Device Name:"
+msgstr "მოწყობილობის სახელი:"
+
+msgid "Device Offline"
+msgstr ""
+
+msgid "Device Status"
+msgstr "მოწყობილობის სტატუსი"
+
+msgid "Device name"
+msgstr "მოწყობილობის სახელი"
+
+msgid "Devices"
+msgstr "მოწყობილობები"
+
+msgid "Direct Handshake Devices"
+msgstr ""
+
+msgid "Disable UDP Broadcast"
+msgstr ""
+
+msgid "Discovered Devices"
+msgstr ""
+
+msgid "Do Not Pair"
+msgstr ""
+
+msgid "Donate"
+msgstr "შემოწირულობა"
+
+msgid "Done"
+msgstr "მზადაა"
+
+msgid "Double tap to activate debugging device discovery"
+msgstr ""
+
+msgid "Enable/Disable Plugins"
+msgstr ""
+
+msgid "Encryption Info"
+msgstr "დაშიფვრის ინფორმაცია"
+
+msgid "Erase saved devices cache"
+msgstr ""
+
+msgid "Error"
+msgstr "შეცდომა"
+
+msgid "Error Occured"
+msgstr ""
+
+msgid "Errors and Faults"
+msgstr ""
+
+msgid "Exit Presentation"
+msgstr ""
+
+msgid "Experimental functionalities"
+msgstr ""
+
+msgid "Failed to Change Icon"
+msgstr ""
+
+msgid "Failed to receive %lld files"
+msgstr ""
+
+msgid "Failed to receive from %@"
+msgstr ""
+
+msgid "Failed to send %lld files"
+msgstr ""
+
+msgid "Failed to send to %@"
+msgstr ""
+
+msgid "Fault"
+msgstr "ჩავარდნა"
+
+msgid "Features"
+msgstr "თვისებები"
+
+msgid "File Transfers"
+msgstr "ფაილის გადაწერები"
+
+msgid "Files"
+msgstr "ფაილები"
+
+msgid "Find My Phone Mode"
+msgstr ""
+
+msgid "Find My Phone initiated from a remote device"
+msgstr ""
+
+msgid "Forget all"
+msgstr "ყველას დავიწყება"
+
+msgid "From %@"
+msgstr ""
+
+msgid "General"
+msgstr "ზოგადი"
+
+msgid "Go FullScreen"
+msgstr ""
+
+msgid "Haptics Style"
+msgstr ""
+
+#. Hard haptic feedback level
+msgid "Heavy"
+msgstr "მძიმე"
+
+msgid "Help"
+msgstr "დახმარება"
+
+msgid "Hide Haptics Style Selector"
+msgstr ""
+
+msgid "Hide Sensitivity Slider"
+msgstr ""
+
+msgid "I FOUND IT!"
+msgstr ""
+
+msgid ""
+"If KDE Connect is having trouble discovering other devices, you can try a "
+"combination of the following solutions:\n"
+"\n"
+"1. \"Refresh Discovery\" through the %@ menu or pull to refresh the Devices "
+"list, on this and the other devices.\n"
+"\n"
+"2. Make sure the other devices are also running KDE Connect and are "
+"connected to the same network as this device.\n"
+"\n"
+"3. Manually add the other devices through the \"Configure Devices By IP\" "
+"option in the %@ menu, and then \"Refresh Discovery.\"\n"
+"\n"
+"4. Check other solutions on the User Manual, such as configuring the "
+"firewalls of the other devices:\n"
+msgstr ""
+
+msgid ""
+"If a remembered device is already online but not shown here, try Refresh "
+"Discovery."
+msgstr ""
+
+msgid ""
+"If there are phantom devices or something just doesn't behave correctly, "
+"erasing all saved devices data might fix it. Requires the app to be fully "
+"restarted."
+msgstr ""
+
+msgid "In progress"
+msgstr "მიმდინარეობს"
+
+msgid "Incoming Pairing Request"
+msgstr ""
+
+msgid "Info"
+msgstr "ინფორმაცია"
+
+msgid "Information"
+msgstr "ინფორმაცია"
+
+msgid "Initiate Pairing?"
+msgstr ""
+
+msgid "Invalid"
+msgstr "არასწორი"
+
+msgid "License"
+msgstr "ლიცენზია"
+
+#. Light haptic feedback level
+msgid "Light"
+msgstr "ღია"
+
+msgid "Logs"
+msgstr "ჟურნალი"
+
+msgid "Logs for %@"
+msgstr ""
+
+msgid "Manage received files in the Files app"
+msgstr ""
+
+msgid "Maybe with Apple Notification Center Service (ACNS)"
+msgstr ""
+
+#. Medium haptic feedback level
+msgid "Medium"
+msgstr "საშუალო"
+
+msgid ""
+"Move a finger on the screen to move the mouse cursor. Tap with one finger "
+"for left click. Tap with two fingers for right click. Use a long press to "
+"activate drag'n drop. Or use the menu on the top right to directly send "
+"clicks.\n"
+"\n"
+"Drag with one finger from the “Scroll Wheel” above to scroll both vertically "
+"and horizontally. Tap on the “Scroll Wheel” for middle click."
+msgstr ""
+
+msgid ""
+"Multi-platform app that allows your devices to communicate (e.g., your phone "
+"and your computer)"
+msgstr ""
+
+msgid "Network Packet Composer"
+msgstr ""
+
+msgid "Nice"
+msgstr "ნისი"
+
+msgid "No additional devices are discovered on this network."
+msgstr ""
+
+msgid "No battery detected in device"
+msgstr ""
+
+msgid "No currently connected devices."
+msgstr ""
+
+msgid "No device discovered in the current network."
+msgstr ""
+
+msgid "No matching logs yet"
+msgstr ""
+
+msgid "No, Stay Paired"
+msgstr ""
+
+msgid "Not yet implemented"
+msgstr "ჯერ განხორციელებული არაა"
+
+msgid "Notice"
+msgstr "გაფრთხილება"
+
+msgid "Notifications sync"
+msgstr ""
+
+msgid "OK"
+msgstr "დიახ"
+
+msgid "On-Click Haptic Style"
+msgstr ""
+
+msgid ""
+"Only connected devices with the Share plugin enabled are shown. If a device "
+"is missing, pull down or tap Refresh Discovery."
+msgstr ""
+
+#. Unknown haptic feedback level
+msgid "Other"
+msgstr "სხვა"
+
+msgid "Out-App Notification:"
+msgstr ""
+
+msgid "Packet Body"
+msgstr ""
+
+msgid "Packet Tag"
+msgstr ""
+
+msgid "Packet Type"
+msgstr ""
+
+msgid "Pair"
+msgstr "წყვილი"
+
+msgid ""
+"Pair request from '%@'\n"
+"Verification key: %@"
+msgstr ""
+
+msgid "Pairing Complete"
+msgstr ""
+
+msgid "Pairing Rejected"
+msgstr ""
+
+msgid "Pairing Timed Out"
+msgstr ""
+
+msgid "Pairing with '%@' failed"
+msgstr ""
+
+msgid "Pairing with '%@' succeeded"
+msgstr ""
+
+msgid "Peer"
+msgstr "პარტნიორი"
+
+msgid "Ping"
+msgstr "პინგი"
+
+msgid "Ping received from a connected device."
+msgstr ""
+
+msgid "Ping!"
+msgstr "პინგ!"
+
+msgid "Playground"
+msgstr "საცდელი ფუნქციები"
+
+msgid "Plugin Settings"
+msgstr "მოდულის პარამეტრები"
+
+msgid "Plugins If Reachable"
+msgstr ""
+
+msgid "Pointer Sensitivity"
+msgstr "კურსორის მგრძნობიარობა"
+
+msgid "Preparing Media…"
+msgstr ""
+
+msgid "Presentation remote"
+msgstr ""
+
+msgid "Preview: "
+msgstr "გადახედვა: "
+
+msgid "Previously connected devices will appear here."
+msgstr ""
+
+msgid "Push Local Clipboard"
+msgstr ""
+
+msgid "Reason: %@"
+msgstr ""
+
+msgid ""
+"Received photos and videos will be saved to the Files app because you can't "
+"grant us access to your photo library."
+msgstr ""
+
+msgid "Receiving"
+msgstr "მიღება"
+
+msgid "Receiving file %lld of %lld"
+msgstr ""
+
+msgid "Refresh Discovery"
+msgstr ""
+
+msgid "Remembered Devices"
+msgstr "დამახსოვრებული მოწყობილობები"
+
+msgid "Remote Browse Files"
+msgstr ""
+
+msgid "Remote Input"
+msgstr ""
+
+msgid "Remote Mouse and Keyboard Control"
+msgstr ""
+
+msgid "Report Bug"
+msgstr "შეცდომის ანგარიში"
+
+msgid "Request to pair with '%@'"
+msgstr ""
+
+msgid "Restart Discovery"
+msgstr ""
+
+#. Rigid haptic feedback level
+msgid "Rigid"
+msgstr ""
+
+msgid "Ring Device"
+msgstr ""
+
+msgid "Ring/Find My Phone"
+msgstr ""
+
+msgid "Rounded Rectangle"
+msgstr "მომრგვალებული მართკუთხედი"
+
+msgid "Run Command"
+msgstr "გაშვების ბრძანება"
+
+msgid ""
+"SHA256 fingerprint of your device certificate is:\n"
+"%@\n"
+"\n"
+"SHA256 fingerprint of remote device certificate is: \n"
+"%@"
+msgstr ""
+
+msgid "Save photos to the photo library"
+msgstr ""
+
+msgid "Save videos to the photo library"
+msgstr ""
+
+msgid "Select a device from the Devices list to start."
+msgstr ""
+
+msgid "Send"
+msgstr "გაგზავნა"
+
+msgid "Send %lld file(s) to"
+msgstr ""
+
+msgid "Send Double Left Click"
+msgstr ""
+
+msgid "Send Files"
+msgstr "ფაილების გაგზავნა"
+
+msgid "Send Left Hold"
+msgstr ""
+
+msgid "Send Middle Click"
+msgstr "შუა წკაპის გაგზავნა"
+
+msgid "Send Photos and Videos"
+msgstr ""
+
+msgid "Send Ping"
+msgstr "პინგის გაგზავნა"
+
+msgid "Send Right Click"
+msgstr "მარჯვენა წკაპის გაგზავნა"
+
+msgid "Send Single Left Click"
+msgstr ""
+
+msgid "Sending"
+msgstr "გაგზავნა"
+
+msgid "Sending file %lld of %lld"
+msgstr ""
+
+msgid "Settings"
+msgstr "მორგება"
+
+msgid "Share"
+msgstr "გაზიარება"
+
+msgid "Share/File Transfer"
+msgstr ""
+
+msgid "Share: Receive File, Text, and URL"
+msgstr ""
+
+msgid "Share: Send File"
+msgstr ""
+
+msgid "Share: Send Text & URL"
+msgstr ""
+
+msgid "Show Haptics Style Selector"
+msgstr ""
+
+msgid "Show Received Files in Finder"
+msgstr ""
+
+msgid "Show Sensitivity Slider"
+msgstr ""
+
+msgid "Slideshow Remote"
+msgstr ""
+
+#. Soft haptic feedback level
+msgid "Soft"
+msgstr "რბილი"
+
+msgid "Source Code"
+msgstr "საწყისი კოდი"
+
+msgid "Status"
+msgstr "სტატუსი"
+
+msgid "Supported"
+msgstr "მხარდაჭერილია"
+
+msgid "System Default"
+msgstr "სისტემის ნაგულისხმევი"
+
+msgid "Tap to start pairing"
+msgstr ""
+
+msgid "Telephony: SMS/Call Sync"
+msgstr ""
+
+msgid "The name of the device as recognized by KDE Connect"
+msgstr ""
+
+msgid ""
+"The options above are irreversible and require a complete app restart to "
+"take effect."
+msgstr ""
+
+msgid "There are no commands registered"
+msgstr "ბრძანება რეგისტრირებული არაა"
+
+msgid ""
+"These should be handled automatically, but you may manually perform some in "
+"case if they are not."
+msgstr ""
+
+msgid "These should work with little to no issues"
+msgstr ""
+
+msgid "Third-Party Libraries"
+msgstr ""
+
+msgid "This is likely not possible to implement on iOS"
+msgstr ""
+
+msgid "Through the system share sheet"
+msgstr ""
+
+msgid "To %@"
+msgstr ""
+
+msgid ""
+"To connect to remembered devices, make sure they are connected to the same "
+"network as this device."
+msgstr ""
+
+msgid "Toggle Keyboard"
+msgstr ""
+
+msgid "Troubleshooting"
+msgstr "პრობლემების გადაჭრა"
+
+msgid "Unpair"
+msgstr "დაწყვილების მოხსნა"
+
+msgid "Unpair With Device?"
+msgstr ""
+
+msgid "Unpair with %@?"
+msgstr ""
+
+msgid "Valid"
+msgstr "სწორია"
+
+msgid "Verification key: %@"
+msgstr ""
+
+msgid "Version: %@ (%@)"
+msgstr ""
+
+msgid "Waiting for %lld other files to start transferring"
+msgstr ""
+
+msgid "Waiting for a device to connect…"
+msgstr ""
+
+msgid "Waiting for logs..."
+msgstr ""
+
+msgid "Waiting to send"
+msgstr ""
+
+msgid "Website"
+msgstr "ვებგვერდი"
+
+msgid "Wiki & User Manual"
+msgstr ""
+
+msgid "Yes, Unpair"
+msgstr ""
+
+msgid "You can add new commands in the KDE Connect System Settings"
+msgstr ""
+
+msgid ""
+"You can enable or disable Plugins individually. Some Plugins have their own "
+"specific settings that can be found in their respective Views."
+msgstr ""
+
+#. Filename to use for an unnamed file
+msgid "untitled"
+msgstr "უსახელო"
+
+msgid "© KDE Community & contributors"
+msgstr ""

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kdeconnect-ios static messages\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-11-23 11:58+0100\n"
+"PO-Revision-Date: 2026-11-29 13:29+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -27,27 +27,21 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #. Bundle name
-#, fuzzy
-#| msgid "**KDE Connect** for iOS"
 msgid "KDE Connect Share Extension"
-msgstr "**KDE Connect** per a iOS"
+msgstr "Extensió compartida del KDE Connect"
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr "El KDE Connect no pot accedir al seu emmagatzematge compartit."
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr "No es pot pot llegir cap dels elements compartits."
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr ""
+"Obriu el KDE Connect per a triar el dispositiu al qual enviar els fitxers."
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "S'està preparant el multimèdia…"
+msgstr "S'estan preparant els fitxers…"
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -557,13 +551,13 @@ msgstr "D'acord"
 msgid "On-Click Haptic Style"
 msgstr "Estil hàptic al clic"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
+"Només es mostren els dispositius connectats amb el connector de compartició "
+"activat. Si manca un dispositiu, estireu cap avall o toqueu Actualitza el "
+"descobriment."
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -729,10 +723,8 @@ msgstr "Seleccioneu un dispositiu de la llista de dispositius per començar."
 msgid "Send"
 msgstr "Envia"
 
-#, fuzzy
-#| msgid "Failed to send %lld files"
 msgid "Send %lld file(s) to"
-msgstr "Ha fallat en enviar %lld fitxers"
+msgstr "Envia %lld fitxer/s a"
 
 msgid "Send Double Left Click"
 msgstr "Envia un doble clic esquerre"
@@ -767,9 +759,8 @@ msgstr "S'està enviant el fitxer %lld de %lld"
 msgid "Settings"
 msgstr "Configuració"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr "Comparteix"
 
 msgid "Share/File Transfer"
 msgstr "Compartició/transferència de fitxers"
@@ -827,9 +818,8 @@ msgstr ""
 "Les opcions anteriors són irreversibles i requereixen un reinici complet de "
 "l'aplicació perquè tinguin efecte."
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "No hi ha cap ordre registrada"
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -891,9 +881,8 @@ msgstr "Versió: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "S'està esperant que altres %lld fitxers comencin a transferir-se"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr "S'està esperant que es connecti un dispositiu…"
 
 msgid "Waiting for logs..."
 msgstr "S'estan esperant els registres..."
@@ -910,9 +899,8 @@ msgstr "Wiki i Manual d'usuari"
 msgid "Yes, Unpair"
 msgstr "Sí, desaparella"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr "Podeu afegir ordres noves a l'Arranjament del sistema del KDE Connect"
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "

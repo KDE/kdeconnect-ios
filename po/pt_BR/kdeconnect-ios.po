@@ -4,14 +4,14 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-11-23 05:22-0300\n"
+"PO-Revision-Date: 2026-11-29 05:52-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #. Bundle display name
@@ -21,27 +21,22 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #. Bundle name
-#, fuzzy
-#| msgid "**KDE Connect** for iOS"
 msgid "KDE Connect Share Extension"
-msgstr "**KDE Connect** para iOS"
+msgstr "Extensão de compartilhamento do KDE Connect"
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr "O KDE Connect não consegue acessar seu armazenamento compartilhado."
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr "Nenhum dos itens compartilhados pôde ser lido."
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr ""
+"Abra o KDE Connect para escolher o dispositivo para o qual deseja enviar os "
+"arquivos."
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "Preparando a mídia…"
+msgstr "Preparando os arquivos…"
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -546,13 +541,13 @@ msgstr "OK"
 msgid "On-Click Haptic Style"
 msgstr "Estilo de feedback tátil ao clicar"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
+"Apenas dispositivos conectados com o plugin de compartilhamento ativado são "
+"exibidos. Se um dispositivo não aparecer, puxe para baixo ou toque em "
+"\"Atualizar descoberta\"."
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -715,10 +710,8 @@ msgstr "Selecione um dispositivo na lista de dispositivos para começar."
 msgid "Send"
 msgstr "Enviar"
 
-#, fuzzy
-#| msgid "Failed to send %lld files"
 msgid "Send %lld file(s) to"
-msgstr "Falha ao enviar %lld arquivos"
+msgstr "Enviar %lld arquivo(s) para"
 
 msgid "Send Double Left Click"
 msgstr "Enviar clique duplo do botão esquerdo"
@@ -753,9 +746,8 @@ msgstr "Enviando arquivo %lld de %lld"
 msgid "Settings"
 msgstr "Configurações"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr "Compartilhar"
 
 msgid "Share/File Transfer"
 msgstr "Compartilhamento/Transferência de arquivos"
@@ -813,9 +805,8 @@ msgstr ""
 "As opções acima são irreversíveis e exigem a reinicialização completa do "
 "aplicativo para entrarem em vigor."
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "Não há comandos registrados"
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -873,9 +864,8 @@ msgstr "Versão: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Aguardando o início da transferência de outros %lld arquivos"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr "Aguardando a conexão de um dispositivo…"
 
 msgid "Waiting for logs..."
 msgstr "Aguardando pelos registros..."
@@ -892,9 +882,9 @@ msgstr "Wiki & Manual do usuário"
 msgid "Yes, Unpair"
 msgstr "Sim, cancelar pareamento"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr ""
+"Você pode adicionar novos comandos nas Configurações do Sistema KDE Connect"
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "

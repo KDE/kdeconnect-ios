@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-11-25 10:53+0100\n"
+"PO-Revision-Date: 2026-11-29 14:24+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -21,27 +21,22 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #. Bundle name
-#, fuzzy
-#| msgid "**KDE Connect** for iOS"
 msgid "KDE Connect Share Extension"
-msgstr "**KDE Connect** voor iOS"
+msgstr "KDE Connect share-extensie"
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr "KDE Connect heeft geen toegang tot zijn gedeelde (share) opslag."
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr "Geen van de gedeelde items konden gelezen worden."
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr ""
+"Open KDE Connect om het apparaat te kiezen waarnaar de bestanden te "
+"verzenden."
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "Media voorbereiden…"
+msgstr "Bestanden voorbereiden…"
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -537,13 +532,13 @@ msgstr "OK"
 msgid "On-Click Haptic Style"
 msgstr "Bij klikken in stijl Haptic"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
+"Alleen verbonden apparaten waarvoor de Share-plugin is ingeschakeld, worden "
+"weergegeven. Als een apparaat ontbreekt, trek dan het scherm omlaag of tik "
+"op Vernieuw Ontdekken."
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -706,10 +701,8 @@ msgstr "Selecteer een apparaat uit de lijst met apparaten om te beginnen."
 msgid "Send"
 msgstr "Verzenden"
 
-#, fuzzy
-#| msgid "Failed to send %lld files"
 msgid "Send %lld file(s) to"
-msgstr "Verzenden van %lld bestanden is mislukt"
+msgstr "Verstuur %lld bestanden naar"
 
 msgid "Send Double Left Click"
 msgstr "Dubbele linker muisklik verzenden"
@@ -744,7 +737,6 @@ msgstr "Bestand %lld van %lld wordt verzonden"
 msgid "Settings"
 msgstr "Instellingen"
 
-#, fuzzy
 msgid "Share"
 msgstr "Share"
 
@@ -752,7 +744,7 @@ msgid "Share/File Transfer"
 msgstr "Delen/bestandsoverdracht"
 
 msgid "Share: Receive File, Text, and URL"
-msgstr "Delen: bestand ontvangen, tekst en URL"
+msgstr "Share: bestand ontvangen, tekst en URL"
 
 msgid "Share: Send File"
 msgstr "Delen: bestand verzenden"
@@ -804,9 +796,8 @@ msgstr ""
 "De bovenstaande opties zijn onomkeerbaar en vereisen een volledige herstart "
 "van de toepassing om van kracht te worden."
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "Er zijn geen commando's geregistreerd"
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -864,9 +855,8 @@ msgstr "Versie: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Wachten tot de overdracht van %lld andere bestanden begint"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr "Wacht op een apparaat om te verbinden…"
 
 msgid "Waiting for logs..."
 msgstr "Wachten op logboeken..."
@@ -883,9 +873,10 @@ msgstr "Wiki & gebruikershandleiding"
 msgid "Yes, Unpair"
 msgstr "Ja, paring ongedaan maken"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr ""
+"U kunt nieuwe commando's in de instellingen voor het KDE Connect-systeem "
+"toevoegen"
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "

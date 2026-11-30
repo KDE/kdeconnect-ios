@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-09-21 16:25+0200\n"
+"PO-Revision-Date: 2026-11-24 09:59+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #. Bundle display name
 #. Bundle name
@@ -149,9 +149,8 @@ msgstr "Annulla"
 msgid "Category: %@"
 msgstr "Categoria: %@"
 
-#, fuzzy
 msgid "Change System Volume"
-msgstr "Change System Volume"
+msgstr "Modifica il volume di sistema"
 
 msgid "Check out the merge requests"
 msgstr "Dai un'occhiata alle richieste di merge"
@@ -198,9 +197,8 @@ msgstr "Contribuisci a KDE Connect"
 msgid "Contributors"
 msgstr "Hanno contribuito"
 
-#, fuzzy
 msgid "Control Multimedia Players"
-msgstr "Control Multimedia Players"
+msgstr "Controlla i lettori multimediali"
 
 msgid "Copy path to the folder containing received files"
 msgstr "Copia il percorso della cartella contenente i file ricevuti"
@@ -537,10 +535,8 @@ msgstr "Non ancora implementato"
 msgid "Notice"
 msgstr "Avviso"
 
-#, fuzzy
-#| msgid "Out-App Notification:"
 msgid "Notifications sync"
-msgstr "Notifica esterna all'applicazione:"
+msgstr "Sincronizzazione delle notifiche"
 
 msgid "OK"
 msgstr "OK"
@@ -624,10 +620,8 @@ msgstr "Sensibilità del puntatore"
 msgid "Preparing Media…"
 msgstr "Preparazione media…"
 
-#, fuzzy
-#| msgid "Presenter: Control Remote"
 msgid "Presentation remote"
-msgstr "Presentatore: controllo remoto"
+msgstr "Telecomando per presentazioni"
 
 msgid "Preview: "
 msgstr "Anteprima: "
@@ -660,16 +654,14 @@ msgstr "Aggiorna rilevamento"
 msgid "Remembered Devices"
 msgstr "Dispositivi memorizzati"
 
-#, fuzzy
 msgid "Remote Browse Files"
-msgstr "Remote Browse Files"
+msgstr "Esplorazione remota dei file"
 
 msgid "Remote Input"
 msgstr "Impulso remoto"
 
-#, fuzzy
 msgid "Remote Mouse and Keyboard Control"
-msgstr "Remote Mouse and Keyboard Control"
+msgstr "Controllo remoto di mouse e tastiera"
 
 msgid "Report Bug"
 msgstr "Segnala un bug"

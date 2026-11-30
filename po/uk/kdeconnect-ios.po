@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-11-23 09:37+0200\n"
+"PO-Revision-Date: 2026-11-29 11:08+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -22,27 +22,22 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #. Bundle name
-#, fuzzy
-#| msgid "**KDE Connect** for iOS"
 msgid "KDE Connect Share Extension"
-msgstr "**KDE Connect** для iOS"
+msgstr "Розширення оприлюднення KDE Connect"
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr ""
+"KDE Connect не вдалося отримати доступ до його спільного сховища даних."
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr "Жоден із записів зі спільним доступом не вдалося прочитати."
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr ""
+"Відкрийте KDE Connect, щоб вибрати пристрій для надсилання на нього файлів."
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "Приготування мультимедіа…"
+msgstr "Готуємо файли…"
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -544,13 +539,13 @@ msgstr "Гаразд"
 msgid "On-Click Haptic Style"
 msgstr "Тактильний стиль «при клацанні»"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
+"Буде показано лише з'єднані пристрої, на яких увімкнено додаток «Спільний "
+"доступ». Якщо пристрою немає, потягніть екран униз або натисніть «Оновити "
+"виявлення»."
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -713,10 +708,8 @@ msgstr "Виберіть пристрій для запуску зі списк�
 msgid "Send"
 msgstr "Надіслати"
 
-#, fuzzy
-#| msgid "Failed to send %lld files"
 msgid "Send %lld file(s) to"
-msgstr "Не вдалося надіслати %lld файлів"
+msgstr "Надіслати %lld файлів на"
 
 msgid "Send Double Left Click"
 msgstr "Надіслати подвійне клацання лівою"
@@ -751,9 +744,8 @@ msgstr "Надсилання файла %lld з %lld"
 msgid "Settings"
 msgstr "Параметри"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr "Оприлюднити"
 
 msgid "Share/File Transfer"
 msgstr "Оприлюднення/Передавання файлівShare/File Transfer"
@@ -811,9 +803,8 @@ msgstr ""
 "Наслідки застосування вибраних вище параметрів не можна скасувати; щоб вони "
 "набули чинності, потрібно повністю перезапустити програму."
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "Жодних команд не зареєстровано"
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -871,9 +862,8 @@ msgstr "Версія: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Очікування на початок передавання %lld інших файлів"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr "Очікування на з'єднання з пристроєм…"
 
 msgid "Waiting for logs..."
 msgstr "Очікування на журнал..."
@@ -890,9 +880,9 @@ msgstr "Вікі і підручник користувача"
 msgid "Yes, Unpair"
 msgstr "Так, скасувати прив'язку"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr ""
+"Ви можете додавати нові команди за допомогою Системних параметрів KDE Connect"
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
