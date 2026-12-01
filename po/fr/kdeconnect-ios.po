@@ -1,11 +1,10 @@
-#
 # SPDX-FileCopyrightText: 2026 Xavier Besnard <xavier.besnard@kde.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeconnect-ios._static_\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-10-02 17:24+0200\n"
+"PO-Revision-Date: 2026-11-26 18:25+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -13,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #. Bundle display name
 #. Bundle name
@@ -152,9 +151,8 @@ msgstr "Annuler"
 msgid "Category: %@"
 msgstr "Catégorie : %@"
 
-#, fuzzy
 msgid "Change System Volume"
-msgstr "Change System Volume"
+msgstr "Modifier le volume du système"
 
 msgid "Check out the merge requests"
 msgstr "Consultez les demandes de fusion"
@@ -201,9 +199,8 @@ msgstr "Contribuer à KDEConnect"
 msgid "Contributors"
 msgstr "Contributeurs"
 
-#, fuzzy
 msgid "Control Multimedia Players"
-msgstr "Control Multimedia Players"
+msgstr "Contrôle des lecteurs multimédia"
 
 msgid "Copy path to the folder containing received files"
 msgstr "Copier l'emplacement du dossier contenant les fichiers reçus"
@@ -544,10 +541,8 @@ msgstr "Pas encore implémenté"
 msgid "Notice"
 msgstr "Remarque"
 
-#, fuzzy
-#| msgid "Out-App Notification:"
 msgid "Notifications sync"
-msgstr "Notification hors application :"
+msgstr "Synchronisation des notifications"
 
 msgid "OK"
 msgstr "Ok"
@@ -631,10 +626,8 @@ msgstr "Sensibilité du pointeur"
 msgid "Preparing Media…"
 msgstr "Préparation du média…"
 
-#, fuzzy
-#| msgid "Presenter: Control Remote"
 msgid "Presentation remote"
-msgstr "Présentateur : contrôle à distance"
+msgstr "Télécommande de présentation"
 
 msgid "Preview: "
 msgstr "Aperçu :"
@@ -668,16 +661,14 @@ msgstr "Actualiser la recherche"
 msgid "Remembered Devices"
 msgstr "Périphériques mémorisés"
 
-#, fuzzy
 msgid "Remote Browse Files"
-msgstr "Remote Browse Files"
+msgstr "Naviguer dans les fichiers à distance"
 
 msgid "Remote Input"
 msgstr "Saisie à distance"
 
-#, fuzzy
 msgid "Remote Mouse and Keyboard Control"
-msgstr "Remote Mouse and Keyboard Control"
+msgstr "Contrôle à distance de la souris et du clavier"
 
 msgid "Report Bug"
 msgstr "Signaler un bogue"
