@@ -207,6 +207,9 @@
 
 - (void) disconnect
 {
+    // Detach first: otherwise socketDidDisconnect: would call onLinkDestroyed: a second
+    // time from the socket queue, racing the call below.
+    _socket.delegate = nil;
     if ([_socket isConnected]) {
         [_socket disconnect];
     }

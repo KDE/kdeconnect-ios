@@ -216,6 +216,10 @@ static const NSInteger allowedTimestampDifferenceSeconds = 1800; // 30 minutes
     os_log_with_type(logger, self.debugLogLevel, "device on link destroyed");
     NSUInteger count;
     @synchronized (_links) {
+        if (![_links containsObject:link]) {
+            // Already handled (e.g. a local disconnect racing a remote one on another thread)
+            return;
+        }
         [_links removeObject:link];
         count = [_links count];
     }
