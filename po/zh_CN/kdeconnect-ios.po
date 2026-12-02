@@ -26,27 +26,20 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #. Bundle name
-#, fuzzy
-#| msgid "**KDE Connect** for iOS"
 msgid "KDE Connect Share Extension"
-msgstr "**KDE Connect** iOS 版"
+msgstr ""
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr ""
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr ""
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr ""
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "正在准备媒体…"
+msgstr ""
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -520,13 +513,10 @@ msgstr "确定"
 msgid "On-Click Haptic Style"
 msgstr "点击触觉样式"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -689,10 +679,8 @@ msgstr "从设备列表中选择一个设备以开始。"
 msgid "Send"
 msgstr "发送"
 
-#, fuzzy
-#| msgid "Failed to send %lld files"
 msgid "Send %lld file(s) to"
-msgstr "发送 %lld 个文件失败"
+msgstr ""
 
 msgid "Send Double Left Click"
 msgstr "发送左键双击"
@@ -727,9 +715,8 @@ msgstr "正在发送文件 %lld 个，共 %lld 个"
 msgid "Settings"
 msgstr "设置"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr ""
 
 msgid "Share/File Transfer"
 msgstr "分享/文件传输"
@@ -785,9 +772,8 @@ msgid ""
 "take effect."
 msgstr "上述选项无法撤销，且需完全重启应用才能生效。"
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr ""
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -841,9 +827,8 @@ msgstr "版本：%@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "正在等待 %lld 个其他文件开始传输"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr ""
 
 msgid "Waiting for logs..."
 msgstr "正在等待日志..."
@@ -860,9 +845,8 @@ msgstr "百科和使用手册"
 msgid "Yes, Unpair"
 msgstr "是，取消配对"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr ""
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
@@ -877,15 +861,3 @@ msgstr "未命名"
 
 msgid "© KDE Community & contributors"
 msgstr "© KDE Community & contributors"
-
-#~ msgid "%@ for iOS"
-#~ msgstr "%@ iOS 版"
-
-#~ msgid "Debug mode"
-#~ msgstr "调试模式"
-
-#~ msgid "Double tap to activate debug mode"
-#~ msgstr "双击激活调试模式"
-
-#~ msgid "Unknown Theme"
-#~ msgstr "未知主题"
