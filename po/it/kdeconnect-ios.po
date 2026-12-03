@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-11-24 09:59+0100\n"
+"PO-Revision-Date: 2026-11-30 10:52+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -21,27 +21,21 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #. Bundle name
-#, fuzzy
-#| msgid "**KDE Connect** for iOS"
 msgid "KDE Connect Share Extension"
-msgstr "**KDE Connect** per iOS"
+msgstr "Estensione di condivisione di KDE Connect"
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr ""
+"KDE Connect non riesce ad accedere al suo spazio di archiviazione condiviso."
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr "Impossibile leggere gli elementi condivisi."
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr "Apri KDE Connect per scegliere il dispositivo a cui inviare i file."
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "Preparazione media…"
+msgstr "Preparazione dei file…"
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -544,13 +538,13 @@ msgstr "OK"
 msgid "On-Click Haptic Style"
 msgstr "Stile aptico al clic"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
+"Vengono visualizzati solo i dispositivi connessi che hanno il l'estensione "
+"Condivisione abilitata. Se un dispositivo non appare, trascina verso il "
+"basso oppure tocca Aggiorna rilevamento."
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -713,10 +707,8 @@ msgstr "Seleziona un dispositivo dall'elenco dei dispositivi per iniziare."
 msgid "Send"
 msgstr "Invia"
 
-#, fuzzy
-#| msgid "Failed to send %lld files"
 msgid "Send %lld file(s) to"
-msgstr "Impossibile inviare %lld file"
+msgstr "Impossibile %lld file a"
 
 msgid "Send Double Left Click"
 msgstr "Invia doppio clic sinistro"
@@ -751,9 +743,8 @@ msgstr "Invio del file %lld di %lld"
 msgid "Settings"
 msgstr "Impostazioni"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr "Condivisione"
 
 msgid "Share/File Transfer"
 msgstr "Condivisione/Trasferimento file"
@@ -811,9 +802,8 @@ msgstr ""
 "Le opzioni di cui sopra sono irreversibili e richiedono un riavvio completo "
 "dell'applicazione per diventare effettive."
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "Non ci sono comandi registrati"
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -871,9 +861,8 @@ msgstr "Versione: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "In attesa dell'avvio del trasferimento di altri %lld file"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr "In attesa della connessione di un dispositivo…"
 
 msgid "Waiting for logs..."
 msgstr "In attesa dei registri..."
@@ -890,9 +879,9 @@ msgstr "Wiki e manuale utente"
 msgid "Yes, Unpair"
 msgstr "Sì, disassocia"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr ""
+"Puoi aggiungere nuovi comandi nelle Impostazioni di sistema di KDE Connect."
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "

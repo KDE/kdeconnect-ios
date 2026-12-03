@@ -4,14 +4,14 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-09-22 03:43+0900\n"
+"PO-Revision-Date: 2026-12-02 16:59+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. Bundle display name
@@ -21,27 +21,20 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #. Bundle name
-#, fuzzy
-#| msgid "**KDE Connect** for iOS"
 msgid "KDE Connect Share Extension"
-msgstr "iOS 版 **KDE Connect**"
+msgstr "KDE Connect 分享擴充功能"
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr "KDE Connect 無法存取它的共享儲存空間。"
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr "無法讀取任何已分享的項目。"
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr "開啟 KDE Connect 來選擇要傳送檔案到哪個裝置。"
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "正在準備媒體…"
+msgstr "正在準備檔案…"
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -146,9 +139,8 @@ msgstr "取消"
 msgid "Category: %@"
 msgstr "分類：%@"
 
-#, fuzzy
 msgid "Change System Volume"
-msgstr "Change System Volume"
+msgstr "改變系統音量"
 
 msgid "Check out the merge requests"
 msgstr "查看合併請求"
@@ -195,9 +187,8 @@ msgstr "為 KDE Connect 貢獻"
 msgid "Contributors"
 msgstr "貢獻者"
 
-#, fuzzy
 msgid "Control Multimedia Players"
-msgstr "Control Multimedia Players"
+msgstr "控制多媒體播放器"
 
 msgid "Copy path to the folder containing received files"
 msgstr "複製包含已接收檔案的資料夾的路徑"
@@ -515,10 +506,8 @@ msgstr "尚未實作"
 msgid "Notice"
 msgstr "注意"
 
-#, fuzzy
-#| msgid "Out-App Notification:"
 msgid "Notifications sync"
-msgstr "應用程式外的通知："
+msgstr "通知同步"
 
 msgid "OK"
 msgstr "確定"
@@ -526,13 +515,12 @@ msgstr "確定"
 msgid "On-Click Haptic Style"
 msgstr "點擊時振動風格"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
+"只顯示已啟用分享外掛程式的連線裝置。如果您找不到裝置，請下拉或點「重新整理探"
+"索」來重新整理。"
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -602,10 +590,8 @@ msgstr "游標靈敏度"
 msgid "Preparing Media…"
 msgstr "正在準備媒體…"
 
-#, fuzzy
-#| msgid "Presenter: Control Remote"
 msgid "Presentation remote"
-msgstr "簡報工具：控制遠端"
+msgstr "簡報遙控"
 
 msgid "Preview: "
 msgstr "預覽："
@@ -638,16 +624,14 @@ msgstr "重新整理探索"
 msgid "Remembered Devices"
 msgstr "已記住的裝置"
 
-#, fuzzy
 msgid "Remote Browse Files"
-msgstr "Remote Browse Files"
+msgstr "遠端瀏覽檔案"
 
 msgid "Remote Input"
 msgstr "遠端輸入"
 
-#, fuzzy
 msgid "Remote Mouse and Keyboard Control"
-msgstr "Remote Mouse and Keyboard Control"
+msgstr "遠端滑鼠與鍵盤控制"
 
 msgid "Report Bug"
 msgstr "回報問題"
@@ -699,10 +683,8 @@ msgstr "要開始使用，請從裝置清單中選擇裝置。"
 msgid "Send"
 msgstr "傳送"
 
-#, fuzzy
-#| msgid "Failed to send %lld files"
 msgid "Send %lld file(s) to"
-msgstr "傳送 %lld 個檔案失敗"
+msgstr "傳送 %lld 個檔案到"
 
 msgid "Send Double Left Click"
 msgstr "傳送左鍵點兩下"
@@ -737,9 +719,8 @@ msgstr "正在傳送檔案 %lld/%lld"
 msgid "Settings"
 msgstr "設定"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr "分享"
 
 msgid "Share/File Transfer"
 msgstr "分享/檔案傳輸"
@@ -795,9 +776,8 @@ msgid ""
 "take effect."
 msgstr "上方的選項是不可逆的，並且需要應用程式完全重啟才會生效。"
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "沒有已註冊的指令"
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -851,9 +831,8 @@ msgstr "版本：%@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "正在等待 %lld 個其他檔案來開始傳輸"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr "正在等待裝置連線…"
 
 msgid "Waiting for logs..."
 msgstr "正在等待紀錄…"
@@ -870,9 +849,8 @@ msgstr "Wiki 與使用者手冊"
 msgid "Yes, Unpair"
 msgstr "是，解除配對"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr "您可以在 KDE Con​​nect 系統設定中新增指令"
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
