@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-09-26 17:12+0400\n"
+"PO-Revision-Date: 2026-12-03 16:00+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #. Bundle display name
 #. Bundle name
@@ -22,27 +22,20 @@ msgid "KDE Connect"
 msgstr "جسر كِيدِي"
 
 #. Bundle name
-#, fuzzy
-#| msgid "**KDE Connect** for iOS"
 msgid "KDE Connect Share Extension"
-msgstr "**جسر كيدي** لنظام آي أو إس"
+msgstr "ملحق المشاركة في كيدي كونكت"
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr "لا يستطيع جسر كيدي الوصول إلى مساحة التخزين المشتركة الخاصة به."
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr "لم يتمكن من قراءة أي من العناصر المشتركة."
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr "افتح تطبيق جسر كيدي لاختيار الجهاز الذي تريد إرسال الملفات إليه."
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "يُعد الوسائط…"
+msgstr "تحضير الملفات…"
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -147,9 +140,8 @@ msgstr "ألغِ"
 msgid "Category: %@"
 msgstr "الفئة: %@"
 
-#, fuzzy
 msgid "Change System Volume"
-msgstr "Change System Volume"
+msgstr "غيّر حجم صوت النظام"
 
 msgid "Check out the merge requests"
 msgstr "تحقق من طلبات الدمج"
@@ -196,9 +188,8 @@ msgstr "ساهِم في جسر كيدي"
 msgid "Contributors"
 msgstr "المساهمون"
 
-#, fuzzy
 msgid "Control Multimedia Players"
-msgstr "Control Multimedia Players"
+msgstr "تحكم بمشغلات وسائط"
 
 msgid "Copy path to the folder containing received files"
 msgstr "انسخ المسار إلى المجلد الذي يحتوي على الملفات المستلمة"
@@ -525,10 +516,8 @@ msgstr "لم ينفَّذ بعد"
 msgid "Notice"
 msgstr "إخطار"
 
-#, fuzzy
-#| msgid "Out-App Notification:"
 msgid "Notifications sync"
-msgstr "إشعار خارج التطبيق:"
+msgstr "مزامنة الإشعارات"
 
 msgid "OK"
 msgstr "حسنًا"
@@ -536,13 +525,12 @@ msgstr "حسنًا"
 msgid "On-Click Haptic Style"
 msgstr "نمط الاستجابة اللمسية عند النقر"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
+"لا تظهر سوى الأجهزة المتصلة التي تم تمكين المكون الإضافي «شارك» عليها. إذا "
+"كان هناك جهاز مفقود، فافتح القائمة المنسدلة أو انقر على «تحديث عملية الكشف»."
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -612,10 +600,8 @@ msgstr "حساسية المؤشر"
 msgid "Preparing Media…"
 msgstr "يُعد الوسائط…"
 
-#, fuzzy
-#| msgid "Presenter: Control Remote"
 msgid "Presentation remote"
-msgstr "عارض العروض التقديمية: التحكم البعيد"
+msgstr "تحكم عن بعد بالعروض التقديمية"
 
 msgid "Preview: "
 msgstr "معاينة: "
@@ -648,16 +634,14 @@ msgstr "حدّث الاكتشاف"
 msgid "Remembered Devices"
 msgstr "الأجهزة المتذكَّرة"
 
-#, fuzzy
 msgid "Remote Browse Files"
-msgstr "Remote Browse Files"
+msgstr "تصفّح الملفّات عن بُعد"
 
 msgid "Remote Input"
 msgstr "الإدخال البعيد"
 
-#, fuzzy
 msgid "Remote Mouse and Keyboard Control"
-msgstr "Remote Mouse and Keyboard Control"
+msgstr "التحكم عن بُعد بالفأرة ولوحة المفاتيح"
 
 msgid "Report Bug"
 msgstr "أبلغ عن علة"
@@ -709,10 +693,8 @@ msgstr "اختر جهازاً من قائمة الأجهزة للبدء."
 msgid "Send"
 msgstr "أرسل"
 
-#, fuzzy
-#| msgid "Failed to send %lld files"
 msgid "Send %lld file(s) to"
-msgstr "فشل إرسال %lld ملفات"
+msgstr "أرسل %lld ملفًا إلى"
 
 msgid "Send Double Left Click"
 msgstr "أرسل نقرة مزدوجة باليسار"
@@ -747,9 +729,8 @@ msgstr "يرسل الملف %lld من %lld"
 msgid "Settings"
 msgstr "إعدادات"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr "شارك"
 
 msgid "Share/File Transfer"
 msgstr "المشاركة/نقل الملفات"
@@ -806,9 +787,8 @@ msgid ""
 msgstr ""
 "الخيارات أعلاه لا يمكن التراجع عنها وتتطلب إعادة تشغيل كاملة للتطبيق لتطبيقا."
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "لا يوجد أوامر مسجلة"
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -864,9 +844,8 @@ msgstr "الإصدارة: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "بانتظار %lld ملفات أخرى لبدء النقل"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr "في انتظار اتصال الجهاز…"
 
 msgid "Waiting for logs..."
 msgstr "بانتظار السجلات..."
@@ -883,9 +862,8 @@ msgstr "الويكي ودليل المستخدم"
 msgid "Yes, Unpair"
 msgstr "نعم، أزل الاقتران"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr "يمكنك إضافة أوامر جديدة في «إعدادات النظام» في جسر كيدي"
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
