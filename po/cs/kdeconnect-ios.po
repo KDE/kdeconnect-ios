@@ -1,494 +1,388 @@
-#, fuzzy
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-12-03 01:29+0100\n"
+"PO-Revision-Date: 2026-12-04 01:36+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
-"Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #. Bundle display name
 #. Bundle name
-#, fuzzy
 msgctxt ""
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #. Bundle name
-#, fuzzy
 msgid "KDE Connect Share Extension"
-msgstr "KDE Connect Share Extension"
+msgstr "Rozšíření KDE Connect pro sdílení"
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr "KDE Connect nemá přístup ke svému sdílenému úložišti."
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr "Žádná ze sdílených položek nemohla být načtena."
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr ""
+"Otevřete aplikaci KDE Connect a vyberte zařízení, na které chcete soubory "
+"odeslat."
 
-#, fuzzy
 msgid "Preparing files…"
-msgstr "Preparing files…"
+msgstr "Příprava souborů…"
 
 #. Privacy - Local Network Usage Description
-#, fuzzy
 msgid "Discover and connect to other devices using KDE Connect."
-msgstr "Discover and connect to other devices using KDE Connect."
+msgstr ""
+"Objevujte další zařízení a připojujte se k nim pomocí aplikace KDE Connect."
 
 #. Privacy - Photo Library Additions Usage Description
-#, fuzzy
 msgid "Save received images to your Photo Library instead of the Files app."
-msgstr "Save received images to your Photo Library instead of the Files app."
+msgstr ""
+"Ukládejte přijaté obrázky do knihovny fotografií namísto do aplikace Soubory."
 
-#, fuzzy
 msgid "%@ and %lld other files"
-msgstr "%@ and %lld other files"
+msgstr "%@ a %lld další soubory"
 
-#, fuzzy
 msgid "**KDE Connect** for iOS"
-msgstr "**KDE Connect** for iOS"
+msgstr "**KDE Connect** pro iOS"
 
-#, fuzzy
 msgid "+"
 msgstr "+"
 
-#, fuzzy
 msgid "-"
 msgstr "-"
 
-#, fuzzy
 msgid "?"
 msgstr "?"
 
-#, fuzzy
 msgid "About"
-msgstr "About"
+msgstr "O aplikaci"
 
-#, fuzzy
 msgid "Actions"
-msgstr "Actions"
+msgstr "Činnosti"
 
-#, fuzzy
 msgid ""
 "Add the local IP addresses of other devices here if they're having trouble "
 "appearing in the automatic discovery."
 msgstr ""
-"Add the local IP addresses of other devices here if they're having trouble "
-"appearing in the automatic discovery."
+"Zde zadejte lokální IP adresy ostatních zařízení, pokud se při automatickém "
+"vyhledávání nezobrazují."
 
-#, fuzzy
 msgid "Advanced"
-msgstr "Advanced"
+msgstr "Rozšířené"
 
-#, fuzzy
 msgid "Advanced Settings"
-msgstr "Advanced Settings"
+msgstr "Rozšířená nastavení"
 
-#, fuzzy
 msgid "All Messages"
-msgstr "All Messages"
+msgstr "Všechny zprávy"
 
-#, fuzzy
 msgid "Also written by %@"
-msgstr "Also written by %@"
+msgstr "Autorem je také %@"
 
 #. Please use 朱智语 in languages with these characters.
-#, fuzzy
 msgid "Apollo Zhu"
 msgstr "Apollo Zhu"
 
-#, fuzzy
 msgid "App Icon"
-msgstr "App Icon"
+msgstr "Ikona aplikace"
 
-#, fuzzy
 msgid "App Icon:"
-msgstr "App Icon:"
+msgstr "Ikona aplikace:"
 
-#, fuzzy
 msgid "App Theme:"
-msgstr "App Theme:"
+msgstr "Motiv aplikace:"
 
-#, fuzzy
 msgid "Application"
-msgstr "Application"
+msgstr "Aplikace"
 
-#, fuzzy
 msgid ""
 "As an open source project, we believe it is important to be transparent "
 "about our current and future plans to bring KDE Connect iOS into line with "
 "all other platforms."
 msgstr ""
-"As an open source project, we believe it is important to be transparent "
-"about our current and future plans to bring KDE Connect iOS into line with "
-"all other platforms."
+"Jako open-source projekt považujeme za důležité otevřeně informovat o našich "
+"současných i budoucích plánech, jejichž cílem je sjednotit aplikaci KDE "
+"Connect pro iOS se všemi ostatními platformami."
 
-#, fuzzy
 msgid ""
 "Authorize Photos access using the Settings app to save received photos and "
 "videos to your photo library"
 msgstr ""
-"Authorize Photos access using the Settings app to save received photos and "
-"videos to your photo library"
+"Povolte aplikaci Fotky přístup prostřednictvím Nastavení, aby mohla ukládat "
+"přijaté fotografie a videa do vaší knihovny fotografií"
 
-#, fuzzy
 msgid "Available themes"
-msgstr "Available themes"
+msgstr "Dostupné motivy"
 
-#, fuzzy
 msgid "Background Activity"
-msgstr "Background Activity"
+msgstr "Aktivita na pozadí"
 
-#, fuzzy
 msgid "Battery Level"
-msgstr "Battery Level"
+msgstr "Úroveň nabití baterie"
 
-#, fuzzy
 msgid "Battery Plugin Disabled"
-msgstr "Battery Plugin Disabled"
+msgstr "Modul pro baterii je deaktivován"
 
-#, fuzzy
 msgid "Battery Status"
-msgstr "Battery Status"
+msgstr "Stav baterie"
 
-#, fuzzy
 msgid "Can't find your devices here?"
-msgstr "Can't find your devices here?"
+msgstr "Nenašli jste zde svá zařízení?"
 
-#, fuzzy
 msgid "Cancel"
-msgstr "Cancel"
+msgstr "Zrušit"
 
-#, fuzzy
 msgid "Category: %@"
-msgstr "Category: %@"
+msgstr "Kategorie: %@"
 
-#, fuzzy
 msgid "Change System Volume"
-msgstr "Change System Volume"
+msgstr "Změnit hlasitost systému"
 
-#, fuzzy
 msgid "Check out the merge requests"
-msgstr "Check out the merge requests"
+msgstr "Podívejte se na žádosti o sloučení"
 
-#, fuzzy
 msgid "Choose App Icon"
-msgstr "Choose App Icon"
+msgstr "Vyberte ikonu aplikace"
 
-#, fuzzy
 msgid "Chores"
 msgstr "Chores"
 
-#, fuzzy
 msgid "Classic"
 msgstr "Classic"
 
-#, fuzzy
 msgid "Clear Cache"
-msgstr "Clear Cache"
+msgstr "Vyčistit mezipaměť"
 
-#, fuzzy
 msgid "Clipboard Sync"
-msgstr "Clipboard Sync"
+msgstr "Synchronizace schránky"
 
-#, fuzzy
 msgid "Clipboard: Push & Receive Text"
-msgstr "Clipboard: Push & Receive Text"
+msgstr "Schránka: Odesílání a přijímání textu"
 
-#, fuzzy
 msgid "Configure Devices By IP"
-msgstr "Configure Devices By IP"
+msgstr "Nastavit zařízení podle IP adresy"
 
-#, fuzzy
 msgid "Configure Devices by IP:"
-msgstr "Configure Devices by IP:"
+msgstr "Nastavit zařízení podle IP adresy:"
 
-#, fuzzy
 msgid "Connect"
-msgstr "Connect"
+msgstr "Připojit"
 
-#, fuzzy
 msgid "Connected Devices"
-msgstr "Connected Devices"
+msgstr "Připojená zařízení"
 
-#, fuzzy
 msgid "Connectivity Report"
-msgstr "Connectivity Report"
+msgstr "Hlášení připojení"
 
-#, fuzzy
 msgid "Contacts"
-msgstr "Contacts"
+msgstr "Kontakty"
 
-#, fuzzy
 msgid "Contribute to KDE Connect"
-msgstr "Contribute to KDE Connect"
+msgstr "Přispějte do KDE Connect"
 
-#, fuzzy
 msgid "Contributors"
-msgstr "Contributors"
+msgstr "Přispěvatelé"
 
-#, fuzzy
 msgid "Control Multimedia Players"
-msgstr "Control Multimedia Players"
+msgstr "Ovládání multimediálních přehrávačů"
 
-#, fuzzy
 msgid "Copy path to the folder containing received files"
-msgstr "Copy path to the folder containing received files"
+msgstr "Zkopírovat cestu ke složce obsahující přijaté soubory"
 
-#, fuzzy
 msgid "Currently maintained by %@"
-msgstr "Currently maintained by %@"
+msgstr "Aktuálně vývoj spravuje %@"
 
-#, fuzzy
 msgid "Currently, the app must stay in the foreground to work properly"
-msgstr "Currently, the app must stay in the foreground to work properly"
+msgstr "V současné době musí aplikace zůstat v popředí, aby fungovala správně"
 
-#, fuzzy
 msgid "Cursor Sensitivity"
-msgstr "Cursor Sensitivity"
+msgstr "Citlivost kurzoru"
 
-#, fuzzy
 msgid "DANGEROUS OPTIONS"
-msgstr "DANGEROUS OPTIONS"
+msgstr "NEBEZPEČNÉ MOŽNOSTI"
 
-#, fuzzy
 msgid "Dark"
-msgstr "Dark"
+msgstr "Tmavé"
 
-#, fuzzy
 msgid "Debug"
-msgstr "Debug"
+msgstr "Ladění"
 
-#, fuzzy
 msgid "Debugging device discovery"
-msgstr "Debugging device discovery"
+msgstr "Ladění vyhledávání zařízení"
 
-#, fuzzy
 msgid "Default"
-msgstr "Default"
+msgstr "Výchozí"
 
-#, fuzzy
 msgid ""
 "Delete all saved settings and devices. Requires the app to be fully "
 "restarted."
 msgstr ""
-"Delete all saved settings and devices. Requires the app to be fully "
-"restarted."
+"Odstranit všechna uložená nastavení a zařízení. Vyžaduje úplné restartování "
+"aplikace."
 
-#, fuzzy
 msgid "Delete host certificate"
-msgstr "Delete host certificate"
+msgstr "Smazat certifikát hostitele"
 
-#, fuzzy
 msgid ""
 "Delete the host's certificate and re-generate it upon restart. Requires the "
 "app to be fully restarted. NOTE: this will make the device unable to connect "
 "with previously connected devices. You must unpair this device from the "
 "other remote devices and pair them again."
 msgstr ""
-"Delete the host's certificate and re-generate it upon restart. Requires the "
-"app to be fully restarted. NOTE: this will make the device unable to connect "
-"with previously connected devices. You must unpair this device from the "
-"other remote devices and pair them again."
+"Smazat certifikát hostitele a po restartu jej znovu vygenerovat. Vyžaduje "
+"úplný restart aplikace. POZNÁMKA: V důsledku toho se zařízení nebude moci "
+"připojit k zařízením, ke kterým bylo dříve připojeno. U tohoto zařízení "
+"musíte zrušit spárování s ostatními vzdálenými zařízeními a znovu je "
+"spárovat."
 
-#, fuzzy
 msgid "Developer"
-msgstr "Developer"
+msgstr "Vývojář"
 
-#, fuzzy
 msgid "Device"
-msgstr "Device"
+msgstr "Zařízení"
 
-#, fuzzy
 msgid "Device Discovery"
-msgstr "Device Discovery"
+msgstr "Vyhledávání zařízení"
 
-#, fuzzy
 msgid "Device IP"
-msgstr "Device IP"
+msgstr "IP adresa zařízení"
 
-#, fuzzy
 msgid "Device Name"
-msgstr "Device Name"
+msgstr "Název zařízení"
 
-#, fuzzy
 msgid "Device Name:"
-msgstr "Device Name:"
+msgstr "Název zařízení:"
 
-#, fuzzy
 msgid "Device Offline"
-msgstr "Device Offline"
+msgstr "Zařízení je offline"
 
-#, fuzzy
 msgid "Device Status"
-msgstr "Device Status"
+msgstr "Stav zařízení"
 
-#, fuzzy
 msgid "Device name"
-msgstr "Device name"
+msgstr "Název zařízení"
 
-#, fuzzy
 msgid "Devices"
-msgstr "Devices"
+msgstr "Zařízení"
 
-#, fuzzy
 msgid "Direct Handshake Devices"
-msgstr "Direct Handshake Devices"
+msgstr "Zařízení s přímým připojením"
 
-#, fuzzy
 msgid "Disable UDP Broadcast"
-msgstr "Disable UDP Broadcast"
+msgstr "Zakázat UDP broadcast"
 
-#, fuzzy
 msgid "Discovered Devices"
-msgstr "Discovered Devices"
+msgstr "Nalezená zařízení"
 
-#, fuzzy
 msgid "Do Not Pair"
-msgstr "Do Not Pair"
+msgstr "Nespárovat"
 
-#, fuzzy
 msgid "Donate"
-msgstr "Donate"
+msgstr "Přispět"
 
-#, fuzzy
 msgid "Done"
-msgstr "Done"
+msgstr "Hotovo"
 
-#, fuzzy
 msgid "Double tap to activate debugging device discovery"
-msgstr "Double tap to activate debugging device discovery"
+msgstr "Dvojitým klepnutím aktivujte ladění vyhledávání zařízení"
 
-#, fuzzy
 msgid "Enable/Disable Plugins"
-msgstr "Enable/Disable Plugins"
+msgstr "Povolit/zakázat moduly"
 
-#, fuzzy
 msgid "Encryption Info"
-msgstr "Encryption Info"
+msgstr "Informace o šifrování"
 
-#, fuzzy
 msgid "Erase saved devices cache"
-msgstr "Erase saved devices cache"
+msgstr "Vymazat mezipaměť uložených zařízení"
 
-#, fuzzy
 msgid "Error"
-msgstr "Error"
+msgstr "Chyba"
 
-#, fuzzy
 msgid "Error Occured"
-msgstr "Error Occured"
+msgstr "Došlo k chybě"
 
-#, fuzzy
 msgid "Errors and Faults"
-msgstr "Errors and Faults"
+msgstr "Chyby a výpadky"
 
-#, fuzzy
 msgid "Exit Presentation"
-msgstr "Exit Presentation"
+msgstr "Ukončit prezentaci"
 
-#, fuzzy
 msgid "Experimental functionalities"
-msgstr "Experimental functionalities"
+msgstr "Experimentální funkce"
 
-#, fuzzy
 msgid "Failed to Change Icon"
-msgstr "Failed to Change Icon"
+msgstr "Změna ikony se nezdařila"
 
-#, fuzzy
 msgid "Failed to receive %lld files"
-msgstr "Failed to receive %lld files"
+msgstr "Nepodařilo se přijmout %lld souborů"
 
-#, fuzzy
 msgid "Failed to receive from %@"
-msgstr "Failed to receive from %@"
+msgstr "Nepodařilo se přijmout od %@"
 
-#, fuzzy
 msgid "Failed to send %lld files"
-msgstr "Failed to send %lld files"
+msgstr "Nepodařilo se odeslat %lld souborů"
 
-#, fuzzy
 msgid "Failed to send to %@"
-msgstr "Failed to send to %@"
+msgstr "Nepodařilo se odeslat do %@"
 
-#, fuzzy
 msgid "Fault"
-msgstr "Fault"
+msgstr "Chyba"
 
-#, fuzzy
 msgid "Features"
-msgstr "Features"
+msgstr "Vlastnosti"
 
-#, fuzzy
 msgid "File Transfers"
-msgstr "File Transfers"
+msgstr "Přenosy souborů"
 
-#, fuzzy
 msgid "Files"
-msgstr "Files"
+msgstr "Soubory"
 
-#, fuzzy
 msgid "Find My Phone Mode"
-msgstr "Find My Phone Mode"
+msgstr "Režim Najít můj telefon"
 
-#, fuzzy
 msgid "Find My Phone initiated from a remote device"
-msgstr "Find My Phone initiated from a remote device"
+msgstr "Funkce Najít můj telefon spuštěná ze vzdáleného zařízení"
 
-#, fuzzy
 msgid "Forget all"
-msgstr "Forget all"
+msgstr "Zapomenout vše"
 
-#, fuzzy
 msgid "From %@"
-msgstr "From %@"
+msgstr "Od %@"
 
-#, fuzzy
 msgid "General"
-msgstr "General"
+msgstr "Obecné"
 
-#, fuzzy
 msgid "Go FullScreen"
-msgstr "Go FullScreen"
+msgstr "Na celou obrazovku"
 
-#, fuzzy
 msgid "Haptics Style"
-msgstr "Haptics Style"
+msgstr "Haptický styl"
 
 #. Hard haptic feedback level
-#, fuzzy
 msgid "Heavy"
-msgstr "Heavy"
+msgstr "Těžký"
 
-#, fuzzy
 msgid "Help"
-msgstr "Help"
+msgstr "Nápověda"
 
-#, fuzzy
 msgid "Hide Haptics Style Selector"
-msgstr "Hide Haptics Style Selector"
+msgstr "Skrýt výběr haptických stylů"
 
-#, fuzzy
 msgid "Hide Sensitivity Slider"
-msgstr "Hide Sensitivity Slider"
+msgstr "Skrýt posuvník citlivosti"
 
-#, fuzzy
 msgid "I FOUND IT!"
-msgstr "I FOUND IT!"
+msgstr "NAŠEL JSEM TO!"
 
-#, fuzzy
 msgid ""
 "If KDE Connect is having trouble discovering other devices, you can try a "
 "combination of the following solutions:\n"
@@ -505,94 +399,78 @@ msgid ""
 "4. Check other solutions on the User Manual, such as configuring the "
 "firewalls of the other devices:\n"
 msgstr ""
-"If KDE Connect is having trouble discovering other devices, you can try a "
-"combination of the following solutions:\n"
+"Pokud má KDE Connect potíže s vyhledáváním dalších zařízení, můžete "
+"vyzkoušet kombinaci následujících řešení:\n"
 "\n"
-"1. \"Refresh Discovery\" through the %@ menu or pull to refresh the Devices "
-"list, on this and the other devices.\n"
+"1. \"Obnovte vyhledávání\" prostřednictvím nabídky %@ nebo potažením dolů k "
+"obnovení seznamu zařízení, a to jak na tomto, tak na ostatních zařízeních.\n"
 "\n"
-"2. Make sure the other devices are also running KDE Connect and are "
-"connected to the same network as this device.\n"
+"2. Ujistěte se, že na ostatních zařízeních také běží aplikace KDE Connect a "
+"že jsou připojena ke stejné síti jako toto zařízení.\n"
 "\n"
-"3. Manually add the other devices through the \"Configure Devices By IP\" "
-"option in the %@ menu, and then \"Refresh Discovery.\"\n"
+"3. Ručně přidejte ostatní zařízení pomocí možnosti \"Nastavit zařízení podle "
+"IP adresy\" v nabídce %@ a poté \"Obnovte vyhledávání\".\n"
 "\n"
-"4. Check other solutions on the User Manual, such as configuring the "
-"firewalls of the other devices:\n"
+"4. Podívejte se na další řešení v uživatelské příručce, například "
+"konfiguraci brán firewall na ostatních zařízeních:\n"
 
-#, fuzzy
 msgid ""
 "If a remembered device is already online but not shown here, try Refresh "
 "Discovery."
 msgstr ""
-"If a remembered device is already online but not shown here, try Refresh "
-"Discovery."
+"Pokud je zapamatované zařízení již připojeno k síti, ale zde se nezobrazuje, "
+"zkuste Obnovit vyhledávání."
 
-#, fuzzy
 msgid ""
 "If there are phantom devices or something just doesn't behave correctly, "
 "erasing all saved devices data might fix it. Requires the app to be fully "
 "restarted."
 msgstr ""
-"If there are phantom devices or something just doesn't behave correctly, "
-"erasing all saved devices data might fix it. Requires the app to be fully "
-"restarted."
+"Pokud se objeví fiktivní zařízení nebo se něco nechová správně, může problém "
+"vyřešit vymazání všech uložených údajů o zařízeních. Je nutné aplikaci zcela "
+"restartovat."
 
-#, fuzzy
 msgid "In progress"
-msgstr "In progress"
+msgstr "Probíhá"
 
-#, fuzzy
 msgid "Incoming Pairing Request"
-msgstr "Incoming Pairing Request"
+msgstr "Příchozí požadavek na spárování"
 
-#, fuzzy
 msgid "Info"
-msgstr "Info"
+msgstr "Informace"
 
-#, fuzzy
 msgid "Information"
-msgstr "Information"
+msgstr "Informace"
 
-#, fuzzy
 msgid "Initiate Pairing?"
-msgstr "Initiate Pairing?"
+msgstr "Chcete zahájit párování?"
 
-#, fuzzy
 msgid "Invalid"
-msgstr "Invalid"
+msgstr "Neplatný"
 
-#, fuzzy
 msgid "License"
-msgstr "License"
+msgstr "Licence"
 
 #. Light haptic feedback level
-#, fuzzy
 msgid "Light"
-msgstr "Light"
+msgstr "Světlý"
 
-#, fuzzy
 msgid "Logs"
-msgstr "Logs"
+msgstr "Záznamy"
 
-#, fuzzy
 msgid "Logs for %@"
-msgstr "Logs for %@"
+msgstr "Záznamy pro %@"
 
-#, fuzzy
 msgid "Manage received files in the Files app"
-msgstr "Manage received files in the Files app"
+msgstr "Správa přijatých souborů v aplikaci Soubory"
 
-#, fuzzy
 msgid "Maybe with Apple Notification Center Service (ACNS)"
-msgstr "Maybe with Apple Notification Center Service (ACNS)"
+msgstr "Možná pomocí služby Apple Notification Center Service (ACNS)"
 
 #. Medium haptic feedback level
-#, fuzzy
 msgid "Medium"
-msgstr "Medium"
+msgstr "Střední"
 
-#, fuzzy
 msgid ""
 "Move a finger on the screen to move the mouse cursor. Tap with one finger "
 "for left click. Tap with two fingers for right click. Use a long press to "
@@ -602,261 +480,205 @@ msgid ""
 "Drag with one finger from the “Scroll Wheel” above to scroll both vertically "
 "and horizontally. Tap on the “Scroll Wheel” for middle click."
 msgstr ""
-"Move a finger on the screen to move the mouse cursor. Tap with one finger "
-"for left click. Tap with two fingers for right click. Use a long press to "
-"activate drag'n drop. Or use the menu on the top right to directly send "
-"clicks.\n"
+"Pohybem prstu po obrazovce můžete pohybovat kurzorem myši. Klepnutím jedním "
+"prstem provedete levé kliknutí. Klepnutím dvěma prsty provedete pravé "
+"kliknutí. Dlouhým stisknutím aktivujete funkci přetahování. Nebo můžete "
+"použít nabídku v pravém horním rohu k přímému odeslání kliknutí.\n"
 "\n"
-"Drag with one finger from the “Scroll Wheel” above to scroll both vertically "
-"and horizontally. Tap on the “Scroll Wheel” for middle click."
+"Přetažením jedním prstem z \"rolovacího kolečka\" nahoře můžete posouvat "
+"obsah jak svisle, tak vodorovně. Klepnutím na \"rolovací kolečko\" provedete "
+"kliknutí středním tlačítkem."
 
-#, fuzzy
 msgid ""
 "Multi-platform app that allows your devices to communicate (e.g., your phone "
 "and your computer)"
 msgstr ""
-"Multi-platform app that allows your devices to communicate (e.g., your phone "
-"and your computer)"
+"Multiplatformní aplikace, která umožňuje komunikaci mezi vašimi zařízeními "
+"(např. mezi telefonem a počítačem)"
 
-#, fuzzy
 msgid "Network Packet Composer"
-msgstr "Network Packet Composer"
+msgstr "Nástroj pro tvorbu síťových paketů"
 
-#, fuzzy
 msgid "Nice"
 msgstr "Nice"
 
-#, fuzzy
 msgid "No additional devices are discovered on this network."
-msgstr "No additional devices are discovered on this network."
+msgstr "V této síti nebyla nalezena žádná další zařízení."
 
-#, fuzzy
 msgid "No battery detected in device"
-msgstr "No battery detected in device"
+msgstr "V zařízení nebyla zjištěna žádná baterie"
 
-#, fuzzy
 msgid "No currently connected devices."
-msgstr "No currently connected devices."
+msgstr "V současné době nejsou připojena žádná zařízení."
 
-#, fuzzy
 msgid "No device discovered in the current network."
-msgstr "No device discovered in the current network."
+msgstr "V aktuální síti nebylo nalezeno žádné zařízení."
 
-#, fuzzy
 msgid "No matching logs yet"
-msgstr "No matching logs yet"
+msgstr "Zatím nebyly nalezeny žádné odpovídající záznamy"
 
-#, fuzzy
 msgid "No, Stay Paired"
-msgstr "No, Stay Paired"
+msgstr "Ne, zůstat spárováni"
 
-#, fuzzy
 msgid "Not yet implemented"
-msgstr "Not yet implemented"
+msgstr "Není implementováno"
 
-#, fuzzy
 msgid "Notice"
-msgstr "Notice"
+msgstr "Upozornění"
 
-#, fuzzy
 msgid "Notifications sync"
-msgstr "Notifications sync"
+msgstr "Synchronizace upozornění"
 
-#, fuzzy
 msgid "OK"
 msgstr "OK"
 
-#, fuzzy
 msgid "On-Click Haptic Style"
-msgstr "On-Click Haptic Style"
+msgstr "Haptický styl při kliknutí"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
+"Zobrazují se pouze připojená zařízení, u nichž je aktivován modul pro "
+"sdílení. Pokud nějaké zařízení chybí, rozbalte nabídku nebo klepněte na "
+"možnost \"Obnovit vyhledávání\"."
 
 #. Unknown haptic feedback level
-#, fuzzy
 msgid "Other"
-msgstr "Other"
+msgstr "Jiné"
 
-#, fuzzy
 msgid "Out-App Notification:"
-msgstr "Out-App Notification:"
+msgstr "Upozornění mimo aplikaci:"
 
-#, fuzzy
 msgid "Packet Body"
-msgstr "Packet Body"
+msgstr "Tělo paketu"
 
-#, fuzzy
 msgid "Packet Tag"
-msgstr "Packet Tag"
+msgstr "Značka paketu"
 
-#, fuzzy
 msgid "Packet Type"
-msgstr "Packet Type"
+msgstr "Typ paketu"
 
-#, fuzzy
 msgid "Pair"
-msgstr "Pair"
+msgstr "Spárovat"
 
-#, fuzzy
 msgid ""
 "Pair request from '%@'\n"
 "Verification key: %@"
 msgstr ""
-"Pair request from '%@'\n"
-"Verification key: %@"
+"Požadavek na spárování od '%@'\n"
+"Ověřovací klíč: %@"
 
-#, fuzzy
 msgid "Pairing Complete"
-msgstr "Pairing Complete"
+msgstr "Párování dokončeno"
 
-#, fuzzy
 msgid "Pairing Rejected"
-msgstr "Pairing Rejected"
+msgstr "Párování odmítnuto"
 
-#, fuzzy
 msgid "Pairing Timed Out"
-msgstr "Pairing Timed Out"
+msgstr "Vypršela časová lhůta pro párování"
 
-#, fuzzy
 msgid "Pairing with '%@' failed"
-msgstr "Pairing with '%@' failed"
+msgstr "Párování s '%@' selhalo"
 
-#, fuzzy
 msgid "Pairing with '%@' succeeded"
-msgstr "Pairing with '%@' succeeded"
+msgstr "Párování s '%@' proběhlo úspěšně"
 
-#, fuzzy
 msgid "Peer"
-msgstr "Peer"
+msgstr "Protějšek"
 
-#, fuzzy
 msgid "Ping"
 msgstr "Ping"
 
-#, fuzzy
 msgid "Ping received from a connected device."
-msgstr "Ping received from a connected device."
+msgstr "Přijatý ping z připojeného zařízení."
 
-#, fuzzy
 msgid "Ping!"
 msgstr "Ping!"
 
-#, fuzzy
 msgid "Playground"
-msgstr "Playground"
+msgstr "Hřiště"
 
-#, fuzzy
 msgid "Plugin Settings"
-msgstr "Plugin Settings"
+msgstr "Nastavení modulů"
 
-#, fuzzy
 msgid "Plugins If Reachable"
-msgstr "Plugins If Reachable"
+msgstr "Moduly, pokud jsou dostupné"
 
-#, fuzzy
 msgid "Pointer Sensitivity"
-msgstr "Pointer Sensitivity"
+msgstr "Citlivost ukazatele"
 
-#, fuzzy
 msgid "Preparing Media…"
-msgstr "Preparing Media…"
+msgstr "Připravují se média…"
 
-#, fuzzy
 msgid "Presentation remote"
-msgstr "Presentation remote"
+msgstr "Ovladač prezentace"
 
-#, fuzzy
 msgid "Preview: "
-msgstr "Preview: "
+msgstr "Náhled: "
 
-#, fuzzy
 msgid "Previously connected devices will appear here."
-msgstr "Previously connected devices will appear here."
+msgstr "Zde se zobrazí zařízení, ke kterým jste se již dříve připojili."
 
-#, fuzzy
 msgid "Push Local Clipboard"
-msgstr "Push Local Clipboard"
+msgstr "Odeslat obsah místní schránky"
 
-#, fuzzy
 msgid "Reason: %@"
-msgstr "Reason: %@"
+msgstr "Důvod: %@"
 
-#, fuzzy
 msgid ""
 "Received photos and videos will be saved to the Files app because you can't "
 "grant us access to your photo library."
 msgstr ""
-"Received photos and videos will be saved to the Files app because you can't "
-"grant us access to your photo library."
+"Přijaté fotografie a videa se uloží do aplikace Soubory, protože nám "
+"nemůžete udělit přístup k vaší knihovně fotografií."
 
-#, fuzzy
 msgid "Receiving"
-msgstr "Receiving"
+msgstr "Přijímání"
 
-#, fuzzy
 msgid "Receiving file %lld of %lld"
-msgstr "Receiving file %lld of %lld"
+msgstr "Příjem souboru %lld z %lld"
 
-#, fuzzy
 msgid "Refresh Discovery"
-msgstr "Refresh Discovery"
+msgstr "Obnovit vyhledávání"
 
-#, fuzzy
 msgid "Remembered Devices"
-msgstr "Remembered Devices"
+msgstr "Zapamatovaná zařízení"
 
-#, fuzzy
 msgid "Remote Browse Files"
-msgstr "Remote Browse Files"
+msgstr "Procházení vzdálených souborů"
 
-#, fuzzy
 msgid "Remote Input"
-msgstr "Remote Input"
+msgstr "Vzdálený vstup"
 
-#, fuzzy
 msgid "Remote Mouse and Keyboard Control"
-msgstr "Remote Mouse and Keyboard Control"
+msgstr "Vzdálené ovládání myši a klávesnice"
 
-#, fuzzy
 msgid "Report Bug"
-msgstr "Report Bug"
+msgstr "Nahlásit chybu"
 
-#, fuzzy
 msgid "Request to pair with '%@'"
-msgstr "Request to pair with '%@'"
+msgstr "Požadavek na spárování s '%@'"
 
-#, fuzzy
 msgid "Restart Discovery"
-msgstr "Restart Discovery"
+msgstr "Restartovat vyhledávání"
 
 #. Rigid haptic feedback level
-#, fuzzy
 msgid "Rigid"
 msgstr "Rigid"
 
-#, fuzzy
 msgid "Ring Device"
-msgstr "Ring Device"
+msgstr "Prozvonit zařízení"
 
-#, fuzzy
 msgid "Ring/Find My Phone"
-msgstr "Ring/Find My Phone"
+msgstr "Prozvonit/Najít můj telefon"
 
-#, fuzzy
 msgid "Rounded Rectangle"
-msgstr "Rounded Rectangle"
+msgstr "Zaoblený pravoúhelník"
 
-#, fuzzy
 msgid "Run Command"
-msgstr "Run Command"
+msgstr "Spustit příkaz"
 
-#, fuzzy
 msgid ""
 "SHA256 fingerprint of your device certificate is:\n"
 "%@\n"
@@ -864,270 +686,209 @@ msgid ""
 "SHA256 fingerprint of remote device certificate is: \n"
 "%@"
 msgstr ""
-"SHA256 fingerprint of your device certificate is:\n"
+"Otisk SHA256 certifikátu vašeho zařízení je:\n"
 "%@\n"
 "\n"
-"SHA256 fingerprint of remote device certificate is: \n"
+"Otisk SHA256 certifikátu vzdáleného zařízení je: \n"
 "%@"
 
-#, fuzzy
 msgid "Save photos to the photo library"
-msgstr "Save photos to the photo library"
+msgstr "Uložit fotografie do fotogalerie"
 
-#, fuzzy
 msgid "Save videos to the photo library"
-msgstr "Save videos to the photo library"
+msgstr "Uložit videa do fotogalerie"
 
-#, fuzzy
 msgid "Select a device from the Devices list to start."
-msgstr "Select a device from the Devices list to start."
+msgstr "Nejprve vyberte zařízení ze seznamu."
 
-#, fuzzy
 msgid "Send"
-msgstr "Send"
+msgstr "Odeslat"
 
-#, fuzzy
 msgid "Send %lld file(s) to"
-msgstr "Send %lld file(s) to"
+msgstr "Odeslat %lld soubor(ů) do"
 
-#, fuzzy
 msgid "Send Double Left Click"
-msgstr "Send Double Left Click"
+msgstr "Odeslat dvojité kliknutí levým tlačítkem"
 
-#, fuzzy
 msgid "Send Files"
-msgstr "Send Files"
+msgstr "Odeslat soubory"
 
-#, fuzzy
 msgid "Send Left Hold"
-msgstr "Send Left Hold"
+msgstr "Odeslat podržení levého tlačítka"
 
-#, fuzzy
 msgid "Send Middle Click"
-msgstr "Send Middle Click"
+msgstr "Poslat kliknutí prostředním tlačítkem"
 
-#, fuzzy
 msgid "Send Photos and Videos"
-msgstr "Send Photos and Videos"
+msgstr "Odeslat fotografie a videa"
 
-#, fuzzy
 msgid "Send Ping"
-msgstr "Send Ping"
+msgstr "Poslat ping"
 
-#, fuzzy
 msgid "Send Right Click"
-msgstr "Send Right Click"
+msgstr "Poslat kliknutí pravým tlačítkem"
 
-#, fuzzy
 msgid "Send Single Left Click"
-msgstr "Send Single Left Click"
+msgstr "Odeslat jedno kliknutí levým tlačítkem"
 
-#, fuzzy
 msgid "Sending"
-msgstr "Sending"
+msgstr "Odesílání"
 
-#, fuzzy
 msgid "Sending file %lld of %lld"
-msgstr "Sending file %lld of %lld"
+msgstr "Odesílání souboru %lld z %lld"
 
-#, fuzzy
 msgid "Settings"
-msgstr "Settings"
+msgstr "Nastavení"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr "Sdílet"
 
-#, fuzzy
 msgid "Share/File Transfer"
-msgstr "Share/File Transfer"
+msgstr "Sdílení/Přenos souboru"
 
-#, fuzzy
 msgid "Share: Receive File, Text, and URL"
-msgstr "Share: Receive File, Text, and URL"
+msgstr "Sdílení: Přijmout soubor, text a URL"
 
-#, fuzzy
 msgid "Share: Send File"
-msgstr "Share: Send File"
+msgstr "Sdílení: Odeslat soubor"
 
-#, fuzzy
 msgid "Share: Send Text & URL"
-msgstr "Share: Send Text & URL"
+msgstr "Sdílení: Odeslat text a URL"
 
-#, fuzzy
 msgid "Show Haptics Style Selector"
-msgstr "Show Haptics Style Selector"
+msgstr "Zobrazit výběr haptických stylů"
 
-#, fuzzy
 msgid "Show Received Files in Finder"
-msgstr "Show Received Files in Finder"
+msgstr "Zobrazit přijaté soubory ve Finderu"
 
-#, fuzzy
 msgid "Show Sensitivity Slider"
-msgstr "Show Sensitivity Slider"
+msgstr "Zobrazit posuvník citlivosti"
 
-#, fuzzy
 msgid "Slideshow Remote"
-msgstr "Slideshow Remote"
+msgstr "Dálkové ovládání prezentace"
 
 #. Soft haptic feedback level
-#, fuzzy
 msgid "Soft"
-msgstr "Soft"
+msgstr "Jemně"
 
-#, fuzzy
 msgid "Source Code"
-msgstr "Source Code"
+msgstr "Zdrojový kód"
 
-#, fuzzy
 msgid "Status"
-msgstr "Status"
+msgstr "Stav"
 
-#, fuzzy
 msgid "Supported"
-msgstr "Supported"
+msgstr "Podporováno"
 
-#, fuzzy
 msgid "System Default"
-msgstr "System Default"
+msgstr "Výchozí systémový"
 
-#, fuzzy
 msgid "Tap to start pairing"
-msgstr "Tap to start pairing"
+msgstr "Klepnutím spustíte párování"
 
-#, fuzzy
 msgid "Telephony: SMS/Call Sync"
-msgstr "Telephony: SMS/Call Sync"
+msgstr "Telefon: Synchronizace SMS a hovorů"
 
-#, fuzzy
 msgid "The name of the device as recognized by KDE Connect"
-msgstr "The name of the device as recognized by KDE Connect"
+msgstr "Název zařízení, jak jej rozpoznává aplikace KDE Connect"
 
-#, fuzzy
 msgid ""
 "The options above are irreversible and require a complete app restart to "
 "take effect."
 msgstr ""
-"The options above are irreversible and require a complete app restart to "
-"take effect."
+"Výše uvedené možnosti nelze vrátit zpět a k jejich uplatnění je nutné "
+"aplikaci zcela restartovat."
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "Nejsou registrovány žádné příkazy"
 
-#, fuzzy
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
 "case if they are not."
 msgstr ""
-"These should be handled automatically, but you may manually perform some in "
-"case if they are not."
+"Tyto úkony by měly být provedeny automaticky, ale v případě, že se tak "
+"nestane, můžete některé z nich provést ručně."
 
-#, fuzzy
 msgid "These should work with little to no issues"
-msgstr "These should work with little to no issues"
+msgstr "To by mělo fungovat bez větších problémů, případně zcela bez problémů"
 
-#, fuzzy
 msgid "Third-Party Libraries"
-msgstr "Third-Party Libraries"
+msgstr "Knihovny třetích stran"
 
-#, fuzzy
 msgid "This is likely not possible to implement on iOS"
-msgstr "This is likely not possible to implement on iOS"
+msgstr "To se na iOS pravděpodobně nedá realizovat"
 
-#, fuzzy
 msgid "Through the system share sheet"
-msgstr "Through the system share sheet"
+msgstr "Prostřednictvím nabídky sdílení v systému"
 
-#, fuzzy
 msgid "To %@"
-msgstr "To %@"
+msgstr "Pro %@"
 
-#, fuzzy
 msgid ""
 "To connect to remembered devices, make sure they are connected to the same "
 "network as this device."
 msgstr ""
-"To connect to remembered devices, make sure they are connected to the same "
-"network as this device."
+"Chcete-li se připojit k uloženým zařízením, ujistěte se, že jsou připojena "
+"ke stejné síti jako toto zařízení."
 
-#, fuzzy
 msgid "Toggle Keyboard"
-msgstr "Toggle Keyboard"
+msgstr "Přepnout klávesnici"
 
-#, fuzzy
 msgid "Troubleshooting"
-msgstr "Troubleshooting"
+msgstr "Řešení problémů"
 
-#, fuzzy
 msgid "Unpair"
-msgstr "Unpair"
+msgstr "Zrušit párování"
 
-#, fuzzy
 msgid "Unpair With Device?"
-msgstr "Unpair With Device?"
+msgstr "Zrušit spárování se zařízením?"
 
-#, fuzzy
 msgid "Unpair with %@?"
-msgstr "Unpair with %@?"
+msgstr "Zrušit spárování s %@?"
 
-#, fuzzy
 msgid "Valid"
-msgstr "Valid"
+msgstr "Platný"
 
-#, fuzzy
 msgid "Verification key: %@"
-msgstr "Verification key: %@"
+msgstr "Ověřovací klíč: %@"
 
-#, fuzzy
 msgid "Version: %@ (%@)"
-msgstr "Version: %@ (%@)"
+msgstr "Verze: %@ (%@)"
 
-#, fuzzy
 msgid "Waiting for %lld other files to start transferring"
-msgstr "Waiting for %lld other files to start transferring"
+msgstr "Čeká se na zahájení přenosu %lld dalších souborů"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr "Čeká se na připojení zařízení…"
 
-#, fuzzy
 msgid "Waiting for logs..."
-msgstr "Waiting for logs..."
+msgstr "Čeká se na záznamy..."
 
-#, fuzzy
 msgid "Waiting to send"
-msgstr "Waiting to send"
+msgstr "Čeká se na odeslání"
 
-#, fuzzy
 msgid "Website"
-msgstr "Website"
+msgstr "Webová stránka"
 
-#, fuzzy
 msgid "Wiki & User Manual"
-msgstr "Wiki & User Manual"
+msgstr "Wiki a uživatelská příručka"
 
-#, fuzzy
 msgid "Yes, Unpair"
-msgstr "Yes, Unpair"
+msgstr "Ano, zrušit párování"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr "Nové příkazy můžete přidat v nastavení systému KDE Connect"
 
-#, fuzzy
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
 "specific settings that can be found in their respective Views."
 msgstr ""
-"You can enable or disable Plugins individually. Some Plugins have their own "
-"specific settings that can be found in their respective Views."
+"Moduly můžete zapínat nebo vypínat jednotlivě. Některé moduly mají svá "
+"vlastní specifická nastavení, která najdete v příslušných zobrazeních."
 
 #. Filename to use for an unnamed file
-#, fuzzy
 msgid "untitled"
-msgstr "untitled"
+msgstr "nepojmenovaný"
 
-#, fuzzy
 msgid "© KDE Community & contributors"
-msgstr "© KDE Community & contributors"
+msgstr "© Komunita KDE a přispěvatelé"
