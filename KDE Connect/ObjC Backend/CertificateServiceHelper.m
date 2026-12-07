@@ -58,7 +58,7 @@ OSStatus generateSecIdentityForUUID(NSString *uuid)
         return errSecParam;
     }
     
-    if (EVP_PKEY_CTX_set_ec_paramgen_curve_nid(pctx, NID_X9_62_prime256v1) <= 0) {
+    if (EVP_PKEY_CTX_set_ec_paramgen_curve_nid(pctx, NID_secp384r1) <= 0) {
         os_log_with_type(logger, OS_LOG_TYPE_FAULT, "Generate EC Private Key failed to set curve");
         EVP_PKEY_CTX_free(pctx);
         return errSecParam;
