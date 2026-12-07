@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-10-09 11:09+0300\n"
+"PO-Revision-Date: 2026-11-26 11:51+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -296,9 +296,8 @@ msgstr "Lahjoita"
 msgid "Done"
 msgstr "Valmis"
 
-#, fuzzy
 msgid "Double tap to activate debugging device discovery"
-msgstr "Double tap to activate debugging device discovery"
+msgstr "Aktivoi virheet paikantava laitehaku kaksoisnapsauttamalla"
 
 msgid "Enable/Disable Plugins"
 msgstr "Ota käyttöön tai poista käytöstä liitännäisiä"
@@ -315,9 +314,8 @@ msgstr "Virhe"
 msgid "Error Occured"
 msgstr "Tapahtui virhe"
 
-#, fuzzy
 msgid "Errors and Faults"
-msgstr "Errors and Faults"
+msgstr "Virheet ja ongelmat"
 
 msgid "Exit Presentation"
 msgstr "Poistu esityksestä"
@@ -331,20 +329,17 @@ msgstr "Kuvakkeen vaihtaminen epäonnistui"
 msgid "Failed to receive %lld files"
 msgstr "%lld tiedoston vastaanottaminen epäonnistui"
 
-#, fuzzy
 msgid "Failed to receive from %@"
-msgstr "Failed to receive from %@"
+msgstr "Vastaanotto epäonnistui: %@"
 
 msgid "Failed to send %lld files"
 msgstr "%lld tiedoston lähettäminen epäonnistui"
 
-#, fuzzy
 msgid "Failed to send to %@"
-msgstr "Failed to send to %@"
+msgstr "Lähetys epäonnistui: %@"
 
-#, fuzzy
 msgid "Fault"
-msgstr "Fault"
+msgstr "Ongelma"
 
 msgid "Features"
 msgstr "Ominaisuuksia"
@@ -374,9 +369,8 @@ msgstr "Perusasetukset"
 msgid "Go FullScreen"
 msgstr "Siirry koko näytölle"
 
-#, fuzzy
 msgid "Haptics Style"
-msgstr "Haptics Style"
+msgstr "Kosketustyyli"
 
 #. Hard haptic feedback level
 msgid "Heavy"
@@ -385,13 +379,11 @@ msgstr "Raskas"
 msgid "Help"
 msgstr "Ohje"
 
-#, fuzzy
 msgid "Hide Haptics Style Selector"
-msgstr "Hide Haptics Style Selector"
+msgstr "Piilota kosketustyylin valinta"
 
-#, fuzzy
 msgid "Hide Sensitivity Slider"
-msgstr "Hide Sensitivity Slider"
+msgstr "Piilota herkkyyssäädin"
 
 msgid "I FOUND IT!"
 msgstr "LÖYTYI!"
@@ -427,13 +419,11 @@ msgstr ""
 "4. Kokeile käyttöoppaan muita ratkaisuja, esim. toisten laitteiden "
 "palomuurien asettamista:\n"
 
-#, fuzzy
 msgid ""
 "If a remembered device is already online but not shown here, try Refresh "
 "Discovery."
 msgstr ""
-"If a remembered device is already online but not shown here, try Refresh "
-"Discovery."
+"Jos muistettu laite on jo verkossa mutta ei näy, kokeile virkistää haku."
 
 msgid ""
 "If there are phantom devices or something just doesn't behave correctly, "
@@ -478,15 +468,13 @@ msgstr "%@ – lokit"
 msgid "Manage received files in the Files app"
 msgstr "Tiedostot-sovelluksessa on ehkä vastaanotettuja tiedostoja"
 
-#, fuzzy
 msgid "Maybe with Apple Notification Center Service (ACNS)"
-msgstr "Maybe with Apple Notification Center Service (ACNS)"
+msgstr "Ehkä Applen ilmoituskeskuspalvelulla (ACNS)"
 
 #. Medium haptic feedback level
 msgid "Medium"
 msgstr "Keskitasoinen"
 
-#, fuzzy
 msgid ""
 "Move a finger on the screen to move the mouse cursor. Tap with one finger "
 "for left click. Tap with two fingers for right click. Use a long press to "
@@ -496,28 +484,26 @@ msgid ""
 "Drag with one finger from the “Scroll Wheel” above to scroll both vertically "
 "and horizontally. Tap on the “Scroll Wheel” for middle click."
 msgstr ""
-"Move a finger on the screen to move the mouse cursor. Tap with one finger "
-"for left click. Tap with two fingers for right click. Use a long press to "
-"activate drag'n drop. Or use the menu on the top right to directly send "
-"clicks.\n"
+"Siirrä hiiriosoitinta liikuttamalla sormea näytöllä. Vasemman napsautuksen "
+"saa napauttamalla yhdellä sormella, oikean kahdella sormella. Vedon ja "
+"pudotuksen aktivoi pitkä painallus. Valikosta yläoikealta voi suoraan "
+"lähettää napsautuksia.\n"
 "\n"
-"Drag with one finger from the “Scroll Wheel” above to scroll both vertically "
-"and horizontally. Tap on the “Scroll Wheel” for middle click."
+"Yhden sormen vedolla yllä olevassa ”vieritysrullassa” saa niin pysty- kuin "
+"vaakavierityksenkin. Keskinapsautuksen saa napauttamalla ”vieritysrullaa”."
 
-#, fuzzy
 msgid ""
 "Multi-platform app that allows your devices to communicate (e.g., your phone "
 "and your computer)"
 msgstr ""
-"Multi-platform app that allows your devices to communicate (e.g., your phone "
-"and your computer)"
+"Monialustainen sovellus, joka mahdollistaa laitteiden välisen viestinnän "
+"(esim. puhelimen ja tietokoneen)"
 
 msgid "Network Packet Composer"
 msgstr "Verkkopaketin luonti"
 
-#, fuzzy
 msgid "Nice"
-msgstr "Nice"
+msgstr "Kiva"
 
 msgid "No additional devices are discovered on this network."
 msgstr "Tästä verkosta ei löytynyt lisää laitteita."
@@ -551,9 +537,8 @@ msgstr "Ilmoitus sovelluksen ulkopuolelta:"
 msgid "OK"
 msgstr "OK"
 
-#, fuzzy
 msgid "On-Click Haptic Style"
-msgstr "On-Click Haptic Style"
+msgstr "Napsautustyyli"
 
 #, fuzzy
 msgid ""
@@ -564,9 +549,8 @@ msgstr ""
 "is missing, pull down or tap Refresh Discovery."
 
 #. Unknown haptic feedback level
-#, fuzzy
 msgid "Other"
-msgstr "Other"
+msgstr "Muu"
 
 msgid "Out-App Notification:"
 msgstr "Ilmoitus sovelluksen ulkopuolelta:"
@@ -605,9 +589,9 @@ msgstr "Paritus laitteen ”%@” kanssa epäonnistui"
 msgid "Pairing with '%@' succeeded"
 msgstr "Paritus laitteen ”%@” kanssa onnistui"
 
-#, fuzzy
+# Heitto, kun ei tiedä, onko kyse koneesta, käyttäjästä vai mistä
 msgid "Peer"
-msgstr "Peer"
+msgstr "Vertainen"
 
 msgid "Ping"
 msgstr "Ping"
@@ -624,9 +608,8 @@ msgstr "Leikkikenttä"
 msgid "Plugin Settings"
 msgstr "Liitännäisten asetukset"
 
-#, fuzzy
 msgid "Plugins If Reachable"
-msgstr "Plugins If Reachable"
+msgstr "Liitännäiset jos tavoitettavissa"
 
 msgid "Pointer Sensitivity"
 msgstr "Osoitinherkkyys"
@@ -742,9 +725,8 @@ msgstr "Lähetä vasemman painikkeen napsautus"
 msgid "Send Files"
 msgstr "Lähetä tiedostoja"
 
-#, fuzzy
 msgid "Send Left Hold"
-msgstr "Send Left Hold"
+msgstr "Lähetä vasemman painikkeen pito"
 
 msgid "Send Middle Click"
 msgstr "Lähetä keskipainikkeen napsautus"
@@ -786,16 +768,14 @@ msgstr "Jako: lähetä tiedosto"
 msgid "Share: Send Text & URL"
 msgstr "Jako: lähetä teksti ja verkko-osoite"
 
-#, fuzzy
 msgid "Show Haptics Style Selector"
-msgstr "Show Haptics Style Selector"
+msgstr "Näytä kosketustyylin valinta"
 
 msgid "Show Received Files in Finder"
 msgstr "Näytä vastaanotetut tiedostot Finderissa"
 
-#, fuzzy
 msgid "Show Sensitivity Slider"
-msgstr "Show Sensitivity Slider"
+msgstr "Näytä herkkyyssäädin"
 
 msgid "Slideshow Remote"
 msgstr "Etädiaesitys"
@@ -852,25 +832,21 @@ msgstr "Kolmannen osapuolen kirjastot"
 msgid "This is likely not possible to implement on iOS"
 msgstr "Tätä ei luultavasti ole mahdollista toteuttaa iOSiin"
 
-#, fuzzy
 msgid "Through the system share sheet"
-msgstr "Through the system share sheet"
+msgstr "Järjestelmän jakolomakkeella"
 
-#, fuzzy
 msgid "To %@"
-msgstr "To %@"
+msgstr "Laitteelle %@"
 
-#, fuzzy
 msgid ""
 "To connect to remembered devices, make sure they are connected to the same "
 "network as this device."
 msgstr ""
-"To connect to remembered devices, make sure they are connected to the same "
-"network as this device."
+"Jotta muistetut laitteet voisi yhdistää, varmista niiden olevan samassa "
+"verkossa kuin tämä laite."
 
-#, fuzzy
 msgid "Toggle Keyboard"
-msgstr "Toggle Keyboard"
+msgstr "Näytä tai piilota näppäimistö"
 
 msgid "Troubleshooting"
 msgstr "Vian etsintä"
