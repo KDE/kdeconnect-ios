@@ -2,14 +2,13 @@
 # Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the kdeconnect-ios package.
 #
-# SPDX-FileCopyrightText: 2026 Eloy Cuadra <ecuadra@eloihr.net>
 # SPDX-FileCopyrightText: 2026 Víctor Rodrigo Córdoba <vrcordoba@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeconnect-ios\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-10-17 23:54+0100\n"
+"PO-Revision-Date: 2026-12-12 22:40+0100\n"
 "Last-Translator: Víctor Rodrigo Córdoba <vrcordoba@gmail.com>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -26,27 +25,21 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #. Bundle name
-#, fuzzy
-#| msgid "**KDE Connect** for iOS"
 msgid "KDE Connect Share Extension"
-msgstr "**KDE Connect** para iOS"
+msgstr "Extensión para compartir de KDE Connect"
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr "KDE Connect no puede acceder a su almacenamiento compartido."
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr "Ninguno de los elementos compartidos puede leerse."
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr ""
+"Abra KDE Connect para seleccionar el dispositivo al que enviar los archivos."
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "Preparando medios…"
+msgstr "Preparando archivos…"
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -154,9 +147,8 @@ msgstr "Cancelar"
 msgid "Category: %@"
 msgstr "Categoría: %@"
 
-#, fuzzy
 msgid "Change System Volume"
-msgstr "Change System Volume"
+msgstr "Cambiar el volumen del sistema"
 
 msgid "Check out the merge requests"
 msgstr "Compruebe las peticiones de vinculación"
@@ -203,9 +195,8 @@ msgstr "Contribuir a KDE Connect"
 msgid "Contributors"
 msgstr "Colaboradores"
 
-#, fuzzy
 msgid "Control Multimedia Players"
-msgstr "Control Multimedia Players"
+msgstr "Controlar reproductores multimedia"
 
 msgid "Copy path to the folder containing received files"
 msgstr "Copiar ruta a la carpeta que contiene los archivos recibidos"
@@ -542,10 +533,8 @@ msgstr "Todavía no está implementado"
 msgid "Notice"
 msgstr "Aviso"
 
-#, fuzzy
-#| msgid "Out-App Notification:"
 msgid "Notifications sync"
-msgstr "Notificación fuera de la aplicación:"
+msgstr "Sincronización de notificaciones"
 
 msgid "OK"
 msgstr "Aceptar"
@@ -553,13 +542,13 @@ msgstr "Aceptar"
 msgid "On-Click Haptic Style"
 msgstr "Estilo háptico al pulsar"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
+"Solo se muestran los dispositivos conectados con el complemento para "
+"compartir. Si un dispositivo no aparece, arrastre hacia abajo o pulse en "
+"Refrescar descubrimiento."
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -629,10 +618,8 @@ msgstr "Sensibilidad del puntero"
 msgid "Preparing Media…"
 msgstr "Preparando medios…"
 
-#, fuzzy
-#| msgid "Presenter: Control Remote"
 msgid "Presentation remote"
-msgstr "Presentación: Control remoto"
+msgstr "Presentación remota"
 
 msgid "Preview: "
 msgstr "Vista previa: "
@@ -665,16 +652,14 @@ msgstr "Refrescar descubrimiento"
 msgid "Remembered Devices"
 msgstr "Dispositivos recordados"
 
-#, fuzzy
 msgid "Remote Browse Files"
-msgstr "Remote Browse Files"
+msgstr "Navegar archivos remotos"
 
 msgid "Remote Input"
 msgstr "Entrada remota"
 
-#, fuzzy
 msgid "Remote Mouse and Keyboard Control"
-msgstr "Remote Mouse and Keyboard Control"
+msgstr "Control remoto de ratón y teclado"
 
 msgid "Report Bug"
 msgstr "Informar de fallo"
@@ -726,10 +711,8 @@ msgstr "Seleccione un dispositivo de la lista de dispositivos para empezar."
 msgid "Send"
 msgstr "Enviar"
 
-#, fuzzy
-#| msgid "Failed to send %lld files"
 msgid "Send %lld file(s) to"
-msgstr "Fallo al enviar %lld archivos"
+msgstr "Enviar %lld archivo(s) a"
 
 msgid "Send Double Left Click"
 msgstr "Enviar doble clic izquierdo"
@@ -764,9 +747,8 @@ msgstr "Enviando archivo %lld de %lld"
 msgid "Settings"
 msgstr "Preferencias"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr "Compartir"
 
 msgid "Share/File Transfer"
 msgstr "Compartir/Enviar archivo"
@@ -824,9 +806,8 @@ msgstr ""
 "Las opciones de más arriba son irreversibles y requieren de un reinicio de "
 "la aplicación para tener efecto."
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "No hay órdenes registradas"
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -884,9 +865,8 @@ msgstr "Versión: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Esperando a que otros %lld archivos empiecen a transferirse"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr "Esperando a la conexión del dispositivo…"
 
 msgid "Waiting for logs..."
 msgstr "Esperando registros…"
@@ -903,9 +883,9 @@ msgstr "Wiki y manual del usuario"
 msgid "Yes, Unpair"
 msgstr "Sí, desvincular"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr ""
+"Puede añadir nuevas órdenes en las preferencias del sistema de KDE Connect"
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
@@ -921,83 +901,3 @@ msgstr "sin título"
 
 msgid "© KDE Community & contributors"
 msgstr "© La Comunidad KDE y colaboradores"
-
-#~ msgid "%@ for iOS"
-#~ msgstr "%@ para iOS"
-
-#~ msgid "Debug mode"
-#~ msgstr "Modo depuración"
-
-#~ msgid "Double tap to activate debug mode"
-#~ msgstr "Doble pulsación para activar el modo depuración"
-
-#~ msgid "Unknown Theme"
-#~ msgstr "Tema desconocido"
-
-#~ msgid "Clipboard: Sync"
-#~ msgstr "Portapapeles: Sincronizar"
-
-#~ msgid "Discovery & Pairing"
-#~ msgstr "Descubrimiento y vinculación"
-
-#~ msgid "Find My Device"
-#~ msgstr "Encontrar mi dispositivo"
-
-#~ msgid "Integration with Siri Shortcuts"
-#~ msgstr "Accesos rápidos de integración con Siri"
-
-#~ msgid "Integration with the system share sheet is in development"
-#~ msgstr ""
-#~ "La integración con la hoja compartida del sistema está en desarrollo"
-
-#~ msgid "Internationalization & Localization"
-#~ msgstr "Internacionalización y localización"
-
-#~ msgid "Keyboard: Control Remote"
-#~ msgstr "Teclado: Control remoto"
-
-#~ msgid "Lock Screen: Control Remote"
-#~ msgstr "Bloqueo de pantalla: Control remoto"
-
-#~ msgid "MPRIS: Control Remote Media & Respond"
-#~ msgstr "MPRIS: Control remoto de medios y respuesta"
-
-#~ msgid "May not work with KDE Connect for Windows"
-#~ msgstr "Puede que no funcione con KDE Connect para Windows"
-
-#~ msgid "Maybe through URL Scheme and integration with Siri Shortcuts"
-#~ msgstr ""
-#~ "Quizás a través del esquema URL e integración con accesos rápidos de Siri"
-
-#~ msgid "Mouse: Control Remote"
-#~ msgstr "Ratón: Control remoto"
-
-#~ msgid "Notification: Receive from Others"
-#~ msgstr "Notificación: Recibir desde otros"
-
-#~ msgid "Notification: Retrieve by Others"
-#~ msgstr "Notificación: Recuperar desde otros"
-
-#~ msgid "Plasma Bigscreen"
-#~ msgstr "Plasma Bigscreen"
-
-#~ msgid "Run Command: Request"
-#~ msgstr "Ejecutar orden: Petición"
-
-#~ msgid "Run Command: Respond"
-#~ msgstr "Ejecutar orden: Respuesta"
-
-#~ msgid "SFTP: Access Remote & Initiate File Server"
-#~ msgstr "SFTP: Acceso remoto y el arranque del servidor de archivos"
-
-#~ msgid "Screensaver: Inhibit Remote"
-#~ msgstr "Salvapantallas: Inhibir remotamente"
-
-#~ msgid "System Volume: Control Remote & Respond"
-#~ msgstr "Volumen del sistema: Control Remoto y Responder"
-
-#~ msgid "Take Photo: Respond"
-#~ msgstr "Hacer foto: Responder"
-
-#~ msgid "Trusted Networks"
-#~ msgstr "Redes de confianza"

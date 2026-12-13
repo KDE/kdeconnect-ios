@@ -20,27 +20,21 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #. Bundle name
-#, fuzzy
-#| msgid "**KDE Connect** for iOS"
 msgid "KDE Connect Share Extension"
-msgstr "**KDE Connect** pre iOS"
+msgstr "Rozšírenie zdieľania KDE Connect"
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr "KDE Connect nemá prístup k svojmu zdieľanému úložisku."
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr "Žiadnu zo zdieľaných položiek sa nepodarilo prečítať."
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr ""
+"Otvorte KDE Connect a vyberte zariadenie, do ktorého sa majú súbory poslať."
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "Pripravujú sa médiá…"
+msgstr "Pripravujú sa súbory…"
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -146,9 +140,8 @@ msgstr "Zrušiť"
 msgid "Category: %@"
 msgstr "Kategória: %@"
 
-#, fuzzy
 msgid "Change System Volume"
-msgstr "Change System Volume"
+msgstr "Zmeniť systémovú hlasitosť"
 
 msgid "Check out the merge requests"
 msgstr "Pozrite si požiadavky na zlúčenie"
@@ -195,9 +188,8 @@ msgstr "Prispieť do KDE Connect"
 msgid "Contributors"
 msgstr "Prispievatelia"
 
-#, fuzzy
 msgid "Control Multimedia Players"
-msgstr "Control Multimedia Players"
+msgstr "Ovládať multimediálne prehrávače"
 
 msgid "Copy path to the folder containing received files"
 msgstr "Kopírovať cestu k priečinku s prijatými súbormi"
@@ -528,10 +520,8 @@ msgstr "Zatiaľ neimplementované"
 msgid "Notice"
 msgstr "Oznámenie"
 
-#, fuzzy
-#| msgid "Out-App Notification:"
 msgid "Notifications sync"
-msgstr "Upozornenie mimo aplikácie:"
+msgstr "Synchronizácia upozornení"
 
 msgid "OK"
 msgstr "OK"
@@ -539,13 +529,13 @@ msgstr "OK"
 msgid "On-Click Haptic Style"
 msgstr "Štýl haptickej odozvy pri kliknutí"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
+"Zobrazujú sa len pripojené zariadenia so zapnutým modulom Zdieľanie. Ak "
+"niektoré zariadenie chýba, potiahnite nadol alebo ťuknite na Obnoviť "
+"vyhľadávanie."
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -615,10 +605,8 @@ msgstr "Citlivosť ukazovateľa"
 msgid "Preparing Media…"
 msgstr "Pripravujú sa médiá…"
 
-#, fuzzy
-#| msgid "Presenter: Control Remote"
 msgid "Presentation remote"
-msgstr "Prezentácia: ovládanie vzdialeného zariadenia"
+msgstr "Diaľkové ovládanie obrazovky Bigscreen"
 
 msgid "Preview: "
 msgstr "Náhľad: "
@@ -651,16 +639,14 @@ msgstr "Obnoviť objavovanie"
 msgid "Remembered Devices"
 msgstr "Zapamätané zariadenia"
 
-#, fuzzy
 msgid "Remote Browse Files"
-msgstr "Remote Browse Files"
+msgstr "Vzdialené prehliadanie súborov"
 
 msgid "Remote Input"
 msgstr "Vzdialený vstup"
 
-#, fuzzy
 msgid "Remote Mouse and Keyboard Control"
-msgstr "Remote Mouse and Keyboard Control"
+msgstr "Diaľkové ovládanie myši a klávesnice"
 
 msgid "Report Bug"
 msgstr "Nahlásiť chybu"
@@ -712,10 +698,8 @@ msgstr "Začnite výberom zariadenia zo zoznamu Zariadenia."
 msgid "Send"
 msgstr "Odoslať"
 
-#, fuzzy
-#| msgid "Failed to send %lld files"
 msgid "Send %lld file(s) to"
-msgstr "Nepodarilo sa odoslať súbory (%lld)"
+msgstr "Poslať súbory (%lld) do"
 
 msgid "Send Double Left Click"
 msgstr "Poslať dvojklik ľavým"
@@ -750,9 +734,8 @@ msgstr "Odosiela sa súbor %lld z %lld"
 msgid "Settings"
 msgstr "Nastavenia"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr "Zdieľať"
 
 msgid "Share/File Transfer"
 msgstr "Zdieľanie/Prenos súborov"
@@ -810,9 +793,8 @@ msgstr ""
 "Voľby vyššie sú nevratné a vyžadujú úplný reštart aplikácie, aby sa "
 "prejavili."
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "Nie sú registrované žiadne príkazy"
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -870,9 +852,8 @@ msgstr "Verzia: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "Čaká sa na začatie prenosu ďalších súborov (%lld)"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr "Čaká sa na pripojenie zariadenia…"
 
 msgid "Waiting for logs..."
 msgstr "Čaká sa na záznamy..."
@@ -889,9 +870,9 @@ msgstr "Wiki a používateľská príručka"
 msgid "Yes, Unpair"
 msgstr "Áno, zrušiť spárovanie"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr ""
+"Môžete pridať nové príkazy v systémových nastaveniach aplikácie KDE Connect"
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "

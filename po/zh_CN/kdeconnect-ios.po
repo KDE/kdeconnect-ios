@@ -27,19 +27,19 @@ msgstr "KDE Connect"
 
 #. Bundle name
 msgid "KDE Connect Share Extension"
-msgstr ""
+msgstr "KDE Connect 共享扩展"
 
 msgid "KDE Connect can't access its shared storage."
-msgstr ""
+msgstr "KDE Connect 无法访问共享存储。"
 
 msgid "None of the shared items could be read."
-msgstr ""
+msgstr "无法读取任何共享项目。"
 
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr ""
+msgstr "打开 KDE Connect 以选择要发送文件的设备。"
 
 msgid "Preparing files…"
-msgstr ""
+msgstr "正在准备文件…"
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -517,6 +517,7 @@ msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
+"仅显示已启用“共享”插件的连接设备。如果缺少设备，请下拉或点击“刷新发现”。"
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -680,7 +681,7 @@ msgid "Send"
 msgstr "发送"
 
 msgid "Send %lld file(s) to"
-msgstr ""
+msgstr "发送 %lld 个文件到"
 
 msgid "Send Double Left Click"
 msgstr "发送左键双击"
@@ -716,7 +717,7 @@ msgid "Settings"
 msgstr "设置"
 
 msgid "Share"
-msgstr ""
+msgstr "共享"
 
 msgid "Share/File Transfer"
 msgstr "分享/文件传输"
@@ -773,7 +774,7 @@ msgid ""
 msgstr "上述选项无法撤销，且需完全重启应用才能生效。"
 
 msgid "There are no commands registered"
-msgstr ""
+msgstr "没有已注册的命令"
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -828,7 +829,7 @@ msgid "Waiting for %lld other files to start transferring"
 msgstr "正在等待 %lld 个其他文件开始传输"
 
 msgid "Waiting for a device to connect…"
-msgstr ""
+msgstr "等待设备连接…"
 
 msgid "Waiting for logs..."
 msgstr "正在等待日志..."
@@ -846,7 +847,7 @@ msgid "Yes, Unpair"
 msgstr "是，取消配对"
 
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr ""
+msgstr "您可以在 KDE Connect系统设置中添加新命令"
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
