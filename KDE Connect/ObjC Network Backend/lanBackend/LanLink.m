@@ -308,7 +308,6 @@
     os_log_with_type(logger, self.debugLogLevel, "llink did read data");
     [_socket readDataToData:[GCDAsyncSocket LFData] withTimeout:-1 maxLength:MAX_PACKET_SIZE tag:PACKET_TAG_NORMAL];
     NSString * jsonStr=[[NSString alloc] initWithData:data encoding:NSUTF8StringEncoding];
-    os_log_with_type(logger, OS_LOG_TYPE_INFO, "Received: %{public}@", jsonStr);
     [self processPacket:sock :jsonStr];
 }
 
@@ -738,7 +737,6 @@
 - (void)processPacket:(GCDAsyncSocket *)sock : (NSString *) jsonStr {
     NetworkPacket* np=[NetworkPacket unserialize:[jsonStr dataUsingEncoding:NSUTF8StringEncoding]];
     if (self.linkDelegate && np) {
-        os_log_with_type(logger, self.debugLogLevel, "llink did read data:\n%{public}@",jsonStr);
         if ([np.type isEqualToString:NetworkPacketTypePair]) {
             _pendingPairNP=np;
         }
