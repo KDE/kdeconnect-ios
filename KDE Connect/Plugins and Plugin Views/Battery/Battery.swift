@@ -119,20 +119,23 @@ import AppKit
     }
     
     var statusSFSymbolName: String {
-        let level = remoteChargeLevel
-        let baseIcon: String
-        if remoteThresholdEvent == 1 || level < 13 {
-            baseIcon = "battery.0"
-        } else if level < 38 {
-            baseIcon = "battery.25"
-        } else if level < 63 {
-            baseIcon = "battery.50"
-        } else if level < 88 {
-            baseIcon = "battery.75"
-        } else {
-            baseIcon = "battery.100"
+        // SF Symbols only has a bolt variant of the full battery
+        // ("battery.25.bolt" etc. don't exist and render as nothing)
+        if remoteIsCharging {
+            return "battery.100.bolt"
         }
-        return remoteIsCharging ? baseIcon + ".bolt" : baseIcon
+        let level = remoteChargeLevel
+        if remoteThresholdEvent == 1 || level < 13 {
+            return "battery.0"
+        } else if level < 38 {
+            return "battery.25"
+        } else if level < 63 {
+            return "battery.50"
+        } else if level < 88 {
+            return "battery.75"
+        } else {
+            return "battery.100"
+        }
     }
     
     var statusColor: Color {
