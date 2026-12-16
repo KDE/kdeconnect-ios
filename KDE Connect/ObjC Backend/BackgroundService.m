@@ -327,10 +327,10 @@
     }
 }
 
-- (DeviceInfo * _Nullable)getTrustedDeviceInfo:(NSString *)deviceId
+- (DeviceInfo * _Nullable)getPairedDeviceInfo:(NSString *)deviceId
 {
     Device *device = [_devices objectForKey:deviceId];
-    if (!device) return NULL;
+    if (!device || ![device isPaired]) return nil;
     return [device _deviceInfo];
 }
 

@@ -357,7 +357,7 @@
         return;
     }
     
-    DeviceInfo* deviceInfo = [[self _linkProviderDelegate] getTrustedDeviceInfo:deviceId];
+    DeviceInfo* deviceInfo = [[self _linkProviderDelegate] getPairedDeviceInfo:deviceId];
     if (deviceInfo != NULL) {
         NSInteger receivedProtocolVersion = [np integerForKey:@"protocolVersion"];
         if ([deviceInfo protocolVersion] > receivedProtocolVersion) {
@@ -511,7 +511,7 @@
             }
 
             NSString* deviceId=[np objectForKey:@"deviceId"];
-            DeviceInfo* deviceInfo = [[self _linkProviderDelegate] getTrustedDeviceInfo:deviceId];
+            DeviceInfo* deviceInfo = [[self _linkProviderDelegate] getPairedDeviceInfo:deviceId];
             if (deviceInfo != NULL) {
                 NSInteger receivedProtocolVersion = [np integerForKey:@"protocolVersion"];
                 if ([deviceInfo protocolVersion] > receivedProtocolVersion) {
