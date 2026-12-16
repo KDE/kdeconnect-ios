@@ -38,5 +38,6 @@
        deviceInfo:(DeviceInfo*)deviceInfo;
 - (BOOL) sendPacket:(NetworkPacket *)np tag:(long)tag;
 - (void) setSocket:(GCDAsyncSocket *)newSocket;
+- (void) readNextPacket;
 - (void) disconnect;
 @end

@@ -29,6 +29,7 @@
 
 #import "LanLink.h"
 #import "LanLinkProvider.h"
+#import "Device.h"
 #import "KDE_Connect-Swift.h"
 
 @import os.log;
@@ -37,6 +38,7 @@
 #define PAYLOAD_SEND_DELAY 0 //ns
 // NSUInteger defaultReadLength = (1024 * 32) from CocoaAsyncSocket
 #define CHUNK_SIZE (1024 * 32)
+#define MAX_UNPAIRED_PACKET_SIZE (64 * 1024)
 
 @interface LanLink()
 {
@@ -202,7 +204,16 @@
     os_log_with_type(logger, OS_LOG_TYPE_INFO,
                      "new lan link socket for device:%{mask.hash}@ configured",
                      [self _deviceInfo].id);
-    [_socket readDataToData:[GCDAsyncSocket LFData] withTimeout:-1 maxLength:MAX_PACKET_SIZE tag:PACKET_TAG_NORMAL];
+}
+
+// If the line exceeds maxLength, GCDAsyncSocket fails the read and closes the socket.
+// The limit can't be changed once the read is issued, so if we accept a pairing request
+// while waiting for a read, a first packet over MAX_UNPAIRED_PACKET_SIZE drops the link.
+- (void) readNextPacket
+{
+    BOOL isPaired = [(Device *)self.linkDelegate isPaired];
+    NSUInteger maxLength = isPaired ? MAX_PACKET_SIZE : MAX_UNPAIRED_PACKET_SIZE;
+    [_socket readDataToData:[GCDAsyncSocket LFData] withTimeout:-1 maxLength:maxLength tag:PACKET_TAG_NORMAL];
 }
 
 - (void) disconnect
@@ -306,8 +317,8 @@
     }
     
     os_log_with_type(logger, self.debugLogLevel, "llink did read data");
-    [_socket readDataToData:[GCDAsyncSocket LFData] withTimeout:-1 maxLength:MAX_PACKET_SIZE tag:PACKET_TAG_NORMAL];
     [self processPacket:sock :data];
+    [self readNextPacket];
 }
 
 /**

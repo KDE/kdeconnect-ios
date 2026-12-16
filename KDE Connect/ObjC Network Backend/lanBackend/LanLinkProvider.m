@@ -669,13 +669,14 @@
         [link setSocket:sock];
         // reuse existing link once socket secures
         [[self _linkProviderDelegate] onDeviceIdentityUpdatePacketReceived:deviceInfo];
-        return;
     } else {
         // inform the background about the new LanLink
         if ([self _linkProviderDelegate]) {
             [[self _linkProviderDelegate] onConnectionReceived:link];
         }
     }
+    // Only start reading once the link has a Device, so it knows if the device is paired
+    [link readNextPacket];
 }
 
 // This gets called when we start server TLS reusing an old link, and
