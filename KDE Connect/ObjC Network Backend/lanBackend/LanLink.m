@@ -306,11 +306,10 @@
     }
     
     os_log_with_type(logger, self.debugLogLevel, "llink did read data");
-    // BUG even if we read with a separator LFData, it's still possible to receive several data packet together. So we split the string and retrieve the packet
     [_socket readDataToData:[GCDAsyncSocket LFData] withTimeout:-1 maxLength:MAX_PACKET_SIZE tag:PACKET_TAG_NORMAL];
     NSString * jsonStr=[[NSString alloc] initWithData:data encoding:NSUTF8StringEncoding];
     os_log_with_type(logger, OS_LOG_TYPE_INFO, "Received: %{public}@", jsonStr);
-    [self readThroughLatestPackets:sock :jsonStr];
+    [self processPacket:sock :jsonStr];
 }
 
 /**
@@ -736,32 +735,27 @@
 
 #pragma mark - Others
 
-- (void)readThroughLatestPackets:(GCDAsyncSocket *)sock : (NSString *) jsonStr {
-    NSArray* packetArray=[jsonStr componentsSeparatedByString:@"\n"];
-    for (NSString* dataStr in packetArray) {
-        if ([dataStr length] > 0) {
-            NetworkPacket* np=[NetworkPacket unserialize:[dataStr dataUsingEncoding:NSUTF8StringEncoding]];
-            if (self.linkDelegate && np) {
-                os_log_with_type(logger, self.debugLogLevel, "llink did read data:\n%{public}@",dataStr);
-                if ([np.type isEqualToString:NetworkPacketTypePair]) {
-                    _pendingPairNP=np;
-                }
-                // If contains transfer info, connect to remote using a new socket to transfer payload
-                // Note: Ubuntu 20.04 sends `payloadSize` and (empty) `payloadTransferInfo` for all packets.
-                if ([np payloadTransferInfo] && [[np payloadTransferInfo] objectForKey:@"port"]) {
-                    // "If that field is not set it should generate a filename."
-                    // https://invent.kde.org/network/kdeconnect-kde/-/blob/master/plugins/share/README
-                    if (![np objectForKey:@"filename"]) {
-                        [np setObject:NSLocalizedString(@"untitled",
-                                                        "Filename to use for an unnamed file")
-                               forKey:@"filename"];
-                    }
-                    [self createSocketForReceivingPayloadOfNP:np
-                                             incomingFromHost:[sock connectedHost]];
-                } else {
-                    [self.linkDelegate onPacketReceived:np];
-                }
+- (void)processPacket:(GCDAsyncSocket *)sock : (NSString *) jsonStr {
+    NetworkPacket* np=[NetworkPacket unserialize:[jsonStr dataUsingEncoding:NSUTF8StringEncoding]];
+    if (self.linkDelegate && np) {
+        os_log_with_type(logger, self.debugLogLevel, "llink did read data:\n%{public}@",jsonStr);
+        if ([np.type isEqualToString:NetworkPacketTypePair]) {
+            _pendingPairNP=np;
+        }
+        // If contains transfer info, connect to remote using a new socket to transfer payload
+        // Note: Ubuntu 20.04 sends `payloadSize` and (empty) `payloadTransferInfo` for all packets.
+        if ([np payloadTransferInfo] && [[np payloadTransferInfo] objectForKey:@"port"]) {
+            // "If that field is not set it should generate a filename."
+            // https://invent.kde.org/network/kdeconnect-kde/-/blob/master/plugins/share/README
+            if (![np objectForKey:@"filename"]) {
+                [np setObject:NSLocalizedString(@"untitled",
+                                                "Filename to use for an unnamed file")
+                       forKey:@"filename"];
             }
+            [self createSocketForReceivingPayloadOfNP:np
+                                     incomingFromHost:[sock connectedHost]];
+        } else {
+            [self.linkDelegate onPacketReceived:np];
         }
     }
 }
