@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-11-24 09:56+0200\n"
+"PO-Revision-Date: 2026-12-17 09:08+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-i18n-doc@kde.org>\n"
 "Language: he\n"
@@ -21,27 +21,20 @@ msgid "KDE Connect"
 msgstr "KDE Connect"
 
 #. Bundle name
-#, fuzzy
-#| msgid "**KDE Connect** for iOS"
 msgid "KDE Connect Share Extension"
-msgstr "**KDE Connect** ל־iOS"
+msgstr "תוספת שיתוף ל־KDE Connect"
 
-#, fuzzy
 msgid "KDE Connect can't access its shared storage."
-msgstr "KDE Connect can't access its shared storage."
+msgstr "KDE Connect לא יכול לגשת לאחסון המשותף שלו."
 
-#, fuzzy
 msgid "None of the shared items could be read."
-msgstr "None of the shared items could be read."
+msgstr "לא ניתן לקרוא אף אחד מהפריטים המשותפים."
 
-#, fuzzy
 msgid "Open KDE Connect to choose the device to send the files to."
-msgstr "Open KDE Connect to choose the device to send the files to."
+msgstr "יש לפתוח את KDE Connect כדי לבחור לאיזה מכשיר לשלוח את הקבצים."
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "המדיה מתכוננת…"
+msgstr "הקבצים בהכנה…"
 
 #. Privacy - Local Network Usage Description
 msgid "Discover and connect to other devices using KDE Connect."
@@ -515,13 +508,12 @@ msgstr "אישור"
 msgid "On-Click Haptic Style"
 msgstr "סגנון רטט משוב בלחיצה"
 
-#, fuzzy
 msgid ""
 "Only connected devices with the Share plugin enabled are shown. If a device "
 "is missing, pull down or tap Refresh Discovery."
 msgstr ""
-"Only connected devices with the Share plugin enabled are shown. If a device "
-"is missing, pull down or tap Refresh Discovery."
+"רק מכשירים מחוברים שיש להם את תוסף השיתוף פעיל מופיעים. אם מכשיר חסר, יש "
+"למשוך מלמעלה או לגעת בריענון גילוי."
 
 #. Unknown haptic feedback level
 msgid "Other"
@@ -684,10 +676,8 @@ msgstr "יש לבחור מכשיר מרשימת המכשירים כדי להתח
 msgid "Send"
 msgstr "שליחה"
 
-#, fuzzy
-#| msgid "Failed to send %lld files"
 msgid "Send %lld file(s) to"
-msgstr "שליחת %lld קבצים נכשלה"
+msgstr "שליחת %lld קבצים אל"
 
 msgid "Send Double Left Click"
 msgstr "שליחת לחיצה שמאלית כפולה"
@@ -722,9 +712,8 @@ msgstr "נשלח קובץ %lld מתוך %lld"
 msgid "Settings"
 msgstr "הגדרות"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr "שיתוף"
 
 msgid "Share/File Transfer"
 msgstr "שיתוף/העברת קבצים"
@@ -781,9 +770,8 @@ msgid ""
 msgstr ""
 "האפשרויות שלהלן הן בלתי הפיכות ודורשות את הפעלת היישומון מחדש כדי שיחולו."
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "לא נרשמו פקודות"
 
 msgid ""
 "These should be handled automatically, but you may manually perform some in "
@@ -840,9 +828,8 @@ msgstr "גרסה: %@ (%@)"
 msgid "Waiting for %lld other files to start transferring"
 msgstr "בהתמנה ל־%lld קבצים נוספים שיתחילו לעבור"
 
-#, fuzzy
 msgid "Waiting for a device to connect…"
-msgstr "Waiting for a device to connect…"
+msgstr "בהמתנה לחיבור מכשיר…"
 
 msgid "Waiting for logs..."
 msgstr "בהמתנה ליומנים…"
@@ -859,9 +846,8 @@ msgstr "ויקי מדריך למשתמשים"
 msgid "Yes, Unpair"
 msgstr "כן, להפריד"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr "אפשר להוסיף פקודות חדשות בהגדרות המערכת של KDE Connect"
 
 msgid ""
 "You can enable or disable Plugins individually. Some Plugins have their own "
