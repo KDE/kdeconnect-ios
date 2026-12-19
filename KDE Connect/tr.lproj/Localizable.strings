@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ ve %lld başka dosya";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "iOS için %@";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© KDE topluluğu ve katkıcılar";
 
 /* No comment provided by engineer. */
@@ -86,6 +83,9 @@
 "Category: %@" = "Kategori: %@";
 
 /* No comment provided by engineer. */
+"Change System Volume" = "Sistem Ses Düzeyini Değiştir";
+
+/* No comment provided by engineer. */
 "Check out the merge requests" = "Diğer birleştirme isteklerine bakın";
 
 /* No comment provided by engineer. */
@@ -105,9 +105,6 @@
 
 /* No comment provided by engineer. */
 "Clipboard: Push & Receive Text" = "Pano: İt ve Metin Al";
-
-/* No comment provided by engineer. */
-"Clipboard: Sync" = "Pano: Eşzamanla";
 
 /* No comment provided by engineer. */
 "Configure Devices By IP" = "IP ile Aygıt Yapılandır";
@@ -134,6 +131,9 @@
 "Contributors" = "Katkıcılar";
 
 /* No comment provided by engineer. */
+"Control Multimedia Players" = "Çoklu Ortam Oynatıcılarını Denetle";
+
+/* No comment provided by engineer. */
 "Copy path to the folder containing received files" = "Alınan dosyaları içeren klasöre olan yolu kopyalayın.";
 
 /* No comment provided by engineer. */
@@ -153,9 +153,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "Hata Ayıkla";
-
-/* No comment provided by engineer. */
-"Debug mode" = "Hata ayıklama kipi";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "Hata ayıklama aygıtı keşfi";
@@ -212,9 +209,6 @@
 "Discovered Devices" = "Keşfedilmiş Aygıtlar";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "Keşif ve Eşleştirme";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "Eşleştirme";
 
 /* No comment provided by engineer. */
@@ -222,9 +216,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "Bitti";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "Hata ayıklama kipini etkinleştirmek için iki kez dokunun.";
 
 /* No comment provided by engineer. */
 "Double tap to activate debugging device discovery" = "Aygıt keşfinde hata ayıklamak için iki kez dokunun.";
@@ -279,9 +270,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "Dosyalar";
-
-/* No comment provided by engineer. */
-"Find My Device" = "Aygıtı Bul";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "Uzak bir aygıttan Telefonu Bul başlatıldı.";
@@ -344,31 +332,16 @@
 "Initiate Pairing?" = "Eşleştirmeyi Başlat?";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "Siri Kestirmeleri ile Tümleşim";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "Sistem paylaşım sayfası ile tümleşim henüz geliştirme aşamasındadır.";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "Yerelleştirme";
-
-/* No comment provided by engineer. */
 "Invalid" = "Geçersiz";
 
 /* No comment provided by engineer. */
 "KDE Connect" = "KDE Connect";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "Klavye: Kumandayı Denetle";
-
-/* No comment provided by engineer. */
 "License" = "Lisans";
 
 /* Light haptic feedback level */
 "Light" = "Açık";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "Kilit Ekranı: Kumandayı Denetle";
 
 /* No comment provided by engineer. */
 "Logs" = "Günlükler";
@@ -380,25 +353,13 @@
 "Manage received files in the Files app" = "Alınan dosyaları yönetmek için Dosyalar uygulamasını kullanın.";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "Windows için KDE Connect ile çalışmayabilir.";
-
-/* No comment provided by engineer. */
-"Maybe through URL Scheme and integration with Siri Shortcuts" = "Belki URL şeması ve Siri Kestirmeleri ile tümleşim ile çalışabilir.";
-
-/* No comment provided by engineer. */
 "Maybe with Apple Notification Center Service (ACNS)" = "Belki Apple Bildirim Merkezi Servisi ile (ACNS)";
 
 /* Medium haptic feedback level */
 "Medium" = "Orta";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "Fare: Kumandayı Denetle";
-
-/* No comment provided by engineer. */
 "Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "Fare imlecini hareket ettirmek için ekranda bir parmağınızı hareket ettirin. Sol tık için bir parmağınızla dokunun. Sağ tık için iki parmağınızla dokunun. Sürükle–bırak’ı etkinleştirmek için uzunca basın. Doğrudan tıklar göndermek için sağ üst köşedeki menüyü kullanın.\n\nHem yatay hem de dikey olarak sarmak için yukarıdaki “Sarma Tekerleği”nden bir parmağınızla sürükleyin. Orta tık için “Sarma Tekerleği”ne dokunun.";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS: Uzak Ortamı Denetle ve Yanıtla";
 
 /* No comment provided by engineer. */
 "Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "Aygıtların birbirleriyle iletişim kurmasını sağlayan, çok platformlu bir uygulama (örneğin, bilgisayarınız ve telefonunuz)";
@@ -434,16 +395,16 @@
 "Notice" = "Bildiri";
 
 /* No comment provided by engineer. */
-"Notification: Receive from Others" = "Bildirim: Başkalarından Al";
-
-/* No comment provided by engineer. */
-"Notification: Retrieve by Others" = "Bildirim: Başkalarıyla Al";
+"Notifications sync" = "Bildirim Eşzamanlama";
 
 /* No comment provided by engineer. */
 "OK" = "Tamam";
 
 /* No comment provided by engineer. */
 "On-Click Haptic Style" = "Tıklama Dokunuş Stili";
+
+/* No comment provided by engineer. */
+"Only connected devices with the Share plugin enabled are shown. If a device is missing, pull down or tap Refresh Discovery." = "Yalnızca Paylaşım uzantısının etkin olduğu bağlı aygıtlar gösterilir. Bir aygıt eksikse yukarıdan aşağı çekin veya “Keşfi Yenile” düğmesine basın.";
 
 /* Unknown haptic feedback level */
 "Other" = "Diğer";
@@ -494,9 +455,6 @@
 "Ping!" = "Ping!";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma Büyükekran";
-
-/* No comment provided by engineer. */
 "Playground" = "Oyun Alanı";
 
 /* No comment provided by engineer. */
@@ -512,7 +470,7 @@
 "Preparing Media…" = "Ortam Hazırlanıyor…";
 
 /* No comment provided by engineer. */
-"Presenter: Control Remote" = "Sunucu: Kumandayı Denetle";
+"Presentation remote" = "Sunu Uzaktan Kumandası";
 
 /* No comment provided by engineer. */
 "Preview: " = "Ön izle: ";
@@ -542,7 +500,13 @@
 "Remembered Devices" = "Anımsanan Aygıtlar";
 
 /* No comment provided by engineer. */
+"Remote Browse Files" = "Uzak Dosyalara Göz At";
+
+/* No comment provided by engineer. */
 "Remote Input" = "Uzaktan Giriş";
+
+/* No comment provided by engineer. */
+"Remote Mouse and Keyboard Control" = "Uzak Fare ve Klavye Denetimi";
 
 /* No comment provided by engineer. */
 "Report Bug" = "Hata Bildir";
@@ -569,25 +533,19 @@
 "Run Command" = "Komut Çalıştır";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "Komut Çalıştır: İstek";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "Komut Çalıştır: Yanıt Ver";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "Fotoğrafları, fotoğraf arşivine kaydedin";
 
 /* No comment provided by engineer. */
 "Save videos to the photo library" = "Videoları, fotoğraf arşivine kaydedin";
 
 /* No comment provided by engineer. */
-"Screensaver: Inhibit Remote" = "Ekran Koruyucusu: Kumandayı Engelle";
-
-/* No comment provided by engineer. */
 "Select a device from the Devices list to start." = "Başlamak için Aygıtlar listesinden bir aygıt seçin.";
 
 /* No comment provided by engineer. */
 "Send" = "Gönder";
+
+/* No comment provided by engineer. */
+"Send %lld file(s) to" = "%lld dosyayı şuraya gönder:";
 
 /* No comment provided by engineer. */
 "Send Double Left Click" = "Sol Çift Tık Gönder";
@@ -623,10 +581,10 @@
 "Settings" = "Ayarlar";
 
 /* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP: Uzaktan Eriş ve Dosya Sunucusunu Başlat";
+"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "Aygıt sertifikanızın SHA256 parmak izi:\n%@\n\nUzak aygıt sertifikasının SHA256 parmak izi:\n%@";
 
 /* No comment provided by engineer. */
-"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "Aygıt sertifikanızın SHA256 parmak izi:\n%@\n\nUzak aygıt sertifikasının SHA256 parmak izi:\n%@";
+"Share" = "Paylaş";
 
 /* No comment provided by engineer. */
 "Share: Receive File, Text, and URL" = "Paylaş: Dosya, Metin ve URL Al";
@@ -668,12 +626,6 @@
 "System Default" = "Sistem Saptanmışı";
 
 /* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "Sistem Ses Düzeyi: Kumandayı Denetle ve Tepki Ver";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "Fotoğraf Çek: Tepki Ver";
-
-/* No comment provided by engineer. */
 "Tap to start pairing" = "Eşleştirmeyi başlatmak için dokunun";
 
 /* No comment provided by engineer. */
@@ -684,6 +636,9 @@
 
 /* No comment provided by engineer. */
 "The options above are irreversible and require a complete app restart to take effect." = "Yukarıdaki seçenekler geriye çevrilemez ve etkili olmaları için uygulamanın tümüyle yeniden başlatılması gerekir.";
+
+/* No comment provided by engineer. */
+"There are no commands registered" = "Kayıtla hiçbir komut yok";
 
 /* No comment provided by engineer. */
 "These should be handled automatically, but you may manually perform some in case if they are not." = "Bunlar otomatik olarak işlenir; ancak olamadığı bazı durumlarda elle gerçekleştirmeniz gerekebilir.";
@@ -713,12 +668,6 @@
 "Troubleshooting" = "Hata Tanılama";
 
 /* No comment provided by engineer. */
-"Trusted Networks" = "Güvenilen Ağlar";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "Bilinmeyen Tema";
-
-/* No comment provided by engineer. */
 "Unpair" = "Eşleşmeyi Kaldır";
 
 /* No comment provided by engineer. */
@@ -743,6 +692,9 @@
 "Waiting for %lld other files to start transferring" = "Aktarımın başlatılması için %lld diğer dosya bekleniyor.";
 
 /* No comment provided by engineer. */
+"Waiting for a device to connect…" = "Aygıtın bağlanması bekleniyor…";
+
+/* No comment provided by engineer. */
 "Waiting for logs..." = "Günlükler bekleniyor…";
 
 /* No comment provided by engineer. */
@@ -756,6 +708,9 @@
 
 /* No comment provided by engineer. */
 "Yes, Unpair" = "Evet, Eşleşmeyi Kaldır";
+
+/* No comment provided by engineer. */
+"You can add new commands in the KDE Connect System Settings" = "KDE Connect Sistem Ayarları içinden yeni komutlar ekleyebilirsiniz.";
 
 /* No comment provided by engineer. */
 "You can enable or disable Plugins individually. Some Plugins have their own specific settings that can be found in their respective Views." = "Belirli eklentileri tekil olarak etkinleştirebilir veya devre dışı bırakabilirsiniz. Kimi eklentilerin, kendi sayfalarında bulunan özel ayarları vardır.";

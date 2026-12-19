@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ en %lld andere bestanden";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "%@ voor iOS";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© KDE-gemeenschap & medewerkers";
 
 /* No comment provided by engineer. */
@@ -86,6 +83,9 @@
 "Category: %@" = "Categorie: %@";
 
 /* No comment provided by engineer. */
+"Change System Volume" = "Systeemvolume wijzigen";
+
+/* No comment provided by engineer. */
 "Check out the merge requests" = "Bekijk de mengverzoeken (merge requests)";
 
 /* No comment provided by engineer. */
@@ -105,9 +105,6 @@
 
 /* No comment provided by engineer. */
 "Clipboard: Push & Receive Text" = "Klembord: tekst verzenden en ontvangen";
-
-/* No comment provided by engineer. */
-"Clipboard: Sync" = "Klembord: synchronisatie";
 
 /* No comment provided by engineer. */
 "Configure Devices By IP" = "Apparaten configureren per IP-adres";
@@ -134,6 +131,9 @@
 "Contributors" = "Met dank aan";
 
 /* No comment provided by engineer. */
+"Control Multimedia Players" = "Multimediaspelers besturen";
+
+/* No comment provided by engineer. */
 "Copy path to the folder containing received files" = "Pad kopiëren naar de map met ontvangen bestanden";
 
 /* No comment provided by engineer. */
@@ -153,9 +153,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "Debuggen";
-
-/* No comment provided by engineer. */
-"Debug mode" = "Modus debug";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "Fouten opsporen in apparaat ontdekken";
@@ -212,9 +209,6 @@
 "Discovered Devices" = "Ontdekte apparaten";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "Ontdekken & paren";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "Niet paren";
 
 /* No comment provided by engineer. */
@@ -222,9 +216,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "Gereed";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "Dubbel tikken om modus debug te activeren";
 
 /* No comment provided by engineer. */
 "Double tap to activate debugging device discovery" = "Dubbel tikken om fouten opsporen in apparaat ontdekken te activeren";
@@ -279,9 +270,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "Bestanden";
-
-/* No comment provided by engineer. */
-"Find My Device" = "Mijn apparaat zoeken";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "Mijn telefoon zoeken geïnitieerd vanaf een apparaat op afstand";
@@ -344,31 +332,16 @@
 "Initiate Pairing?" = "Paren initiëren?";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "Integratie met Siri-sneltoetsen";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "Integratie met het systeemdeeloverzicht is in ontwikkeling";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "Internationalisatie & lokalisatie";
-
-/* No comment provided by engineer. */
 "Invalid" = "Ongeldig";
 
 /* No comment provided by engineer. */
 "KDE Connect" = "KDE Connect";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "Toetsenbord: op afstand bedienen";
-
-/* No comment provided by engineer. */
 "License" = "Licentie";
 
 /* Light haptic feedback level */
 "Light" = "Licht";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "Scherm vergrendelen: op afstand bedienen";
 
 /* No comment provided by engineer. */
 "Logs" = "Logs";
@@ -380,25 +353,13 @@
 "Manage received files in the Files app" = "Beheer ontvangen bestanden in de toepassing Bestanden";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "Werkt mogelijk niet met KDE Connect voor Windows";
-
-/* No comment provided by engineer. */
-"Maybe through URL Scheme and integration with Siri Shortcuts" = "Misschien via een URL-schema en integratie met Siri-sneltoetsen";
-
-/* No comment provided by engineer. */
 "Maybe with Apple Notification Center Service (ACNS)" = "Misschien met Apple Notification Center Service (ACNS)";
 
 /* Medium haptic feedback level */
 "Medium" = "Middel";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "Muis: op afstand bedienen";
-
-/* No comment provided by engineer. */
 "Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "Beweeg een vinger over het scherm om de muiscursor te verplaatsen. Tik met één vinger voor een linksklik. Tik met twee fingers voor een rechtsklik. Houd ingedrukt om slepen en loslaten (drag-and-drop) te activeren. Of gebruik het menu rechtsboven om direct klikken te versturen.\n\nSleep met één vinger over het “schuifwiel” hierboven om zowel verticaal als horizontaal te schuiven. Tik op het 'schuifwiel' voor een middelste muisklik.";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS: bestuur media & respons op afstand";
 
 /* No comment provided by engineer. */
 "Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "Multi-platform-toepassing waarmee uw apparaten met elkaar kunnen communiceren (bijv. uw telefoon en uw computer)";
@@ -434,16 +395,16 @@
 "Notice" = "Melding";
 
 /* No comment provided by engineer. */
-"Notification: Receive from Others" = "Melding: ontvangen van anderen";
-
-/* No comment provided by engineer. */
-"Notification: Retrieve by Others" = "Melding: opgezocht door anderen";
+"Notifications sync" = "Meldingen synchroniseren";
 
 /* No comment provided by engineer. */
 "OK" = "OK";
 
 /* No comment provided by engineer. */
 "On-Click Haptic Style" = "Bij klikken in stijl Haptic";
+
+/* No comment provided by engineer. */
+"Only connected devices with the Share plugin enabled are shown. If a device is missing, pull down or tap Refresh Discovery." = "Alleen verbonden apparaten waarvoor de Share-plugin is ingeschakeld, worden weergegeven. Als een apparaat ontbreekt, trek dan het scherm omlaag of tik op Vernieuw Ontdekken.";
 
 /* Unknown haptic feedback level */
 "Other" = "Overig";
@@ -494,9 +455,6 @@
 "Ping!" = "Ping!";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma Bigscreen";
-
-/* No comment provided by engineer. */
 "Playground" = "Speelveld";
 
 /* No comment provided by engineer. */
@@ -512,7 +470,7 @@
 "Preparing Media…" = "Media voorbereiden…";
 
 /* No comment provided by engineer. */
-"Presenter: Control Remote" = "Presentator: afstandsbediening";
+"Presentation remote" = "Presentatie op afstand";
 
 /* No comment provided by engineer. */
 "Preview: " = "Voorbeeld: ";
@@ -542,7 +500,13 @@
 "Remembered Devices" = "Onthouden apparaten";
 
 /* No comment provided by engineer. */
+"Remote Browse Files" = "Op afstand door bestanden bladeren";
+
+/* No comment provided by engineer. */
 "Remote Input" = "Invoer op afstand";
+
+/* No comment provided by engineer. */
+"Remote Mouse and Keyboard Control" = "Afstandsbediening van muis toetsenbord";
 
 /* No comment provided by engineer. */
 "Report Bug" = "Bug rapporteren";
@@ -569,25 +533,19 @@
 "Run Command" = "Commando uitvoeren";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "Opdracht uitvoeren: verzoek";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "Opdracht uitvoeren: respons";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "Foto's opslaan in de fotobibliotheek";
 
 /* No comment provided by engineer. */
 "Save videos to the photo library" = "Video's opslaan in de fotobibliotheek";
 
 /* No comment provided by engineer. */
-"Screensaver: Inhibit Remote" = "Schermbeveiliging: op afstand onderbreken";
-
-/* No comment provided by engineer. */
 "Select a device from the Devices list to start." = "Selecteer een apparaat uit de lijst met apparaten om te beginnen.";
 
 /* No comment provided by engineer. */
 "Send" = "Verzenden";
+
+/* No comment provided by engineer. */
+"Send %lld file(s) to" = "Verstuur %lld bestanden naar";
 
 /* No comment provided by engineer. */
 "Send Double Left Click" = "Dubbele linker muisklik verzenden";
@@ -623,13 +581,13 @@
 "Settings" = "Instellingen";
 
 /* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP: toegang op afstand & initialiseer bestandsserver";
-
-/* No comment provided by engineer. */
 "SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "De SHA256-vingerafdruk van het certificaat van uw apparaat is:\n%@\n\nDe SHA256-vingerafdruk van het certificaat van het externe apparaat is:\n%@";
 
 /* No comment provided by engineer. */
-"Share: Receive File, Text, and URL" = "Delen: bestand ontvangen, tekst en URL";
+"Share" = "Share";
+
+/* No comment provided by engineer. */
+"Share: Receive File, Text, and URL" = "Share: bestand ontvangen, tekst en URL";
 
 /* No comment provided by engineer. */
 "Share: Send File" = "Delen: bestand verzenden";
@@ -668,12 +626,6 @@
 "System Default" = "Systeemstandaard";
 
 /* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "Systeemvolume: op afstand bedienen & reageren";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "Foto nemen: reageren";
-
-/* No comment provided by engineer. */
 "Tap to start pairing" = "Tik om paren te beginnen";
 
 /* No comment provided by engineer. */
@@ -684,6 +636,9 @@
 
 /* No comment provided by engineer. */
 "The options above are irreversible and require a complete app restart to take effect." = "De bovenstaande opties zijn onomkeerbaar en vereisen een volledige herstart van de toepassing om van kracht te worden.";
+
+/* No comment provided by engineer. */
+"There are no commands registered" = "Er zijn geen commando's geregistreerd";
 
 /* No comment provided by engineer. */
 "These should be handled automatically, but you may manually perform some in case if they are not." = "Deze zouden automatisch moeten worden afgehandeld, maar u kunt er enkele handmatig uitvoeren voor het geval dat niet gebeurt.";
@@ -713,12 +668,6 @@
 "Troubleshooting" = "Probleemoplossing";
 
 /* No comment provided by engineer. */
-"Trusted Networks" = "Vertrouwde netwerken";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "Onbekend thema";
-
-/* No comment provided by engineer. */
 "Unpair" = "Paar uit elkaar halen";
 
 /* No comment provided by engineer. */
@@ -743,6 +692,9 @@
 "Waiting for %lld other files to start transferring" = "Wachten tot de overdracht van %lld andere bestanden begint";
 
 /* No comment provided by engineer. */
+"Waiting for a device to connect…" = "Wacht op een apparaat om te verbinden…";
+
+/* No comment provided by engineer. */
 "Waiting for logs..." = "Wachten op logboeken...";
 
 /* No comment provided by engineer. */
@@ -756,6 +708,9 @@
 
 /* No comment provided by engineer. */
 "Yes, Unpair" = "Ja, paring ongedaan maken";
+
+/* No comment provided by engineer. */
+"You can add new commands in the KDE Connect System Settings" = "U kunt nieuwe commando's in de instellingen voor het KDE Connect-systeem toevoegen";
 
 /* No comment provided by engineer. */
 "You can enable or disable Plugins individually. Some Plugins have their own specific settings that can be found in their respective Views." = "U kunt plug-ins afzonderlijk in- of uitschakelen. Sommige plug-ins hebben hun eigen specifieke instellingen, die te vinden zijn in de bijbehorende weergaven.";

@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ 和 %lld 个其他文件";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "%@ iOS 版";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© KDE Community & contributors";
 
 /* No comment provided by engineer. */
@@ -86,6 +83,9 @@
 "Category: %@" = "类别：%@";
 
 /* No comment provided by engineer. */
+"Change System Volume" = "更改系统音量";
+
+/* No comment provided by engineer. */
 "Check out the merge requests" = "查看合并请求";
 
 /* No comment provided by engineer. */
@@ -105,9 +105,6 @@
 
 /* No comment provided by engineer. */
 "Clipboard: Push & Receive Text" = "剪贴板：推送和接收文本";
-
-/* No comment provided by engineer. */
-"Clipboard: Sync" = "剪贴板：同步";
 
 /* No comment provided by engineer. */
 "Configure Devices By IP" = "按 IP 配置设备";
@@ -134,6 +131,9 @@
 "Contributors" = "贡献者";
 
 /* No comment provided by engineer. */
+"Control Multimedia Players" = "控制多媒体播放器";
+
+/* No comment provided by engineer. */
 "Copy path to the folder containing received files" = "复制包含已接收文件的文件夹路径";
 
 /* No comment provided by engineer. */
@@ -153,9 +153,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "调试";
-
-/* No comment provided by engineer. */
-"Debug mode" = "调试模式";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "调试设备发现";
@@ -212,9 +209,6 @@
 "Discovered Devices" = "发现的设备";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "发现与配对";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "不配对";
 
 /* No comment provided by engineer. */
@@ -222,9 +216,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "完成";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "双击激活调试模式";
 
 /* No comment provided by engineer. */
 "Double tap to activate debugging device discovery" = "双击激活调试设备发现";
@@ -279,9 +270,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "文件";
-
-/* No comment provided by engineer. */
-"Find My Device" = "查找我的设备";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "远程设备已发起“查找我的手机”";
@@ -344,28 +332,13 @@
 "Initiate Pairing?" = "发起配对？";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "与 Siri 快捷指令集成";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "与系统分享面板的集成正在开发中";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "国际化和本地化";
-
-/* No comment provided by engineer. */
 "Invalid" = "无效";
-
-/* No comment provided by engineer. */
-"Keyboard: Control Remote" = "键盘：控制远程";
 
 /* No comment provided by engineer. */
 "License" = "许可证";
 
 /* Light haptic feedback level */
 "Light" = "轻";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "锁屏：控制远程";
 
 /* No comment provided by engineer. */
 "Logs" = "日志";
@@ -377,25 +350,13 @@
 "Manage received files in the Files app" = "管理文件应用中收到的文件";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "可能无法兼容 KDE Connect Windows 版";
-
-/* No comment provided by engineer. */
-"Maybe through URL Scheme and integration with Siri Shortcuts" = "也许可以通过 URL 方案以及与 Siri 快捷指令的集成进行";
-
-/* No comment provided by engineer. */
 "Maybe with Apple Notification Center Service (ACNS)" = "也许可以使用苹果通知中心服务 (ACNS)";
 
 /* Medium haptic feedback level */
 "Medium" = "中";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "鼠标：控制远程";
-
-/* No comment provided by engineer. */
 "Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "在屏幕上移动手指以移动鼠标光标。单指点击进行左键单击，双指点击进行右键单击。长按进行拖放，或使用右上角的菜单直接发送点击操作。\n\n单指拖动上方的“滚轮”进行垂直和水平滚动。单指点击“滚轮”进行中键单击。";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS：控制远程媒体和响应";
 
 /* No comment provided by engineer. */
 "Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "用于在不同设备之间通信的多平台应用 (例如手机和电脑)";
@@ -431,16 +392,16 @@
 "Notice" = "提示";
 
 /* No comment provided by engineer. */
-"Notification: Receive from Others" = "通知：从其他人接收";
-
-/* No comment provided by engineer. */
-"Notification: Retrieve by Others" = "通知：由其他人获取";
+"Notifications sync" = "通知同步";
 
 /* No comment provided by engineer. */
 "OK" = "确定";
 
 /* No comment provided by engineer. */
 "On-Click Haptic Style" = "点击触觉样式";
+
+/* No comment provided by engineer. */
+"Only connected devices with the Share plugin enabled are shown. If a device is missing, pull down or tap Refresh Discovery." = "仅显示已启用“共享”插件的连接设备。如果缺少设备，请下拉或点击“刷新发现”。";
 
 /* Unknown haptic feedback level */
 "Other" = "其他";
@@ -491,9 +452,6 @@
 "Ping!" = "Ping！";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma 大屏幕";
-
-/* No comment provided by engineer. */
 "Playground" = "测试";
 
 /* No comment provided by engineer. */
@@ -509,7 +467,7 @@
 "Preparing Media…" = "正在准备媒体…";
 
 /* No comment provided by engineer. */
-"Presenter: Control Remote" = "演示器：控制远程";
+"Presentation remote" = "演示遥控";
 
 /* No comment provided by engineer. */
 "Preview: " = "预览：";
@@ -539,7 +497,13 @@
 "Remembered Devices" = "记住的设备";
 
 /* No comment provided by engineer. */
+"Remote Browse Files" = "远程浏览文件";
+
+/* No comment provided by engineer. */
 "Remote Input" = "远程输入";
+
+/* No comment provided by engineer. */
+"Remote Mouse and Keyboard Control" = "远程鼠标和键盘控制";
 
 /* No comment provided by engineer. */
 "Report Bug" = "报告程序缺陷";
@@ -566,25 +530,19 @@
 "Run Command" = "运行命令";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "运行命令：请求";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "运行命令：响应";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "保存照片到照片库";
 
 /* No comment provided by engineer. */
 "Save videos to the photo library" = "保存视频到照片库";
 
 /* No comment provided by engineer. */
-"Screensaver: Inhibit Remote" = "屏保：抑制远程";
-
-/* No comment provided by engineer. */
 "Select a device from the Devices list to start." = "从设备列表中选择一个设备以开始。";
 
 /* No comment provided by engineer. */
 "Send" = "发送";
+
+/* No comment provided by engineer. */
+"Send %lld file(s) to" = "发送 %lld 个文件到";
 
 /* No comment provided by engineer. */
 "Send Double Left Click" = "发送左键双击";
@@ -620,10 +578,10 @@
 "Settings" = "设置";
 
 /* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP：访问远程端并发起文件服务器";
+"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "本机设备证书的 SHA256 指纹为：\n%@\n\n远程设备证书的 SHA256 指纹为：\n%@";
 
 /* No comment provided by engineer. */
-"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "本机设备证书的 SHA256 指纹为：\n%@\n\n远程设备证书的 SHA256 指纹为：\n%@";
+"Share" = "共享";
 
 /* No comment provided by engineer. */
 "Share: Receive File, Text, and URL" = "分享：接收文件、 文本和 URL";
@@ -665,12 +623,6 @@
 "System Default" = "系统默认";
 
 /* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "系统音量：控制远程和响应";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "拍照：响应";
-
-/* No comment provided by engineer. */
 "Tap to start pairing" = "点击开始配对";
 
 /* No comment provided by engineer. */
@@ -681,6 +633,9 @@
 
 /* No comment provided by engineer. */
 "The options above are irreversible and require a complete app restart to take effect." = "上述选项无法撤销，且需完全重启应用才能生效。";
+
+/* No comment provided by engineer. */
+"There are no commands registered" = "没有已注册的命令";
 
 /* No comment provided by engineer. */
 "These should be handled automatically, but you may manually perform some in case if they are not." = "这些操作本应自动处理，但如果没有自动完成，您也可以手动执行部分操作。";
@@ -710,12 +665,6 @@
 "Troubleshooting" = "故障排查";
 
 /* No comment provided by engineer. */
-"Trusted Networks" = "信任的网络";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "未知主题";
-
-/* No comment provided by engineer. */
 "Unpair" = "取消配对";
 
 /* No comment provided by engineer. */
@@ -740,6 +689,9 @@
 "Waiting for %lld other files to start transferring" = "正在等待 %lld 个其他文件开始传输";
 
 /* No comment provided by engineer. */
+"Waiting for a device to connect…" = "等待设备连接…";
+
+/* No comment provided by engineer. */
 "Waiting for logs..." = "正在等待日志...";
 
 /* No comment provided by engineer. */
@@ -753,6 +705,9 @@
 
 /* No comment provided by engineer. */
 "Yes, Unpair" = "是，取消配对";
+
+/* No comment provided by engineer. */
+"You can add new commands in the KDE Connect System Settings" = "您可以在 KDE Connect系统设置中添加新命令";
 
 /* No comment provided by engineer. */
 "You can enable or disable Plugins individually. Some Plugins have their own specific settings that can be found in their respective Views." = "您可以单独启用或禁用插件。某些插件拥有各自的特定设置，可在其对应的视图中找到。";

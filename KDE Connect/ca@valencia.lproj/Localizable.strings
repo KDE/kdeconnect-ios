@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ i %lld altres fitxers";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "%@ per a iOS";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© La comunitat KDE & contributors";
 
 /* No comment provided by engineer. */
@@ -86,6 +83,9 @@
 "Category: %@" = "Categoria: %@";
 
 /* No comment provided by engineer. */
+"Change System Volume" = "Canvia el volum del sistema";
+
+/* No comment provided by engineer. */
 "Check out the merge requests" = "Extrau les sol·licituds de fusió";
 
 /* No comment provided by engineer. */
@@ -105,9 +105,6 @@
 
 /* No comment provided by engineer. */
 "Clipboard: Push & Receive Text" = "Porta-retalls: Envia i rep text";
-
-/* No comment provided by engineer. */
-"Clipboard: Sync" = "Porta-retalls: Sincronitza";
 
 /* No comment provided by engineer. */
 "Configure Devices By IP" = "Configura els dispositius per IP";
@@ -134,6 +131,9 @@
 "Contributors" = "Col·laboradors";
 
 /* No comment provided by engineer. */
+"Control Multimedia Players" = "«Control» dels reproductors multimèdia";
+
+/* No comment provided by engineer. */
 "Copy path to the folder containing received files" = "Copia el camí cap a la carpeta que conté els fitxers rebuts";
 
 /* No comment provided by engineer. */
@@ -153,9 +153,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "Depuració";
-
-/* No comment provided by engineer. */
-"Debug mode" = "Mode de depuració";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "Depuració del descobriment de dispositius";
@@ -212,9 +209,6 @@
 "Discovered Devices" = "Dispositius descoberts";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "Descobriment i aparellament";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "No aparelles";
 
 /* No comment provided by engineer. */
@@ -222,9 +216,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "Fet";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "Toc doble per a activar el mode de depuració";
 
 /* No comment provided by engineer. */
 "Double tap to activate debugging device discovery" = "Toc doble per a activar la depuració del descobriment de dispositius";
@@ -279,9 +270,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "Fitxers";
-
-/* No comment provided by engineer. */
-"Find My Device" = "Troba el meu dispositiu";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "S'ha iniciat «Troba el meu telèfon» des d'un dispositiu remot";
@@ -344,31 +332,16 @@
 "Initiate Pairing?" = "Voleu iniciar l'aparellament?";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "Integració amb les dreceres del Siri";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "Està en desenvolupament la integració amb el full compartit del sistema";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "Internacionalització i traducció";
-
-/* No comment provided by engineer. */
 "Invalid" = "No vàlid";
 
 /* No comment provided by engineer. */
 "KDE Connect" = "KDE Connect";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "Teclat: Control remot";
-
-/* No comment provided by engineer. */
 "License" = "Llicència";
 
 /* Light haptic feedback level */
 "Light" = "Clar";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "Bloqueig de la pantalla: Control remot";
 
 /* No comment provided by engineer. */
 "Logs" = "Registres";
@@ -380,25 +353,13 @@
 "Manage received files in the Files app" = "Gestiona els fitxers rebuts a l'aplicació Fitxers";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "Podria no funcionar a KDE Connect per a Windows";
-
-/* No comment provided by engineer. */
-"Maybe through URL Scheme and integration with Siri Shortcuts" = "Potser mitjançant l'esquema d'URL i la integració amb les dreceres de Siri";
-
-/* No comment provided by engineer. */
 "Maybe with Apple Notification Center Service (ACNS)" = "Potser amb el Servei del centre de notificacions d'Apple (ACNS)";
 
 /* Medium haptic feedback level */
 "Medium" = "Mitjà";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "Ratolí: Control remot";
-
-/* No comment provided by engineer. */
 "Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "Mogueu un dit a la pantalla per a moure el cursor del ratolí. Toqueu amb un dit per fer un clic esquerre. Toqueu amb dos dits per fer un clic dret. Utilitzeu una premuda llarga per a activar la funció d'arrossegar i deixar anar. O utilitzeu el menú de la part superior dreta per enviar clics directament.\n\nArrossegueu amb un dit des de la «Roda de desplaçament» de dalt per desplaçar-vos tant verticalment com horitzontalment. Toqueu a la «Roda de desplaçament» per a fer clic del mig.";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS: Control remot multimèdia i resposta";
 
 /* No comment provided by engineer. */
 "Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "Una aplicació multiplataforma que permet que els dispositius es comuniquen (p. ex., el telèfon i l'ordinador)";
@@ -434,10 +395,7 @@
 "Notice" = "Avís";
 
 /* No comment provided by engineer. */
-"Notification: Receive from Others" = "Notificació: Rep d'altres";
-
-/* No comment provided by engineer. */
-"Notification: Retrieve by Others" = "Notificació: Recuperat per altres";
+"Notifications sync" = "Sincronitzeu les notificacions";
 
 /* No comment provided by engineer. */
 "OK" = "D'acord";
@@ -494,9 +452,6 @@
 "Ping!" = "Ping!";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma Bigscreen";
-
-/* No comment provided by engineer. */
 "Playground" = "Zona de proves";
 
 /* No comment provided by engineer. */
@@ -512,7 +467,7 @@
 "Preparing Media…" = "S'està preparant el multimèdia…";
 
 /* No comment provided by engineer. */
-"Presenter: Control Remote" = "Presentador: Control remot";
+"Presentation remote" = "Presentació remota";
 
 /* No comment provided by engineer. */
 "Preview: " = "Vista prèvia: ";
@@ -542,7 +497,13 @@
 "Remembered Devices" = "Dispositius recordats";
 
 /* No comment provided by engineer. */
+"Remote Browse Files" = "Navegueu remota pels fitxers";
+
+/* No comment provided by engineer. */
 "Remote Input" = "Entrada remota";
+
+/* No comment provided by engineer. */
+"Remote Mouse and Keyboard Control" = "Control remot del ratolí i el teclat";
 
 /* No comment provided by engineer. */
 "Report Bug" = "Informeu d'un error";
@@ -569,19 +530,10 @@
 "Run Command" = "Executa una ordre";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "Executa una ordre: Sol·licitud";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "Executa una ordre: Resposta";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "Guarda les fotos a la biblioteca de fotos";
 
 /* No comment provided by engineer. */
 "Save videos to the photo library" = "Guarda els vídeos a la biblioteca de fotos";
-
-/* No comment provided by engineer. */
-"Screensaver: Inhibit Remote" = "Salvapantalla: Inhibix el remot";
 
 /* No comment provided by engineer. */
 "Select a device from the Devices list to start." = "Trieu un dispositiu de la llista de dispositius per a començar.";
@@ -621,9 +573,6 @@
 
 /* No comment provided by engineer. */
 "Settings" = "Configuració";
-
-/* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP: Accés al remot i inicia el servidor de fitxers";
 
 /* No comment provided by engineer. */
 "SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "L'empremta digital SHA256 del certificat del vostre dispositiu és:\n%@\n\nL'empremta digital SHA256 del certificat del dispositiu remot és: \n%@";
@@ -668,12 +617,6 @@
 "System Default" = "Predeterminada del sistema";
 
 /* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "Volum del sistema: Control remot i resposta";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "Pren una foto: Resposta";
-
-/* No comment provided by engineer. */
 "Tap to start pairing" = "Toqueu per a iniciar l'aparellament";
 
 /* No comment provided by engineer. */
@@ -711,12 +654,6 @@
 
 /* No comment provided by engineer. */
 "Troubleshooting" = "Solució de problemes";
-
-/* No comment provided by engineer. */
-"Trusted Networks" = "Xarxes de confiança";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "Tema desconegut";
 
 /* No comment provided by engineer. */
 "Unpair" = "Desaparella";

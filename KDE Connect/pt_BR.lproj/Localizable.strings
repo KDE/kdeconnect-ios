@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ e outros %lld arquivos";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "%@ para iOS";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© Comunidade KDE e colaboradores";
 
 /* No comment provided by engineer. */
@@ -86,6 +83,9 @@
 "Category: %@" = "Categoria: %@";
 
 /* No comment provided by engineer. */
+"Change System Volume" = "Alterar volume do sistema";
+
+/* No comment provided by engineer. */
 "Check out the merge requests" = "Confira as solicitações de mesclagem";
 
 /* No comment provided by engineer. */
@@ -105,9 +105,6 @@
 
 /* No comment provided by engineer. */
 "Clipboard: Push & Receive Text" = "Área de transferência: Enviar e receber texto";
-
-/* No comment provided by engineer. */
-"Clipboard: Sync" = "Área de transferência: Sincronizar";
 
 /* No comment provided by engineer. */
 "Configure Devices By IP" = "Configurar dispositivos por IP";
@@ -134,6 +131,9 @@
 "Contributors" = "Colaboradores";
 
 /* No comment provided by engineer. */
+"Control Multimedia Players" = "Controlar reprodutores multimídia";
+
+/* No comment provided by engineer. */
 "Copy path to the folder containing received files" = "Copiar caminho para a pasta que contém os arquivos recebidos";
 
 /* No comment provided by engineer. */
@@ -153,9 +153,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "Depuração";
-
-/* No comment provided by engineer. */
-"Debug mode" = "Modo de depuração";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "Depuração da descoberta de dispositivos";
@@ -212,9 +209,6 @@
 "Discovered Devices" = "Dispositivos descobertos";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "Descoberta e pareamento";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "Não parear";
 
 /* No comment provided by engineer. */
@@ -222,9 +216,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "Concluído";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "Toque duas vezes para ativar o modo de depuração";
 
 /* No comment provided by engineer. */
 "Double tap to activate debugging device discovery" = "Toque duas vezes para ativar a depuração da descoberta de dispositivos";
@@ -279,9 +270,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "Arquivos";
-
-/* No comment provided by engineer. */
-"Find My Device" = "Encontrar meu dispositivo";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "\"Encontrar meu telefone\" foi iniciado a partir de um dispositivo remoto";
@@ -344,31 +332,16 @@
 "Initiate Pairing?" = "Iniciar pareamento?";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "Integração com atalhos do Siri";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "A integração com a folha de compartilhamento do sistema está em desenvolvimento";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "Internacionalização e localização";
-
-/* No comment provided by engineer. */
 "Invalid" = "Inválido";
 
 /* No comment provided by engineer. */
 "KDE Connect" = "KDE Connect";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "Teclado: Controle remoto";
-
-/* No comment provided by engineer. */
 "License" = "Licença";
 
 /* Light haptic feedback level */
 "Light" = "Leve";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "Tela de bloqueio: Controle remoto";
 
 /* No comment provided by engineer. */
 "Logs" = "Registros";
@@ -380,25 +353,13 @@
 "Manage received files in the Files app" = "Gerencie arquivos recebidos no aplicativo Arquivos";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "Pode não funcionar com o KDE Connect para Windows";
-
-/* No comment provided by engineer. */
-"Maybe through URL Scheme and integration with Siri Shortcuts" = "Talvez por meio de esquema URL e integração com os Atalhos da Siri";
-
-/* No comment provided by engineer. */
 "Maybe with Apple Notification Center Service (ACNS)" = "Talvez com o Serviço de Centro de Notificação da Apple (ACNS, sigla em inglês)";
 
 /* Medium haptic feedback level */
 "Medium" = "Médio";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "Mouse: Controle remoto";
-
-/* No comment provided by engineer. */
 "Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "Deslize o dedo pela tela para mover o cursor do mouse. Toque com um dedo para o clique com o botão esquerdo. Toque com dois dedos para o clique com o botão direito. Pressione e segure para ativar a função de arrastar e soltar. Ou use o menu no canto superior direito para enviar cliques diretamente.\n\nArraste com um dedo sobre a \"Roda de rolagem\" acima para rolar vertical e horizontalmente. Toque na \"Roda de rolagem\" para o clique com o botão do meio.";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS: Controle remoto de mídia e resposta";
 
 /* No comment provided by engineer. */
 "Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "Aplicativo multiplataforma que permite que seus dispositivos se comuniquem (por exemplo, seu celular e seu computador)";
@@ -434,16 +395,16 @@
 "Notice" = "Notificação";
 
 /* No comment provided by engineer. */
-"Notification: Receive from Others" = "Notificação: Receber dor outros";
-
-/* No comment provided by engineer. */
-"Notification: Retrieve by Others" = "Notificação: Recuperação por outros";
+"Notifications sync" = "Sincronizar notificações";
 
 /* No comment provided by engineer. */
 "OK" = "OK";
 
 /* No comment provided by engineer. */
 "On-Click Haptic Style" = "Estilo de feedback tátil ao clicar";
+
+/* No comment provided by engineer. */
+"Only connected devices with the Share plugin enabled are shown. If a device is missing, pull down or tap Refresh Discovery." = "Apenas dispositivos conectados com o plugin de compartilhamento ativado são exibidos. Se um dispositivo não aparecer, puxe para baixo ou toque em \"Atualizar descoberta\".";
 
 /* Unknown haptic feedback level */
 "Other" = "Outro";
@@ -494,9 +455,6 @@
 "Ping!" = "Ping!";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma Bigscreen";
-
-/* No comment provided by engineer. */
 "Playground" = "Playground";
 
 /* No comment provided by engineer. */
@@ -512,7 +470,7 @@
 "Preparing Media…" = "Preparando a mídia…";
 
 /* No comment provided by engineer. */
-"Presenter: Control Remote" = "Apresentador: Controle remoto";
+"Presentation remote" = "Controle remoto para apresentações";
 
 /* No comment provided by engineer. */
 "Preview: " = "Prévia: ";
@@ -542,7 +500,13 @@
 "Remembered Devices" = "Dispositivos lembrados";
 
 /* No comment provided by engineer. */
+"Remote Browse Files" = "Navegar em arquivos remotamente";
+
+/* No comment provided by engineer. */
 "Remote Input" = "Entrada remota";
+
+/* No comment provided by engineer. */
+"Remote Mouse and Keyboard Control" = "Controle remoto de mouse e teclado";
 
 /* No comment provided by engineer. */
 "Report Bug" = "Relatar bug";
@@ -569,25 +533,19 @@
 "Run Command" = "Executar comando";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "Executar comando: Solicitação";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "Executar comando: Responder";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "Salvar fotos na biblioteca de fotos";
 
 /* No comment provided by engineer. */
 "Save videos to the photo library" = "Salvar vídeos na biblioteca de fotos";
 
 /* No comment provided by engineer. */
-"Screensaver: Inhibit Remote" = "Protetor de tela: Inibir controle remoto";
-
-/* No comment provided by engineer. */
 "Select a device from the Devices list to start." = "Selecione um dispositivo na lista de dispositivos para começar.";
 
 /* No comment provided by engineer. */
 "Send" = "Enviar";
+
+/* No comment provided by engineer. */
+"Send %lld file(s) to" = "Enviar %lld arquivo(s) para";
 
 /* No comment provided by engineer. */
 "Send Double Left Click" = "Enviar clique duplo do botão esquerdo";
@@ -623,10 +581,10 @@
 "Settings" = "Configurações";
 
 /* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP: Acesso remoto e iniciar servidor de arquivos";
+"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "A impressão digital SHA256 do certificado do seu dispositivo é:\n%@\n\nA impressão digital SHA256 do certificado do dispositivo remoto é:\n%@";
 
 /* No comment provided by engineer. */
-"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "A impressão digital SHA256 do certificado do seu dispositivo é:\n%@\n\nA impressão digital SHA256 do certificado do dispositivo remoto é:\n%@";
+"Share" = "Compartilhar";
 
 /* No comment provided by engineer. */
 "Share: Receive File, Text, and URL" = "Compartilhar: Receber arquivo, texto e URL";
@@ -668,12 +626,6 @@
 "System Default" = "Padrão do sistema";
 
 /* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "Volume do sistema: Controle remoto e resposta";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "Tirar foto: Responder";
-
-/* No comment provided by engineer. */
 "Tap to start pairing" = "Toque para iniciar o pareamento";
 
 /* No comment provided by engineer. */
@@ -684,6 +636,9 @@
 
 /* No comment provided by engineer. */
 "The options above are irreversible and require a complete app restart to take effect." = "As opções acima são irreversíveis e exigem a reinicialização completa do aplicativo para entrarem em vigor.";
+
+/* No comment provided by engineer. */
+"There are no commands registered" = "Não há comandos registrados";
 
 /* No comment provided by engineer. */
 "These should be handled automatically, but you may manually perform some in case if they are not." = "Estes devem ser processados ​​automaticamente, mas você pode executar alguns manualmente caso isso não ocorra.";
@@ -713,12 +668,6 @@
 "Troubleshooting" = "Solução de problemas";
 
 /* No comment provided by engineer. */
-"Trusted Networks" = "Redes confiáveis";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "Tema desconhecido";
-
-/* No comment provided by engineer. */
 "Unpair" = "Cancelar pareamento";
 
 /* No comment provided by engineer. */
@@ -743,6 +692,9 @@
 "Waiting for %lld other files to start transferring" = "Aguardando o início da transferência de outros %lld arquivos";
 
 /* No comment provided by engineer. */
+"Waiting for a device to connect…" = "Aguardando a conexão de um dispositivo…";
+
+/* No comment provided by engineer. */
 "Waiting for logs..." = "Aguardando pelos registros...";
 
 /* No comment provided by engineer. */
@@ -756,6 +708,9 @@
 
 /* No comment provided by engineer. */
 "Yes, Unpair" = "Sim, cancelar pareamento";
+
+/* No comment provided by engineer. */
+"You can add new commands in the KDE Connect System Settings" = "Você pode adicionar novos comandos nas Configurações do Sistema KDE Connect";
 
 /* No comment provided by engineer. */
 "You can enable or disable Plugins individually. Some Plugins have their own specific settings that can be found in their respective Views." = "Você pode ativar ou desativar plugins individualmente. Alguns plugins possuem configurações específicas, que podem ser encontradas em suas respectivas visualizações.";

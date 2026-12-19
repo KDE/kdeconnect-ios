@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ 및 다른 파일 %lld개";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "iOS용 %@";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© KDE Community & contributors";
 
 /* No comment provided by engineer. */
@@ -101,9 +98,6 @@
 "Clipboard: Push & Receive Text" = "클립보드: 텍스트 보내고 받기";
 
 /* No comment provided by engineer. */
-"Clipboard: Sync" = "클립보드: 동기화";
-
-/* No comment provided by engineer. */
 "Configure Devices By IP" = "IP로 장치 설정";
 
 /* No comment provided by engineer. */
@@ -182,9 +176,6 @@
 "Files" = "파일";
 
 /* No comment provided by engineer. */
-"Find My Device" = "내 장치 찾기";
-
-/* No comment provided by engineer. */
 "Forget all" = "모두 잊기";
 
 /* No comment provided by engineer. */
@@ -221,16 +212,10 @@
 "KDE Connect" = "KDE Connect";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "키보드: 원격 제어";
-
-/* No comment provided by engineer. */
 "License" = "라이선스";
 
 /* Light haptic feedback level */
 "Light" = "밝음";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "잠금 화면: 원격 제어";
 
 /* No comment provided by engineer. */
 "Logs" = "로그";
@@ -240,9 +225,6 @@
 
 /* Medium haptic feedback level */
 "Medium" = "중간";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS: 원격 미디어 제어 및 응답";
 
 /* No comment provided by engineer. */
 "Not yet implemented" = "구현되지 않음";
@@ -279,9 +261,6 @@
 
 /* No comment provided by engineer. */
 "Ping!" = "핑!";
-
-/* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma 큰 화면";
 
 /* No comment provided by engineer. */
 "Playground" = "놀이터";
@@ -363,12 +342,6 @@
 
 /* No comment provided by engineer. */
 "Troubleshooting" = "문제 해결";
-
-/* No comment provided by engineer. */
-"Trusted Networks" = "신뢰할 수 있는 네트워크";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "알 수 없는 테마";
 
 /* No comment provided by engineer. */
 "Unpair" = "페어링 해제";

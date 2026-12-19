@@ -1,0 +1,267 @@
+/* No comment provided by engineer. */
+"-" = "-";
+
+/* No comment provided by engineer. */
+"?" = "?";
+
+/* No comment provided by engineer. */
+"+" = "+";
+
+/* No comment provided by engineer. */
+"About" = "შესახებ";
+
+/* No comment provided by engineer. */
+"Actions" = "ქმედებები";
+
+/* No comment provided by engineer. */
+"Advanced" = "დამატებით";
+
+/* No comment provided by engineer. */
+"Advanced Settings" = "დამატებითი პარამეტრები";
+
+/* No comment provided by engineer. */
+"All Messages" = "ყველა შეტყობინება";
+
+/* No comment provided by engineer. */
+"App Icon" = "აპის ხატულა";
+
+/* No comment provided by engineer. */
+"Application" = "აპლიკაცია";
+
+/* No comment provided by engineer. */
+"Background Activity" = "ფონური აქტივობა";
+
+/* No comment provided by engineer. */
+"Battery Level" = "ელემენტის მუხტის დონე";
+
+/* No comment provided by engineer. */
+"Cancel" = "გაუქმება";
+
+/* No comment provided by engineer. */
+"Classic" = "კლასიკური";
+
+/* No comment provided by engineer. */
+"Clear Cache" = "კეშის გასუფთავება";
+
+/* No comment provided by engineer. */
+"Clipboard Sync" = "ბუფერის სინქრონიზაცია";
+
+/* No comment provided by engineer. */
+"Connect" = "დაკავშირება";
+
+/* No comment provided by engineer. */
+"Connected Devices" = "მიერთებული მოწყობილობები";
+
+/* No comment provided by engineer. */
+"Contacts" = "კონტაქტები";
+
+/* No comment provided by engineer. */
+"Contributors" = "შემომწირავები";
+
+/* No comment provided by engineer. */
+"Dark" = "მუქი";
+
+/* No comment provided by engineer. */
+"Debug" = "გამართვა";
+
+/* No comment provided by engineer. */
+"Default" = "ნაგულისხმევი";
+
+/* No comment provided by engineer. */
+"Developer" = "პროგრამისტი";
+
+/* No comment provided by engineer. */
+"Device" = "მოწყობილობა";
+
+/* No comment provided by engineer. */
+"Device IP" = "მოწყობილობის IP";
+
+/* No comment provided by engineer. */
+"Device name" = "მოწყობილობის სახელი";
+
+/* No comment provided by engineer. */
+"Device Name" = "მოწყობილობის სახელი";
+
+/* No comment provided by engineer. */
+"Device Name:" = "მოწყობილობის სახელი:";
+
+/* No comment provided by engineer. */
+"Device Status" = "მოწყობილობის სტატუსი";
+
+/* No comment provided by engineer. */
+"Devices" = "მოწყობილობები";
+
+/* No comment provided by engineer. */
+"Donate" = "შემოწირულობა";
+
+/* No comment provided by engineer. */
+"Done" = "მზადაა";
+
+/* No comment provided by engineer. */
+"Encryption Info" = "დაშიფვრის ინფორმაცია";
+
+/* No comment provided by engineer. */
+"Error" = "შეცდომა";
+
+/* No comment provided by engineer. */
+"Fault" = "ჩავარდნა";
+
+/* No comment provided by engineer. */
+"Features" = "თვისებები";
+
+/* No comment provided by engineer. */
+"File Transfers" = "ფაილის გადაწერები";
+
+/* No comment provided by engineer. */
+"Files" = "ფაილები";
+
+/* No comment provided by engineer. */
+"Forget all" = "ყველას დავიწყება";
+
+/* No comment provided by engineer. */
+"General" = "ზოგადი";
+
+/* Hard haptic feedback level */
+"Heavy" = "მძიმე";
+
+/* No comment provided by engineer. */
+"Help" = "დახმარება";
+
+/* No comment provided by engineer. */
+"In progress" = "მიმდინარეობს";
+
+/* No comment provided by engineer. */
+"Info" = "ინფორმაცია";
+
+/* No comment provided by engineer. */
+"Information" = "ინფორმაცია";
+
+/* No comment provided by engineer. */
+"Invalid" = "არასწორი";
+
+/* No comment provided by engineer. */
+"KDE Connect" = "KDE Connect";
+
+/* No comment provided by engineer. */
+"License" = "ლიცენზია";
+
+/* Light haptic feedback level */
+"Light" = "ღია";
+
+/* No comment provided by engineer. */
+"Logs" = "ჟურნალი";
+
+/* Medium haptic feedback level */
+"Medium" = "საშუალო";
+
+/* No comment provided by engineer. */
+"Nice" = "ნისი";
+
+/* No comment provided by engineer. */
+"Not yet implemented" = "ჯერ განხორციელებული არაა";
+
+/* No comment provided by engineer. */
+"Notice" = "გაფრთხილება";
+
+/* No comment provided by engineer. */
+"OK" = "დიახ";
+
+/* Unknown haptic feedback level */
+"Other" = "სხვა";
+
+/* No comment provided by engineer. */
+"Pair" = "წყვილი";
+
+/* No comment provided by engineer. */
+"Peer" = "პარტნიორი";
+
+/* No comment provided by engineer. */
+"Ping" = "პინგი";
+
+/* No comment provided by engineer. */
+"Ping!" = "პინგ!";
+
+/* No comment provided by engineer. */
+"Playground" = "საცდელი ფუნქციები";
+
+/* No comment provided by engineer. */
+"Plugin Settings" = "მოდულის პარამეტრები";
+
+/* No comment provided by engineer. */
+"Pointer Sensitivity" = "კურსორის მგრძნობიარობა";
+
+/* No comment provided by engineer. */
+"Preview: " = "გადახედვა: ";
+
+/* No comment provided by engineer. */
+"Receiving" = "მიღება";
+
+/* No comment provided by engineer. */
+"Remembered Devices" = "დამახსოვრებული მოწყობილობები";
+
+/* No comment provided by engineer. */
+"Report Bug" = "შეცდომის ანგარიში";
+
+/* No comment provided by engineer. */
+"Rounded Rectangle" = "მომრგვალებული მართკუთხედი";
+
+/* No comment provided by engineer. */
+"Run Command" = "გაშვების ბრძანება";
+
+/* No comment provided by engineer. */
+"Send" = "გაგზავნა";
+
+/* No comment provided by engineer. */
+"Send Files" = "ფაილების გაგზავნა";
+
+/* No comment provided by engineer. */
+"Send Middle Click" = "შუა წკაპის გაგზავნა";
+
+/* No comment provided by engineer. */
+"Send Ping" = "პინგის გაგზავნა";
+
+/* No comment provided by engineer. */
+"Send Right Click" = "მარჯვენა წკაპის გაგზავნა";
+
+/* No comment provided by engineer. */
+"Sending" = "გაგზავნა";
+
+/* No comment provided by engineer. */
+"Settings" = "მორგება";
+
+/* No comment provided by engineer. */
+"Share" = "გაზიარება";
+
+/* Soft haptic feedback level */
+"Soft" = "რბილი";
+
+/* No comment provided by engineer. */
+"Source Code" = "საწყისი კოდი";
+
+/* No comment provided by engineer. */
+"Status" = "სტატუსი";
+
+/* No comment provided by engineer. */
+"Supported" = "მხარდაჭერილია";
+
+/* No comment provided by engineer. */
+"System Default" = "სისტემის ნაგულისხმევი";
+
+/* No comment provided by engineer. */
+"There are no commands registered" = "ბრძანება რეგისტრირებული არაა";
+
+/* No comment provided by engineer. */
+"Troubleshooting" = "პრობლემების გადაჭრა";
+
+/* No comment provided by engineer. */
+"Unpair" = "დაწყვილების მოხსნა";
+
+/* Filename to use for an unnamed file */
+"untitled" = "უსახელო";
+
+/* No comment provided by engineer. */
+"Valid" = "სწორია";
+
+/* No comment provided by engineer. */
+"Website" = "ვებგვერდი";
+

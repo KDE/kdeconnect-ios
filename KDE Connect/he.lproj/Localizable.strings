@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ ו־%lld קבצים נוספים";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "%@ ל־iOS";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© קהילת KDE ומתנדבים";
 
 /* No comment provided by engineer. */
@@ -86,6 +83,9 @@
 "Category: %@" = "קטגוריה: %@";
 
 /* No comment provided by engineer. */
+"Change System Volume" = "כוונון עוצמת השמע של המערכת";
+
+/* No comment provided by engineer. */
 "Check out the merge requests" = "כדאי לעיין בבקשות המיזוג";
 
 /* No comment provided by engineer. */
@@ -105,9 +105,6 @@
 
 /* No comment provided by engineer. */
 "Clipboard: Push & Receive Text" = "לוח גזירים: דחיפה וקבלת טקסט";
-
-/* No comment provided by engineer. */
-"Clipboard: Sync" = "לוח גזירים: סנכרון";
 
 /* No comment provided by engineer. */
 "Configure Devices By IP" = "הגדרת התקנים לפי IP";
@@ -134,6 +131,9 @@
 "Contributors" = "מתנדבים";
 
 /* No comment provided by engineer. */
+"Control Multimedia Players" = "שליטה בנגני מולטימדיה";
+
+/* No comment provided by engineer. */
 "Copy path to the folder containing received files" = "העתקת הנתיב לתיקייה שמכילה את הקבצים שהתקבלו";
 
 /* No comment provided by engineer. */
@@ -153,9 +153,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "ניפוי שגיאות";
-
-/* No comment provided by engineer. */
-"Debug mode" = "מצב ניפוי שגיאות";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "ניפוי שגיאות בגילוי מכשירים";
@@ -212,9 +209,6 @@
 "Discovered Devices" = "מכשירים שהתגלו";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "גילוי וצימוד";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "לא לצמד";
 
 /* No comment provided by engineer. */
@@ -222,9 +216,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "בוצע";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "נגיעה כפולה תפעיל מצב ניפוי שגיאות";
 
 /* No comment provided by engineer. */
 "Double tap to activate debugging device discovery" = "נגיעה כפולה תפעיל ניפוי שגיאות לגילוי מכשירים";
@@ -279,9 +270,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "קבצים";
-
-/* No comment provided by engineer. */
-"Find My Device" = "איתור המכשיר שלי";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "איתור הטלפון שלי התבקש ממכשיר מרוחק";
@@ -341,31 +329,16 @@
 "Initiate Pairing?" = "ליזום צימוד?";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "שילוב מול קיצורי סירי";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "השיתוף עם גיליון שיתוף המערכת נמצא בפיתוח";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "בינאום ותרגום";
-
-/* No comment provided by engineer. */
 "Invalid" = "שגוי";
 
 /* No comment provided by engineer. */
 "KDE Connect" = "KDE Connect";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "מקלדת: שליטה מרחוק";
-
-/* No comment provided by engineer. */
 "License" = "רישיון";
 
 /* Light haptic feedback level */
 "Light" = "קלה";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "מסד נעילה: שליטה מרחוק";
 
 /* No comment provided by engineer. */
 "Logs" = "יומנים";
@@ -377,25 +350,13 @@
 "Manage received files in the Files app" = "ניהול קבצים שהתקבלו ביישומון הקבצים";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "אולי לא יעבוד מול KDE Connect ל־Windows";
-
-/* No comment provided by engineer. */
-"Maybe through URL Scheme and integration with Siri Shortcuts" = "אולי באמצעות תבנית כתובות ושילוב עם קיצורי סירי";
-
-/* No comment provided by engineer. */
 "Maybe with Apple Notification Center Service (ACNS)" = "אולי עם שירות מרכז ההתראות של Apple‏ (ACNS)";
 
 /* Medium haptic feedback level */
 "Medium" = "בינונית";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "עכבר: שליטה מרחוק";
-
-/* No comment provided by engineer. */
 "Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "יש להזיז את האצבע על המסך כדי להזיז את סמן העכבר. נגיעה עם אצבע אחת מייצרת לחיצה שמאלית. נגיעה בשתי אצבעות לחיצה ימנית. לחיצה ארוכה מפעילה גרירה. או שאפשר להשתמש בתפריט מצד שמאל למעלה כדי לשלוח לחיצות ישירות.\n\nגרירה עם אצבע אחת ב„גלגלת גלילה” תגלול אנכית ואופקית. נגיעה ב„גלגלת גלילה” תייצר לחיצה אמצעית.";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS: שליטה ותגובה למדיה מרחוק";
 
 /* No comment provided by engineer. */
 "Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "יישום למגוון פלטפורמות שמאפשר למכשירים שלך לתקשר (למשל: הטלפון והמחשב שלך)";
@@ -428,16 +389,16 @@
 "Notice" = "הודעה";
 
 /* No comment provided by engineer. */
-"Notification: Receive from Others" = "התראה: קבלה מאחרים";
-
-/* No comment provided by engineer. */
-"Notification: Retrieve by Others" = "התראה: קבלה על ידי אחרים";
+"Notifications sync" = "סנכרון התראות";
 
 /* No comment provided by engineer. */
 "OK" = "אישור";
 
 /* No comment provided by engineer. */
 "On-Click Haptic Style" = "סגנון רטט משוב בלחיצה";
+
+/* No comment provided by engineer. */
+"Only connected devices with the Share plugin enabled are shown. If a device is missing, pull down or tap Refresh Discovery." = "רק מכשירים מחוברים שיש להם את תוסף השיתוף פעיל מופיעים. אם מכשיר חסר, יש למשוך מלמעלה או לגעת בריענון גילוי.";
 
 /* Unknown haptic feedback level */
 "Other" = "אחרת";
@@ -488,9 +449,6 @@
 "Ping!" = "פינג!";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "פלזמה למסכים גדולים";
-
-/* No comment provided by engineer. */
 "Playground" = "מגרש משחקים";
 
 /* No comment provided by engineer. */
@@ -506,7 +464,7 @@
 "Preparing Media…" = "המדיה מתכוננת…";
 
 /* No comment provided by engineer. */
-"Presenter: Control Remote" = "מציג: שליטה מרחוק";
+"Presentation remote" = "מצב מצגת";
 
 /* No comment provided by engineer. */
 "Preview: " = "תצוגה מקדימה: ";
@@ -536,7 +494,13 @@
 "Remembered Devices" = "מכשירים שמורים";
 
 /* No comment provided by engineer. */
+"Remote Browse Files" = "עיון בקבצים מרוחקים";
+
+/* No comment provided by engineer. */
 "Remote Input" = "קלט מרחוק";
+
+/* No comment provided by engineer. */
+"Remote Mouse and Keyboard Control" = "שליטה מרחוק בעכבר ובמקלדת";
 
 /* No comment provided by engineer. */
 "Report Bug" = "דיווח על תקלה";
@@ -563,25 +527,19 @@
 "Run Command" = "הרצת פקודה";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "הרצת פקודה: בקשה";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "הרצת פקודה: תגובה";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "שמירת תמונות לספריית התמונות";
 
 /* No comment provided by engineer. */
 "Save videos to the photo library" = "שמירת סרטונים לספריית התמונות";
 
 /* No comment provided by engineer. */
-"Screensaver: Inhibit Remote" = "שומר מסך: מניעת מרוחק";
-
-/* No comment provided by engineer. */
 "Select a device from the Devices list to start." = "יש לבחור מכשיר מרשימת המכשירים כדי להתחיל.";
 
 /* No comment provided by engineer. */
 "Send" = "שליחה";
+
+/* No comment provided by engineer. */
+"Send %lld file(s) to" = "שליחת %lld קבצים אל";
 
 /* No comment provided by engineer. */
 "Send Double Left Click" = "שליחת לחיצה שמאלית כפולה";
@@ -617,10 +575,10 @@
 "Settings" = "הגדרות";
 
 /* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP: גישה מרחוק והקמת שרת קבצים";
+"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "טביעת האצבע מסוג SHA256 לאישור של המכשיר שלך היא:\n%@\n\nטביעת האצבע מסוג SHA256 לאישור של המכשיר המרוחק היא: \n%@";
 
 /* No comment provided by engineer. */
-"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "טביעת האצבע מסוג SHA256 לאישור של המכשיר שלך היא:\n%@\n\nטביעת האצבע מסוג SHA256 לאישור של המכשיר המרוחק היא: \n%@";
+"Share" = "שיתוף";
 
 /* No comment provided by engineer. */
 "Share: Receive File, Text, and URL" = "שיתוף: קבלת קובץ, טקסט וכתובת";
@@ -662,12 +620,6 @@
 "System Default" = "ברירת המחדל של המערכת";
 
 /* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "עוצמת השמע של המערכת: שליטה מרוחקת ותגובה";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "צילום תמונה: תגובה";
-
-/* No comment provided by engineer. */
 "Tap to start pairing" = "נגיעה תתחיל הצמדה";
 
 /* No comment provided by engineer. */
@@ -678,6 +630,9 @@
 
 /* No comment provided by engineer. */
 "The options above are irreversible and require a complete app restart to take effect." = "האפשרויות שלהלן הן בלתי הפיכות ודורשות את הפעלת היישומון מחדש כדי שיחולו.";
+
+/* No comment provided by engineer. */
+"There are no commands registered" = "לא נרשמו פקודות";
 
 /* No comment provided by engineer. */
 "These should be handled automatically, but you may manually perform some in case if they are not." = "אפשר לטפל בהם אוטומטית אבל אפשר להתערב ידנית בחלק מהמקרים אם הם לא עובדים כראוי.";
@@ -707,12 +662,6 @@
 "Troubleshooting" = "פתרון תקלות";
 
 /* No comment provided by engineer. */
-"Trusted Networks" = "רשתות מהימנות";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "ערכת עיצוב לא ידועה";
-
-/* No comment provided by engineer. */
 "Unpair" = "הפרדה";
 
 /* No comment provided by engineer. */
@@ -737,6 +686,9 @@
 "Waiting for %lld other files to start transferring" = "בהתמנה ל־%lld קבצים נוספים שיתחילו לעבור";
 
 /* No comment provided by engineer. */
+"Waiting for a device to connect…" = "בהמתנה לחיבור מכשיר…";
+
+/* No comment provided by engineer. */
 "Waiting for logs..." = "בהמתנה ליומנים…";
 
 /* No comment provided by engineer. */
@@ -750,6 +702,9 @@
 
 /* No comment provided by engineer. */
 "Yes, Unpair" = "כן, להפריד";
+
+/* No comment provided by engineer. */
+"You can add new commands in the KDE Connect System Settings" = "אפשר להוסיף פקודות חדשות בהגדרות המערכת של KDE Connect";
 
 /* No comment provided by engineer. */
 "You can enable or disable Plugins individually. Some Plugins have their own specific settings that can be found in their respective Views." = "אפשר להפעיל או לכבות תוספים נקודתית. לחלק מהתוספים יש הגדרות משלהם שאפשר למצוא אותם בתצוגות התואמות שלהם.";

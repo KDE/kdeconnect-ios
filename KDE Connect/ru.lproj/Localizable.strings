@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ и ещё %lld файлов";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "%@ для iOS";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© Сообщество KDE и участники";
 
 /* No comment provided by engineer. */
@@ -86,6 +83,9 @@
 "Category: %@" = "Категория: %@";
 
 /* No comment provided by engineer. */
+"Change System Volume" = "Изменение громкости системы";
+
+/* No comment provided by engineer. */
 "Check out the merge requests" = "Ознакомьтесь с запросами на слияние";
 
 /* No comment provided by engineer. */
@@ -105,9 +105,6 @@
 
 /* No comment provided by engineer. */
 "Clipboard: Push & Receive Text" = "Буфер обмена: отправка и получение текста";
-
-/* No comment provided by engineer. */
-"Clipboard: Sync" = "Буфер обмена: синхронизация";
 
 /* No comment provided by engineer. */
 "Configure Devices By IP" = "Настройка устройств по IP-адресу";
@@ -134,6 +131,9 @@
 "Contributors" = "Участники";
 
 /* No comment provided by engineer. */
+"Control Multimedia Players" = "Управление мультимедийными проигрывателями";
+
+/* No comment provided by engineer. */
 "Copy path to the folder containing received files" = "Копировать путь к папке с полученными файлами";
 
 /* No comment provided by engineer. */
@@ -153,9 +153,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "Отладка";
-
-/* No comment provided by engineer. */
-"Debug mode" = "Режим отладки";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "Отладка обнаружения устройств";
@@ -212,9 +209,6 @@
 "Discovered Devices" = "Обнаруженные устройства";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "Обнаружение и сопряжение";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "Не сопрягать";
 
 /* No comment provided by engineer. */
@@ -222,9 +216,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "Готово";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "Чтобы включить режим отладки, коснитесь дважды";
 
 /* No comment provided by engineer. */
 "Double tap to activate debugging device discovery" = "Двойное касание для включения отладки обнаружения устройств";
@@ -279,9 +270,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "Файлы";
-
-/* No comment provided by engineer. */
-"Find My Device" = "Найти моё устройство";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "Поиск телефона запущен с удалённого устройства";
@@ -344,31 +332,16 @@
 "Initiate Pairing?" = "Начать сопряжение?";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "Интеграция с Siri Shortcuts";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "Интеграция с системным меню общего доступа в разработке";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "Интернационализация и локализация";
-
-/* No comment provided by engineer. */
 "Invalid" = "Неверный";
 
 /* No comment provided by engineer. */
 "KDE Connect" = "KDE Connect";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "Клавиатура: управление удалённым устройством";
-
-/* No comment provided by engineer. */
 "License" = "Лицензия";
 
 /* Light haptic feedback level */
 "Light" = "Слабая";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "Блокировка экрана: управление удалённым устройством";
 
 /* No comment provided by engineer. */
 "Logs" = "Журналы";
@@ -380,25 +353,13 @@
 "Manage received files in the Files app" = "Управление полученными файлами в приложении «Файлы»";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "Может не работать с KDE Connect для Windows";
-
-/* No comment provided by engineer. */
-"Maybe through URL Scheme and integration with Siri Shortcuts" = "Возможно, с помощью схемы URL и интеграции с Siri Shortcuts";
-
-/* No comment provided by engineer. */
 "Maybe with Apple Notification Center Service (ACNS)" = "Возможно, с помощью Apple Notification Center Service (ACNS)";
 
 /* Medium haptic feedback level */
 "Medium" = "Средняя";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "Мышь: управление удалённым устройством";
-
-/* No comment provided by engineer. */
 "Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "Перемещайте палец по экрану, чтобы перемещать указатель мыши. Коснитесь одним пальцем для щелчка левой кнопкой. Коснитесь двумя пальцами для щелчка правой кнопкой. Длительное нажатие включает перетаскивание. Чтобы отправлять щелчки напрямую, воспользуйтесь меню в правом верхнем углу.\n\nПроведите одним пальцем от расположенного выше «Колеса прокрутки», чтобы прокручивать по вертикали и горизонтали. Коснитесь «Колеса прокрутки» для щелчка средней кнопкой.";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS: управление удалёнными медиапроигрывателями и ответ";
 
 /* No comment provided by engineer. */
 "Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "Кроссплатформенное приложение, позволяющее устройствам обмениваться данными (например, телефону и компьютеру)";
@@ -434,16 +395,16 @@
 "Notice" = "Уведомление";
 
 /* No comment provided by engineer. */
-"Notification: Receive from Others" = "Уведомления: получение от других устройств";
-
-/* No comment provided by engineer. */
-"Notification: Retrieve by Others" = "Уведомления: получение другими устройствами";
+"Notifications sync" = "Синхронизация уведомлений";
 
 /* No comment provided by engineer. */
 "OK" = "ОК";
 
 /* No comment provided by engineer. */
 "On-Click Haptic Style" = "Стиль тактильной отдачи при нажатии";
+
+/* No comment provided by engineer. */
+"Only connected devices with the Share plugin enabled are shown. If a device is missing, pull down or tap Refresh Discovery." = "Показаны только подключённые устройства с включённым модулем отправки файлов. Если устройства нет в списке, потяните список вниз или нажмите «Обновить обнаружение».";
 
 /* Unknown haptic feedback level */
 "Other" = "Другое";
@@ -494,9 +455,6 @@
 "Ping!" = "Проверка связи";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma Bigscreen";
-
-/* No comment provided by engineer. */
 "Playground" = "Песочница";
 
 /* No comment provided by engineer. */
@@ -512,7 +470,7 @@
 "Preparing Media…" = "Подготовка медиаданных…";
 
 /* No comment provided by engineer. */
-"Presenter: Control Remote" = "Презентация: управление удалённым устройством";
+"Presentation remote" = "Пульт для презентаций";
 
 /* No comment provided by engineer. */
 "Preview: " = "Предварительный просмотр: ";
@@ -542,7 +500,13 @@
 "Remembered Devices" = "Запомненные устройства";
 
 /* No comment provided by engineer. */
+"Remote Browse Files" = "Просмотр файлов на удалённом устройстве";
+
+/* No comment provided by engineer. */
 "Remote Input" = "Удалённый ввод";
+
+/* No comment provided by engineer. */
+"Remote Mouse and Keyboard Control" = "Удалённое управление мышью и клавиатурой";
 
 /* No comment provided by engineer. */
 "Report Bug" = "Сообщить об ошибке";
@@ -569,25 +533,19 @@
 "Run Command" = "Выполнить команду";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "Выполнение команды: запрос";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "Выполнение команды: ответ";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "Сохранять фотографии в медиатеку";
 
 /* No comment provided by engineer. */
 "Save videos to the photo library" = "Сохранять видео в медиатеку";
 
 /* No comment provided by engineer. */
-"Screensaver: Inhibit Remote" = "Хранитель экрана: блокировка на удалённом устройстве";
-
-/* No comment provided by engineer. */
 "Select a device from the Devices list to start." = "Чтобы начать, выберите устройство из списка «Устройства».";
 
 /* No comment provided by engineer. */
 "Send" = "Отправить";
+
+/* No comment provided by engineer. */
+"Send %lld file(s) to" = "Отправка файлов (%lld) на устройство:";
 
 /* No comment provided by engineer. */
 "Send Double Left Click" = "Отправить двойной щелчок левой кнопкой";
@@ -623,10 +581,10 @@
 "Settings" = "Параметры";
 
 /* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP: доступ к удалённому устройству и запуск файлового сервера";
+"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "Отпечаток SHA256 сертификата вашего устройства:\n%@\n\nОтпечаток SHA256 сертификата удалённого устройства: \n%@";
 
 /* No comment provided by engineer. */
-"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "Отпечаток SHA256 сертификата вашего устройства:\n%@\n\nОтпечаток SHA256 сертификата удалённого устройства: \n%@";
+"Share" = "Поделиться";
 
 /* No comment provided by engineer. */
 "Share: Receive File, Text, and URL" = "Общий доступ: получение файлов, текста и URL-адресов";
@@ -668,12 +626,6 @@
 "System Default" = "Системное";
 
 /* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "Системная громкость: управление удалённым устройством и ответ";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "Съёмка фото: ответ";
-
-/* No comment provided by engineer. */
 "Tap to start pairing" = "Коснитесь, чтобы начать сопряжение";
 
 /* No comment provided by engineer. */
@@ -684,6 +636,9 @@
 
 /* No comment provided by engineer. */
 "The options above are irreversible and require a complete app restart to take effect." = "Указанные выше параметры необратимы. Для их применения требуется полный перезапуск приложения.";
+
+/* No comment provided by engineer. */
+"There are no commands registered" = "Нет зарегистрированных команд";
 
 /* No comment provided by engineer. */
 "These should be handled automatically, but you may manually perform some in case if they are not." = "Обычно они выполняются автоматически, но если нет, некоторые из них можно выполнить вручную.";
@@ -713,12 +668,6 @@
 "Troubleshooting" = "Устранение неполадок";
 
 /* No comment provided by engineer. */
-"Trusted Networks" = "Доверенные сети";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "Неизвестное оформление";
-
-/* No comment provided by engineer. */
 "Unpair" = "Разорвать сопряжение";
 
 /* No comment provided by engineer. */
@@ -743,6 +692,9 @@
 "Waiting for %lld other files to start transferring" = "Ожидание начала передачи остальных файлов (%lld)";
 
 /* No comment provided by engineer. */
+"Waiting for a device to connect…" = "Ожидание подключения устройства…";
+
+/* No comment provided by engineer. */
 "Waiting for logs..." = "Ожидание журналов…";
 
 /* No comment provided by engineer. */
@@ -756,6 +708,9 @@
 
 /* No comment provided by engineer. */
 "Yes, Unpair" = "Да, разорвать сопряжение";
+
+/* No comment provided by engineer. */
+"You can add new commands in the KDE Connect System Settings" = "Новые команды можно добавить в модуле KDE Connect приложения «Параметры системы»";
 
 /* No comment provided by engineer. */
 "You can enable or disable Plugins individually. Some Plugins have their own specific settings that can be found in their respective Views." = "Модули можно включать и отключать по отдельности. Некоторые модули имеют собственные параметры, которые находятся в соответствующих разделах.";

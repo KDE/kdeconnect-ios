@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ ja %lld muuta tiedostoa";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "%@ iOSille";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© KDE-yhteisö ja avustajat";
 
 /* No comment provided by engineer. */
@@ -107,9 +104,6 @@
 "Clipboard: Push & Receive Text" = "Leikepöytä: Lähetä ja vastaanota tekstiä";
 
 /* No comment provided by engineer. */
-"Clipboard: Sync" = "Leikepöytä: tahdistus";
-
-/* No comment provided by engineer. */
 "Configure Devices By IP" = "Laitteiden asetus IP:llä";
 
 /* No comment provided by engineer. */
@@ -153,9 +147,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "Virheenpaikannus";
-
-/* No comment provided by engineer. */
-"Debug mode" = "Virheenpaikannustila";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "Laitehaun virheenpaikannus";
@@ -212,9 +203,6 @@
 "Discovered Devices" = "Löydetyt laitteet";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "Löytäminen ja paritus";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "Älä parita";
 
 /* No comment provided by engineer. */
@@ -224,7 +212,7 @@
 "Done" = "Valmis";
 
 /* No comment provided by engineer. */
-"Double tap to activate debug mode" = "Aktivoi virheenpaikannustila kaksoisnapauttamalla";
+"Double tap to activate debugging device discovery" = "Aktivoi virheet paikantava laitehaku kaksoisnapsauttamalla";
 
 /* No comment provided by engineer. */
 "Enable/Disable Plugins" = "Ota käyttöön tai poista käytöstä liitännäisiä";
@@ -242,6 +230,9 @@
 "Error Occured" = "Tapahtui virhe";
 
 /* No comment provided by engineer. */
+"Errors and Faults" = "Virheet ja ongelmat";
+
+/* No comment provided by engineer. */
 "Exit Presentation" = "Poistu esityksestä";
 
 /* No comment provided by engineer. */
@@ -254,7 +245,16 @@
 "Failed to receive %lld files" = "%lld tiedoston vastaanottaminen epäonnistui";
 
 /* No comment provided by engineer. */
+"Failed to receive from %@" = "Vastaanotto epäonnistui: %@";
+
+/* No comment provided by engineer. */
 "Failed to send %lld files" = "%lld tiedoston lähettäminen epäonnistui";
+
+/* No comment provided by engineer. */
+"Failed to send to %@" = "Lähetys epäonnistui: %@";
+
+/* No comment provided by engineer. */
+"Fault" = "Ongelma";
 
 /* No comment provided by engineer. */
 "Features" = "Ominaisuuksia";
@@ -264,9 +264,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "Tiedostot";
-
-/* No comment provided by engineer. */
-"Find My Device" = "Etsi laite";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "”Löydä puhelimeni” aloitettiin etälaitteesta";
@@ -286,6 +283,9 @@
 /* No comment provided by engineer. */
 "Go FullScreen" = "Siirry koko näytölle";
 
+/* No comment provided by engineer. */
+"Haptics Style" = "Kosketustyyli";
+
 /* Hard haptic feedback level */
 "Heavy" = "Raskas";
 
@@ -293,7 +293,16 @@
 "Help" = "Ohje";
 
 /* No comment provided by engineer. */
+"Hide Haptics Style Selector" = "Piilota kosketustyylin valinta";
+
+/* No comment provided by engineer. */
+"Hide Sensitivity Slider" = "Piilota herkkyyssäädin";
+
+/* No comment provided by engineer. */
 "I FOUND IT!" = "LÖYTYI!";
+
+/* No comment provided by engineer. */
+"If a remembered device is already online but not shown here, try Refresh Discovery." = "Jos muistettu laite on jo verkossa mutta ei näy, kokeile virkistää haku.";
 
 /* Please keep the newline at the end for the app layout things correctly. */
 "If KDE Connect is having trouble discovering other devices, you can try a combination of the following solutions:\n\n1. \"Refresh Discovery\" through the %@ menu or pull to refresh the Devices list, on this and the other devices.\n\n2. Make sure the other devices are also running KDE Connect and are connected to the same network as this device.\n\n3. Manually add the other devices through the \"Configure Devices By IP\" option in the %@ menu, and then \"Refresh Discovery.\"\n\n4. Check other solutions on the User Manual, such as configuring the firewalls of the other devices:\n" = "Jos KDE Connectilla on vaikeuksia muiden laitteiden löytämisessä, voi yrittää yhdistellä seuraavia ratkaisuja:\n\n1. ”Virkistä haku” %@-valikosta tai veto laiteluettelon virkistämiseksi tällä ja muilla laitteilla.\n\n2. Varmista, että muutkin laitteet ajavat KDE Connectia ja on yhdistetty samaan verkkoon kuin tämä laite.\n\n3. Lisää muut laitteet käsin %@-valikon valinnalla ”Laitteiden asetus IP:llä”, minkä jälkeen valitse ”Virkistä haku”.\n\n4. Kokeile käyttöoppaan muita ratkaisuja, esim. toisten laitteiden palomuurien asettamista:\n";
@@ -317,31 +326,16 @@
 "Initiate Pairing?" = "Aloitetaanko paritus?";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "Eheytys Sirin pikanäppäimiin";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "Eheytys järjestelmän tyylisivuun on työn alla";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "Kansainvälistäminen ja kotoistaminen";
-
-/* No comment provided by engineer. */
 "Invalid" = "Virheellinen";
 
 /* No comment provided by engineer. */
 "KDE Connect" = "KDE Connect";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "Näppäimistö: etähallinta";
-
-/* No comment provided by engineer. */
 "License" = "Lisenssi";
 
 /* Light haptic feedback level */
 "Light" = "Kevyt";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "Lukitusnäyttö: etähallinta";
 
 /* No comment provided by engineer. */
 "Logs" = "Lokit";
@@ -353,19 +347,22 @@
 "Manage received files in the Files app" = "Tiedostot-sovelluksessa on ehkä vastaanotettuja tiedostoja";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "Ei ehkä toimi Windowsin KDE Connectin kanssa";
+"Maybe with Apple Notification Center Service (ACNS)" = "Ehkä Applen ilmoituskeskuspalvelulla (ACNS)";
 
 /* Medium haptic feedback level */
 "Medium" = "Keskitasoinen";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "Hiiri: etähallinta";
+"Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "Siirrä hiiriosoitinta liikuttamalla sormea näytöllä. Vasemman napsautuksen saa napauttamalla yhdellä sormella, oikean kahdella sormella. Vedon ja pudotuksen aktivoi pitkä painallus. Valikosta yläoikealta voi suoraan lähettää napsautuksia.\n\nYhden sormen vedolla yllä olevassa ”vieritysrullassa” saa niin pysty- kuin vaakavierityksenkin. Keskinapsautuksen saa napauttamalla ”vieritysrullaa”.";
 
 /* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS: etähallitse mediaa ja reagoi";
+"Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "Monialustainen sovellus, joka mahdollistaa laitteiden välisen viestinnän (esim. puhelimen ja tietokoneen)";
 
 /* No comment provided by engineer. */
 "Network Packet Composer" = "Verkkopaketin luonti";
+
+/* No comment provided by engineer. */
+"Nice" = "Kiva";
 
 /* No comment provided by engineer. */
 "No additional devices are discovered on this network." = "Tästä verkosta ei löytynyt lisää laitteita.";
@@ -392,10 +389,13 @@
 "Notice" = "Ilmoitus";
 
 /* No comment provided by engineer. */
-"Notification: Receive from Others" = "Ilmoitus: vastaanota muilta";
+"OK" = "OK";
 
 /* No comment provided by engineer. */
-"OK" = "OK";
+"On-Click Haptic Style" = "Napsautustyyli";
+
+/* Unknown haptic feedback level */
+"Other" = "Muu";
 
 /* No comment provided by engineer. */
 "Out-App Notification:" = "Ilmoitus sovelluksen ulkopuolelta:";
@@ -431,6 +431,9 @@
 "Pairing with '%@' succeeded" = "Paritus laitteen ”%@” kanssa onnistui";
 
 /* No comment provided by engineer. */
+"Peer" = "Vertainen";
+
+/* No comment provided by engineer. */
 "Ping" = "Ping";
 
 /* No comment provided by engineer. */
@@ -440,22 +443,19 @@
 "Ping!" = "Ping!";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma Bigscreen";
-
-/* No comment provided by engineer. */
 "Playground" = "Leikkikenttä";
 
 /* No comment provided by engineer. */
 "Plugin Settings" = "Liitännäisten asetukset";
 
 /* No comment provided by engineer. */
+"Plugins If Reachable" = "Liitännäiset jos tavoitettavissa";
+
+/* No comment provided by engineer. */
 "Pointer Sensitivity" = "Osoitinherkkyys";
 
 /* No comment provided by engineer. */
 "Preparing Media…" = "Valmistellaan mediaa…";
-
-/* No comment provided by engineer. */
-"Presenter: Control Remote" = "Esitys: hallitse kaukosäädintä";
 
 /* No comment provided by engineer. */
 "Preview: " = "Esikatselu: ";
@@ -512,12 +512,6 @@
 "Run Command" = "Suorita komento";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "Suorita komento: pyyntö";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "Suorita komento: vastaa";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "Tallenna kuvat kuvakirjastoon";
 
 /* No comment provided by engineer. */
@@ -534,6 +528,9 @@
 
 /* No comment provided by engineer. */
 "Send Files" = "Lähetä tiedostoja";
+
+/* No comment provided by engineer. */
+"Send Left Hold" = "Lähetä vasemman painikkeen pito";
 
 /* No comment provided by engineer. */
 "Send Middle Click" = "Lähetä keskipainikkeen napsautus";
@@ -560,9 +557,6 @@
 "Settings" = "Asetukset";
 
 /* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP: käytä etätiedostopalvelinta";
-
-/* No comment provided by engineer. */
 "SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "Laitevarmenteen SHA256-sormenjälki on:\n%@\n\nEtälaitevarmenteen SHA256-sormenjälki on:\n%@";
 
 /* No comment provided by engineer. */
@@ -578,7 +572,13 @@
 "Share/File Transfer" = "Jako/tiedostonsiirto";
 
 /* No comment provided by engineer. */
+"Show Haptics Style Selector" = "Näytä kosketustyylin valinta";
+
+/* No comment provided by engineer. */
 "Show Received Files in Finder" = "Näytä vastaanotetut tiedostot Finderissa";
+
+/* No comment provided by engineer. */
+"Show Sensitivity Slider" = "Näytä herkkyyssäädin";
 
 /* No comment provided by engineer. */
 "Slideshow Remote" = "Etädiaesitys";
@@ -597,12 +597,6 @@
 
 /* No comment provided by engineer. */
 "System Default" = "Järjestelmän oletus";
-
-/* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "Järjestelmän äänenvoimakkuus: säädä etänä ja reagoi";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "Ota kuva: reagoi";
 
 /* No comment provided by engineer. */
 "Tap to start pairing" = "Aloita parittaminen napauttamalla";
@@ -629,13 +623,19 @@
 "This is likely not possible to implement on iOS" = "Tätä ei luultavasti ole mahdollista toteuttaa iOSiin";
 
 /* No comment provided by engineer. */
+"Through the system share sheet" = "Järjestelmän jakolomakkeella";
+
+/* No comment provided by engineer. */
+"To %@" = "Laitteelle %@";
+
+/* No comment provided by engineer. */
+"To connect to remembered devices, make sure they are connected to the same network as this device." = "Jotta muistetut laitteet voisi yhdistää, varmista niiden olevan samassa verkossa kuin tämä laite.";
+
+/* No comment provided by engineer. */
+"Toggle Keyboard" = "Näytä tai piilota näppäimistö";
+
+/* No comment provided by engineer. */
 "Troubleshooting" = "Vian etsintä";
-
-/* No comment provided by engineer. */
-"Trusted Networks" = "Luotetut verkot";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "Tuntematon teema";
 
 /* No comment provided by engineer. */
 "Unpair" = "Pura paritus";

@@ -1,0 +1,717 @@
+/* No comment provided by engineer. */
+"-" = "-";
+
+/* No comment provided by engineer. */
+"?" = "?";
+
+/* No comment provided by engineer. */
+"**KDE Connect** for iOS" = "**KDE Connect** pro iOS";
+
+/* No comment provided by engineer. */
+"%@ and %lld other files" = "%@ a %lld další soubory";
+
+/* No comment provided by engineer. */
+"© KDE Community & contributors" = "© Komunita KDE a přispěvatelé";
+
+/* No comment provided by engineer. */
+"+" = "+";
+
+/* No comment provided by engineer. */
+"About" = "O aplikaci";
+
+/* No comment provided by engineer. */
+"Actions" = "Činnosti";
+
+/* No comment provided by engineer. */
+"Add the local IP addresses of other devices here if they're having trouble appearing in the automatic discovery." = "Zde zadejte lokální IP adresy ostatních zařízení, pokud se při automatickém vyhledávání nezobrazují.";
+
+/* No comment provided by engineer. */
+"Advanced" = "Rozšířené";
+
+/* No comment provided by engineer. */
+"Advanced Settings" = "Rozšířená nastavení";
+
+/* No comment provided by engineer. */
+"All Messages" = "Všechny zprávy";
+
+/* No comment provided by engineer. */
+"Also written by %@" = "Autorem je také %@";
+
+/* Please use 朱智语 in languages with these characters. */
+"Apollo Zhu" = "Apollo Zhu";
+
+/* No comment provided by engineer. */
+"App Icon" = "Ikona aplikace";
+
+/* No comment provided by engineer. */
+"App Icon:" = "Ikona aplikace:";
+
+/* No comment provided by engineer. */
+"App Theme:" = "Motiv aplikace:";
+
+/* No comment provided by engineer. */
+"Application" = "Aplikace";
+
+/* No comment provided by engineer. */
+"As an open source project, we believe it is important to be transparent about our current and future plans to bring KDE Connect iOS into line with all other platforms." = "Jako open-source projekt považujeme za důležité otevřeně informovat o našich současných i budoucích plánech, jejichž cílem je sjednotit aplikaci KDE Connect pro iOS se všemi ostatními platformami.";
+
+/* No comment provided by engineer. */
+"Authorize Photos access using the Settings app to save received photos and videos to your photo library" = "Povolte aplikaci Fotky přístup prostřednictvím Nastavení, aby mohla ukládat přijaté fotografie a videa do vaší knihovny fotografií";
+
+/* No comment provided by engineer. */
+"Available themes" = "Dostupné motivy";
+
+/* No comment provided by engineer. */
+"Background Activity" = "Aktivita na pozadí";
+
+/* No comment provided by engineer. */
+"Battery Level" = "Úroveň nabití baterie";
+
+/* No comment provided by engineer. */
+"Battery Plugin Disabled" = "Modul pro baterii je deaktivován";
+
+/* No comment provided by engineer. */
+"Battery Status" = "Stav baterie";
+
+/* No comment provided by engineer. */
+"Can't find your devices here?" = "Nenašli jste zde svá zařízení?";
+
+/* No comment provided by engineer. */
+"Cancel" = "Zrušit";
+
+/* No comment provided by engineer. */
+"Category: %@" = "Kategorie: %@";
+
+/* No comment provided by engineer. */
+"Change System Volume" = "Změnit hlasitost systému";
+
+/* No comment provided by engineer. */
+"Check out the merge requests" = "Podívejte se na žádosti o sloučení";
+
+/* No comment provided by engineer. */
+"Choose App Icon" = "Vyberte ikonu aplikace";
+
+/* No comment provided by engineer. */
+"Chores" = "Chores";
+
+/* No comment provided by engineer. */
+"Classic" = "Classic";
+
+/* No comment provided by engineer. */
+"Clear Cache" = "Vyčistit mezipaměť";
+
+/* No comment provided by engineer. */
+"Clipboard Sync" = "Synchronizace schránky";
+
+/* No comment provided by engineer. */
+"Clipboard: Push & Receive Text" = "Schránka: Odesílání a přijímání textu";
+
+/* No comment provided by engineer. */
+"Configure Devices By IP" = "Nastavit zařízení podle IP adresy";
+
+/* No comment provided by engineer. */
+"Configure Devices by IP:" = "Nastavit zařízení podle IP adresy:";
+
+/* No comment provided by engineer. */
+"Connect" = "Připojit";
+
+/* No comment provided by engineer. */
+"Connected Devices" = "Připojená zařízení";
+
+/* No comment provided by engineer. */
+"Connectivity Report" = "Hlášení připojení";
+
+/* No comment provided by engineer. */
+"Contacts" = "Kontakty";
+
+/* No comment provided by engineer. */
+"Contribute to KDE Connect" = "Přispějte do KDE Connect";
+
+/* No comment provided by engineer. */
+"Contributors" = "Přispěvatelé";
+
+/* No comment provided by engineer. */
+"Control Multimedia Players" = "Ovládání multimediálních přehrávačů";
+
+/* No comment provided by engineer. */
+"Copy path to the folder containing received files" = "Zkopírovat cestu ke složce obsahující přijaté soubory";
+
+/* No comment provided by engineer. */
+"Currently maintained by %@" = "Aktuálně vývoj spravuje %@";
+
+/* No comment provided by engineer. */
+"Currently, the app must stay in the foreground to work properly" = "V současné době musí aplikace zůstat v popředí, aby fungovala správně";
+
+/* No comment provided by engineer. */
+"Cursor Sensitivity" = "Citlivost kurzoru";
+
+/* No comment provided by engineer. */
+"DANGEROUS OPTIONS" = "NEBEZPEČNÉ MOŽNOSTI";
+
+/* No comment provided by engineer. */
+"Dark" = "Tmavé";
+
+/* No comment provided by engineer. */
+"Debug" = "Ladění";
+
+/* No comment provided by engineer. */
+"Debugging device discovery" = "Ladění vyhledávání zařízení";
+
+/* No comment provided by engineer. */
+"Default" = "Výchozí";
+
+/* No comment provided by engineer. */
+"Delete all saved settings and devices. Requires the app to be fully restarted." = "Odstranit všechna uložená nastavení a zařízení. Vyžaduje úplné restartování aplikace.";
+
+/* No comment provided by engineer. */
+"Delete host certificate" = "Smazat certifikát hostitele";
+
+/* No comment provided by engineer. */
+"Delete the host's certificate and re-generate it upon restart. Requires the app to be fully restarted. NOTE: this will make the device unable to connect with previously connected devices. You must unpair this device from the other remote devices and pair them again." = "Smazat certifikát hostitele a po restartu jej znovu vygenerovat. Vyžaduje úplný restart aplikace. POZNÁMKA: V důsledku toho se zařízení nebude moci připojit k zařízením, ke kterým bylo dříve připojeno. U tohoto zařízení musíte zrušit spárování s ostatními vzdálenými zařízeními a znovu je spárovat.";
+
+/* No comment provided by engineer. */
+"Developer" = "Vývojář";
+
+/* No comment provided by engineer. */
+"Device" = "Zařízení";
+
+/* No comment provided by engineer. */
+"Device Discovery" = "Vyhledávání zařízení";
+
+/* No comment provided by engineer. */
+"Device IP" = "IP adresa zařízení";
+
+/* No comment provided by engineer. */
+"Device name" = "Název zařízení";
+
+/* No comment provided by engineer. */
+"Device Name" = "Název zařízení";
+
+/* No comment provided by engineer. */
+"Device Name:" = "Název zařízení:";
+
+/* No comment provided by engineer. */
+"Device Offline" = "Zařízení je offline";
+
+/* No comment provided by engineer. */
+"Device Status" = "Stav zařízení";
+
+/* No comment provided by engineer. */
+"Devices" = "Zařízení";
+
+/* No comment provided by engineer. */
+"Direct Handshake Devices" = "Zařízení s přímým připojením";
+
+/* No comment provided by engineer. */
+"Disable UDP Broadcast" = "Zakázat UDP broadcast";
+
+/* No comment provided by engineer. */
+"Discovered Devices" = "Nalezená zařízení";
+
+/* No comment provided by engineer. */
+"Do Not Pair" = "Nespárovat";
+
+/* No comment provided by engineer. */
+"Donate" = "Přispět";
+
+/* No comment provided by engineer. */
+"Done" = "Hotovo";
+
+/* No comment provided by engineer. */
+"Double tap to activate debugging device discovery" = "Dvojitým klepnutím aktivujte ladění vyhledávání zařízení";
+
+/* No comment provided by engineer. */
+"Enable/Disable Plugins" = "Povolit/zakázat moduly";
+
+/* No comment provided by engineer. */
+"Encryption Info" = "Informace o šifrování";
+
+/* No comment provided by engineer. */
+"Erase saved devices cache" = "Vymazat mezipaměť uložených zařízení";
+
+/* No comment provided by engineer. */
+"Error" = "Chyba";
+
+/* No comment provided by engineer. */
+"Error Occured" = "Došlo k chybě";
+
+/* No comment provided by engineer. */
+"Errors and Faults" = "Chyby a výpadky";
+
+/* No comment provided by engineer. */
+"Exit Presentation" = "Ukončit prezentaci";
+
+/* No comment provided by engineer. */
+"Experimental functionalities" = "Experimentální funkce";
+
+/* No comment provided by engineer. */
+"Failed to Change Icon" = "Změna ikony se nezdařila";
+
+/* No comment provided by engineer. */
+"Failed to receive %lld files" = "Nepodařilo se přijmout %lld souborů";
+
+/* No comment provided by engineer. */
+"Failed to receive from %@" = "Nepodařilo se přijmout od %@";
+
+/* No comment provided by engineer. */
+"Failed to send %lld files" = "Nepodařilo se odeslat %lld souborů";
+
+/* No comment provided by engineer. */
+"Failed to send to %@" = "Nepodařilo se odeslat do %@";
+
+/* No comment provided by engineer. */
+"Fault" = "Chyba";
+
+/* No comment provided by engineer. */
+"Features" = "Vlastnosti";
+
+/* No comment provided by engineer. */
+"File Transfers" = "Přenosy souborů";
+
+/* No comment provided by engineer. */
+"Files" = "Soubory";
+
+/* No comment provided by engineer. */
+"Find My Phone initiated from a remote device" = "Funkce Najít můj telefon spuštěná ze vzdáleného zařízení";
+
+/* No comment provided by engineer. */
+"Find My Phone Mode" = "Režim Najít můj telefon";
+
+/* No comment provided by engineer. */
+"Forget all" = "Zapomenout vše";
+
+/* No comment provided by engineer. */
+"From %@" = "Od %@";
+
+/* No comment provided by engineer. */
+"General" = "Obecné";
+
+/* No comment provided by engineer. */
+"Go FullScreen" = "Na celou obrazovku";
+
+/* No comment provided by engineer. */
+"Haptics Style" = "Haptický styl";
+
+/* Hard haptic feedback level */
+"Heavy" = "Těžký";
+
+/* No comment provided by engineer. */
+"Help" = "Nápověda";
+
+/* No comment provided by engineer. */
+"Hide Haptics Style Selector" = "Skrýt výběr haptických stylů";
+
+/* No comment provided by engineer. */
+"Hide Sensitivity Slider" = "Skrýt posuvník citlivosti";
+
+/* No comment provided by engineer. */
+"I FOUND IT!" = "NAŠEL JSEM TO!";
+
+/* No comment provided by engineer. */
+"If a remembered device is already online but not shown here, try Refresh Discovery." = "Pokud je zapamatované zařízení již připojeno k síti, ale zde se nezobrazuje, zkuste Obnovit vyhledávání.";
+
+/* Please keep the newline at the end for the app layout things correctly. */
+"If KDE Connect is having trouble discovering other devices, you can try a combination of the following solutions:\n\n1. \"Refresh Discovery\" through the %@ menu or pull to refresh the Devices list, on this and the other devices.\n\n2. Make sure the other devices are also running KDE Connect and are connected to the same network as this device.\n\n3. Manually add the other devices through the \"Configure Devices By IP\" option in the %@ menu, and then \"Refresh Discovery.\"\n\n4. Check other solutions on the User Manual, such as configuring the firewalls of the other devices:\n" = "Pokud má KDE Connect potíže s vyhledáváním dalších zařízení, můžete vyzkoušet kombinaci následujících řešení:\n\n1. \"Obnovte vyhledávání\" prostřednictvím nabídky %@ nebo potažením dolů k obnovení seznamu zařízení, a to jak na tomto, tak na ostatních zařízeních.\n\n2. Ujistěte se, že na ostatních zařízeních také běží aplikace KDE Connect a že jsou připojena ke stejné síti jako toto zařízení.\n\n3. Ručně přidejte ostatní zařízení pomocí možnosti \"Nastavit zařízení podle IP adresy\" v nabídce %@ a poté \"Obnovte vyhledávání\".\n\n4. Podívejte se na další řešení v uživatelské příručce, například konfiguraci brán firewall na ostatních zařízeních:\n";
+
+/* No comment provided by engineer. */
+"If there are phantom devices or something just doesn't behave correctly, erasing all saved devices data might fix it. Requires the app to be fully restarted." = "Pokud se objeví fiktivní zařízení nebo se něco nechová správně, může problém vyřešit vymazání všech uložených údajů o zařízeních. Je nutné aplikaci zcela restartovat.";
+
+/* No comment provided by engineer. */
+"In progress" = "Probíhá";
+
+/* No comment provided by engineer. */
+"Incoming Pairing Request" = "Příchozí požadavek na spárování";
+
+/* No comment provided by engineer. */
+"Info" = "Informace";
+
+/* No comment provided by engineer. */
+"Information" = "Informace";
+
+/* No comment provided by engineer. */
+"Initiate Pairing?" = "Chcete zahájit párování?";
+
+/* No comment provided by engineer. */
+"Invalid" = "Neplatný";
+
+/* No comment provided by engineer. */
+"KDE Connect" = "KDE Connect";
+
+/* No comment provided by engineer. */
+"License" = "Licence";
+
+/* Light haptic feedback level */
+"Light" = "Světlý";
+
+/* No comment provided by engineer. */
+"Logs" = "Záznamy";
+
+/* No comment provided by engineer. */
+"Logs for %@" = "Záznamy pro %@";
+
+/* No comment provided by engineer. */
+"Manage received files in the Files app" = "Správa přijatých souborů v aplikaci Soubory";
+
+/* No comment provided by engineer. */
+"Maybe with Apple Notification Center Service (ACNS)" = "Možná pomocí služby Apple Notification Center Service (ACNS)";
+
+/* Medium haptic feedback level */
+"Medium" = "Střední";
+
+/* No comment provided by engineer. */
+"Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "Pohybem prstu po obrazovce můžete pohybovat kurzorem myši. Klepnutím jedním prstem provedete levé kliknutí. Klepnutím dvěma prsty provedete pravé kliknutí. Dlouhým stisknutím aktivujete funkci přetahování. Nebo můžete použít nabídku v pravém horním rohu k přímému odeslání kliknutí.\n\nPřetažením jedním prstem z \"rolovacího kolečka\" nahoře můžete posouvat obsah jak svisle, tak vodorovně. Klepnutím na \"rolovací kolečko\" provedete kliknutí středním tlačítkem.";
+
+/* No comment provided by engineer. */
+"Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "Multiplatformní aplikace, která umožňuje komunikaci mezi vašimi zařízeními (např. mezi telefonem a počítačem)";
+
+/* No comment provided by engineer. */
+"Network Packet Composer" = "Nástroj pro tvorbu síťových paketů";
+
+/* No comment provided by engineer. */
+"Nice" = "Nice";
+
+/* No comment provided by engineer. */
+"No additional devices are discovered on this network." = "V této síti nebyla nalezena žádná další zařízení.";
+
+/* No comment provided by engineer. */
+"No battery detected in device" = "V zařízení nebyla zjištěna žádná baterie";
+
+/* No comment provided by engineer. */
+"No currently connected devices." = "V současné době nejsou připojena žádná zařízení.";
+
+/* No comment provided by engineer. */
+"No device discovered in the current network." = "V aktuální síti nebylo nalezeno žádné zařízení.";
+
+/* No comment provided by engineer. */
+"No matching logs yet" = "Zatím nebyly nalezeny žádné odpovídající záznamy";
+
+/* No comment provided by engineer. */
+"No, Stay Paired" = "Ne, zůstat spárováni";
+
+/* No comment provided by engineer. */
+"Not yet implemented" = "Není implementováno";
+
+/* No comment provided by engineer. */
+"Notice" = "Upozornění";
+
+/* No comment provided by engineer. */
+"Notifications sync" = "Synchronizace upozornění";
+
+/* No comment provided by engineer. */
+"OK" = "OK";
+
+/* No comment provided by engineer. */
+"On-Click Haptic Style" = "Haptický styl při kliknutí";
+
+/* No comment provided by engineer. */
+"Only connected devices with the Share plugin enabled are shown. If a device is missing, pull down or tap Refresh Discovery." = "Zobrazují se pouze připojená zařízení, u nichž je aktivován modul pro sdílení. Pokud nějaké zařízení chybí, rozbalte nabídku nebo klepněte na možnost \"Obnovit vyhledávání\".";
+
+/* Unknown haptic feedback level */
+"Other" = "Jiné";
+
+/* No comment provided by engineer. */
+"Out-App Notification:" = "Upozornění mimo aplikaci:";
+
+/* No comment provided by engineer. */
+"Packet Body" = "Tělo paketu";
+
+/* No comment provided by engineer. */
+"Packet Tag" = "Značka paketu";
+
+/* No comment provided by engineer. */
+"Packet Type" = "Typ paketu";
+
+/* No comment provided by engineer. */
+"Pair" = "Spárovat";
+
+/* No comment provided by engineer. */
+"Pair request from '%@'\nVerification key: %@" = "Požadavek na spárování od '%@'\nOvěřovací klíč: %@";
+
+/* No comment provided by engineer. */
+"Pairing Complete" = "Párování dokončeno";
+
+/* No comment provided by engineer. */
+"Pairing Rejected" = "Párování odmítnuto";
+
+/* No comment provided by engineer. */
+"Pairing Timed Out" = "Vypršela časová lhůta pro párování";
+
+/* No comment provided by engineer. */
+"Pairing with '%@' failed" = "Párování s '%@' selhalo";
+
+/* No comment provided by engineer. */
+"Pairing with '%@' succeeded" = "Párování s '%@' proběhlo úspěšně";
+
+/* No comment provided by engineer. */
+"Peer" = "Protějšek";
+
+/* No comment provided by engineer. */
+"Ping" = "Ping";
+
+/* No comment provided by engineer. */
+"Ping received from a connected device." = "Přijatý ping z připojeného zařízení.";
+
+/* No comment provided by engineer. */
+"Ping!" = "Ping!";
+
+/* No comment provided by engineer. */
+"Playground" = "Hřiště";
+
+/* No comment provided by engineer. */
+"Plugin Settings" = "Nastavení modulů";
+
+/* No comment provided by engineer. */
+"Plugins If Reachable" = "Moduly, pokud jsou dostupné";
+
+/* No comment provided by engineer. */
+"Pointer Sensitivity" = "Citlivost ukazatele";
+
+/* No comment provided by engineer. */
+"Preparing Media…" = "Připravují se média…";
+
+/* No comment provided by engineer. */
+"Presentation remote" = "Ovladač prezentace";
+
+/* No comment provided by engineer. */
+"Preview: " = "Náhled: ";
+
+/* No comment provided by engineer. */
+"Previously connected devices will appear here." = "Zde se zobrazí zařízení, ke kterým jste se již dříve připojili.";
+
+/* No comment provided by engineer. */
+"Push Local Clipboard" = "Odeslat obsah místní schránky";
+
+/* No comment provided by engineer. */
+"Reason: %@" = "Důvod: %@";
+
+/* No comment provided by engineer. */
+"Received photos and videos will be saved to the Files app because you can't grant us access to your photo library." = "Přijaté fotografie a videa se uloží do aplikace Soubory, protože nám nemůžete udělit přístup k vaší knihovně fotografií.";
+
+/* No comment provided by engineer. */
+"Receiving" = "Přijímání";
+
+/* No comment provided by engineer. */
+"Receiving file %lld of %lld" = "Příjem souboru %lld z %lld";
+
+/* No comment provided by engineer. */
+"Refresh Discovery" = "Obnovit vyhledávání";
+
+/* No comment provided by engineer. */
+"Remembered Devices" = "Zapamatovaná zařízení";
+
+/* No comment provided by engineer. */
+"Remote Browse Files" = "Procházení vzdálených souborů";
+
+/* No comment provided by engineer. */
+"Remote Input" = "Vzdálený vstup";
+
+/* No comment provided by engineer. */
+"Remote Mouse and Keyboard Control" = "Vzdálené ovládání myši a klávesnice";
+
+/* No comment provided by engineer. */
+"Report Bug" = "Nahlásit chybu";
+
+/* No comment provided by engineer. */
+"Request to pair with '%@'" = "Požadavek na spárování s '%@'";
+
+/* No comment provided by engineer. */
+"Restart Discovery" = "Restartovat vyhledávání";
+
+/* Rigid haptic feedback level */
+"Rigid" = "Rigid";
+
+/* No comment provided by engineer. */
+"Ring Device" = "Prozvonit zařízení";
+
+/* No comment provided by engineer. */
+"Ring/Find My Phone" = "Prozvonit/Najít můj telefon";
+
+/* No comment provided by engineer. */
+"Rounded Rectangle" = "Zaoblený pravoúhelník";
+
+/* No comment provided by engineer. */
+"Run Command" = "Spustit příkaz";
+
+/* No comment provided by engineer. */
+"Save photos to the photo library" = "Uložit fotografie do fotogalerie";
+
+/* No comment provided by engineer. */
+"Save videos to the photo library" = "Uložit videa do fotogalerie";
+
+/* No comment provided by engineer. */
+"Select a device from the Devices list to start." = "Nejprve vyberte zařízení ze seznamu.";
+
+/* No comment provided by engineer. */
+"Send" = "Odeslat";
+
+/* No comment provided by engineer. */
+"Send %lld file(s) to" = "Odeslat %lld soubor(ů) do";
+
+/* No comment provided by engineer. */
+"Send Double Left Click" = "Odeslat dvojité kliknutí levým tlačítkem";
+
+/* No comment provided by engineer. */
+"Send Files" = "Odeslat soubory";
+
+/* No comment provided by engineer. */
+"Send Left Hold" = "Odeslat podržení levého tlačítka";
+
+/* No comment provided by engineer. */
+"Send Middle Click" = "Poslat kliknutí prostředním tlačítkem";
+
+/* No comment provided by engineer. */
+"Send Photos and Videos" = "Odeslat fotografie a videa";
+
+/* No comment provided by engineer. */
+"Send Ping" = "Poslat ping";
+
+/* No comment provided by engineer. */
+"Send Right Click" = "Poslat kliknutí pravým tlačítkem";
+
+/* No comment provided by engineer. */
+"Send Single Left Click" = "Odeslat jedno kliknutí levým tlačítkem";
+
+/* No comment provided by engineer. */
+"Sending" = "Odesílání";
+
+/* No comment provided by engineer. */
+"Sending file %lld of %lld" = "Odesílání souboru %lld z %lld";
+
+/* No comment provided by engineer. */
+"Settings" = "Nastavení";
+
+/* No comment provided by engineer. */
+"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "Otisk SHA256 certifikátu vašeho zařízení je:\n%@\n\nOtisk SHA256 certifikátu vzdáleného zařízení je: \n%@";
+
+/* No comment provided by engineer. */
+"Share" = "Sdílet";
+
+/* No comment provided by engineer. */
+"Share: Receive File, Text, and URL" = "Sdílení: Přijmout soubor, text a URL";
+
+/* No comment provided by engineer. */
+"Share: Send File" = "Sdílení: Odeslat soubor";
+
+/* No comment provided by engineer. */
+"Share: Send Text & URL" = "Sdílení: Odeslat text a URL";
+
+/* No comment provided by engineer. */
+"Share/File Transfer" = "Sdílení/Přenos souboru";
+
+/* No comment provided by engineer. */
+"Show Haptics Style Selector" = "Zobrazit výběr haptických stylů";
+
+/* No comment provided by engineer. */
+"Show Received Files in Finder" = "Zobrazit přijaté soubory ve Finderu";
+
+/* No comment provided by engineer. */
+"Show Sensitivity Slider" = "Zobrazit posuvník citlivosti";
+
+/* No comment provided by engineer. */
+"Slideshow Remote" = "Dálkové ovládání prezentace";
+
+/* Soft haptic feedback level */
+"Soft" = "Jemně";
+
+/* No comment provided by engineer. */
+"Source Code" = "Zdrojový kód";
+
+/* No comment provided by engineer. */
+"Status" = "Stav";
+
+/* No comment provided by engineer. */
+"Supported" = "Podporováno";
+
+/* No comment provided by engineer. */
+"System Default" = "Výchozí systémový";
+
+/* No comment provided by engineer. */
+"Tap to start pairing" = "Klepnutím spustíte párování";
+
+/* No comment provided by engineer. */
+"Telephony: SMS/Call Sync" = "Telefon: Synchronizace SMS a hovorů";
+
+/* No comment provided by engineer. */
+"The name of the device as recognized by KDE Connect" = "Název zařízení, jak jej rozpoznává aplikace KDE Connect";
+
+/* No comment provided by engineer. */
+"The options above are irreversible and require a complete app restart to take effect." = "Výše uvedené možnosti nelze vrátit zpět a k jejich uplatnění je nutné aplikaci zcela restartovat.";
+
+/* No comment provided by engineer. */
+"There are no commands registered" = "Nejsou registrovány žádné příkazy";
+
+/* No comment provided by engineer. */
+"These should be handled automatically, but you may manually perform some in case if they are not." = "Tyto úkony by měly být provedeny automaticky, ale v případě, že se tak nestane, můžete některé z nich provést ručně.";
+
+/* No comment provided by engineer. */
+"These should work with little to no issues" = "To by mělo fungovat bez větších problémů, případně zcela bez problémů";
+
+/* No comment provided by engineer. */
+"Third-Party Libraries" = "Knihovny třetích stran";
+
+/* No comment provided by engineer. */
+"This is likely not possible to implement on iOS" = "To se na iOS pravděpodobně nedá realizovat";
+
+/* No comment provided by engineer. */
+"Through the system share sheet" = "Prostřednictvím nabídky sdílení v systému";
+
+/* No comment provided by engineer. */
+"To %@" = "Pro %@";
+
+/* No comment provided by engineer. */
+"To connect to remembered devices, make sure they are connected to the same network as this device." = "Chcete-li se připojit k uloženým zařízením, ujistěte se, že jsou připojena ke stejné síti jako toto zařízení.";
+
+/* No comment provided by engineer. */
+"Toggle Keyboard" = "Přepnout klávesnici";
+
+/* No comment provided by engineer. */
+"Troubleshooting" = "Řešení problémů";
+
+/* No comment provided by engineer. */
+"Unpair" = "Zrušit párování";
+
+/* No comment provided by engineer. */
+"Unpair with %@?" = "Zrušit spárování s %@?";
+
+/* No comment provided by engineer. */
+"Unpair With Device?" = "Zrušit spárování se zařízením?";
+
+/* Filename to use for an unnamed file */
+"untitled" = "nepojmenovaný";
+
+/* No comment provided by engineer. */
+"Valid" = "Platný";
+
+/* No comment provided by engineer. */
+"Verification key: %@" = "Ověřovací klíč: %@";
+
+/* No comment provided by engineer. */
+"Version: %@ (%@)" = "Verze: %@ (%@)";
+
+/* No comment provided by engineer. */
+"Waiting for %lld other files to start transferring" = "Čeká se na zahájení přenosu %lld dalších souborů";
+
+/* No comment provided by engineer. */
+"Waiting for a device to connect…" = "Čeká se na připojení zařízení…";
+
+/* No comment provided by engineer. */
+"Waiting for logs..." = "Čeká se na záznamy...";
+
+/* No comment provided by engineer. */
+"Waiting to send" = "Čeká se na odeslání";
+
+/* No comment provided by engineer. */
+"Website" = "Webová stránka";
+
+/* No comment provided by engineer. */
+"Wiki & User Manual" = "Wiki a uživatelská příručka";
+
+/* No comment provided by engineer. */
+"Yes, Unpair" = "Ano, zrušit párování";
+
+/* No comment provided by engineer. */
+"You can add new commands in the KDE Connect System Settings" = "Nové příkazy můžete přidat v nastavení systému KDE Connect";
+
+/* No comment provided by engineer. */
+"You can enable or disable Plugins individually. Some Plugins have their own specific settings that can be found in their respective Views." = "Moduly můžete zapínat nebo vypínat jednotlivě. Některé moduly mají svá vlastní specifická nastavení, která najdete v příslušných zobrazeních.";
+

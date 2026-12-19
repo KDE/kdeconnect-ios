@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ et %lld autres fichiers";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "%@ pour iOS";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© Communauté de KDE et personnes contributrices";
 
 /* No comment provided by engineer. */
@@ -86,6 +83,9 @@
 "Category: %@" = "Catégorie : %@";
 
 /* No comment provided by engineer. */
+"Change System Volume" = "Modifier le volume du système";
+
+/* No comment provided by engineer. */
 "Check out the merge requests" = "Consultez les demandes de fusion";
 
 /* No comment provided by engineer. */
@@ -105,9 +105,6 @@
 
 /* No comment provided by engineer. */
 "Clipboard: Push & Receive Text" = "Presse-papier : envoyer et recevoir du texte";
-
-/* No comment provided by engineer. */
-"Clipboard: Sync" = "Presse-papier : synchroniser";
 
 /* No comment provided by engineer. */
 "Configure Devices By IP" = "Configurer les périphériques par leurs adresses IP";
@@ -134,6 +131,9 @@
 "Contributors" = "Contributeurs";
 
 /* No comment provided by engineer. */
+"Control Multimedia Players" = "Contrôle des lecteurs multimédia";
+
+/* No comment provided by engineer. */
 "Copy path to the folder containing received files" = "Copier l'emplacement du dossier contenant les fichiers reçus";
 
 /* No comment provided by engineer. */
@@ -153,9 +153,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "Déboguer";
-
-/* No comment provided by engineer. */
-"Debug mode" = "Mode de débogage";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "Débogage de la recherche de périphériques";
@@ -212,9 +209,6 @@
 "Discovered Devices" = "Périphériques trouvés";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "Recherche & Association";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "Ne pas associer";
 
 /* No comment provided by engineer. */
@@ -222,9 +216,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "Terminé";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "Tapotez deux fois l'activation du mode de débogage";
 
 /* No comment provided by engineer. */
 "Double tap to activate debugging device discovery" = "Tapotez deux fois pour activer le débogage de la recherche de périphériques";
@@ -279,9 +270,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "Fichiers";
-
-/* No comment provided by engineer. */
-"Find My Device" = "Localiser mon périphérique";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "Localisation de mon téléphone démarrée à partir d'un périphérique distant";
@@ -344,31 +332,16 @@
 "Initiate Pairing?" = "Lancer l'association ?";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "Intégration avec les raccourcis de Siri";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "L'intégration avec la feuille de partage du système est en cours de développement.";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "Internationalisation et localisation";
-
-/* No comment provided by engineer. */
 "Invalid" = "Non valable";
 
 /* No comment provided by engineer. */
 "KDE Connect" = "KDEConnect";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "Clavier : contrôle à distance";
-
-/* No comment provided by engineer. */
 "License" = "Licence";
 
 /* Light haptic feedback level */
 "Light" = "Léger";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "Écran de verrouillage : contrôle à distance";
 
 /* No comment provided by engineer. */
 "Logs" = "Journaux";
@@ -380,25 +353,13 @@
 "Manage received files in the Files app" = "Gérer les fichiers reçus dans l'application « Fichiers »";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "Peut ne pas fonctionner avec KDEConnect pour Windows";
-
-/* No comment provided by engineer. */
-"Maybe through URL Scheme and integration with Siri Shortcuts" = "Peut-être grâce au schéma d'URL et à l'intégration avec des raccourcis de Siri";
-
-/* No comment provided by engineer. */
 "Maybe with Apple Notification Center Service (ACNS)" = "Peut-être avec le service du centre de notifications de Apple (ACNS, Apple Notification Center Service)";
 
 /* Medium haptic feedback level */
 "Medium" = "Moyen";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "Souris : contrôle à distance";
-
-/* No comment provided by engineer. */
 "Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "Déplacez un doigt sur l'écran pour déplacer le pointeur de souris. Tapotez avec un doigt pour réaliser un clic gauche. Tapotez avec deux doigts pour réaliser un clic droit. Veuillez utilisez une longue pression pour activer le glisser-déposer. Ou vous pouvez utiliser le menu en haut à droite pour envoyer directement des clics.\n\nFaites un glisser avec un doigt à partir de la « molette de défilement » ci-dessus pour effectuer un défilement verticale et horizontal. Tapotez la « molette de défilement » pour effectuer le clic central.";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS : contrôle de média à distance et réponse";
 
 /* No comment provided by engineer. */
 "Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "Application multi-plate-forme permettant à vos périphériques de communiquer entre eux (Par exemple, votre téléphone et votre ordinateur)";
@@ -434,10 +395,7 @@
 "Notice" = "Remarque";
 
 /* No comment provided by engineer. */
-"Notification: Receive from Others" = "Notification : réception des autres";
-
-/* No comment provided by engineer. */
-"Notification: Retrieve by Others" = "Notification : extraction par d'autres";
+"Notifications sync" = "Synchronisation des notifications";
 
 /* No comment provided by engineer. */
 "OK" = "Ok";
@@ -494,9 +452,6 @@
 "Ping!" = "Ping !";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma Bigscreen";
-
-/* No comment provided by engineer. */
 "Playground" = "Terrain de jeu";
 
 /* No comment provided by engineer. */
@@ -512,7 +467,7 @@
 "Preparing Media…" = "Préparation du média…";
 
 /* No comment provided by engineer. */
-"Presenter: Control Remote" = "Présentateur : contrôle à distance";
+"Presentation remote" = "Télécommande de présentation";
 
 /* No comment provided by engineer. */
 "Preview: " = "Aperçu :";
@@ -542,7 +497,13 @@
 "Remembered Devices" = "Périphériques mémorisés";
 
 /* No comment provided by engineer. */
+"Remote Browse Files" = "Naviguer dans les fichiers à distance";
+
+/* No comment provided by engineer. */
 "Remote Input" = "Saisie à distance";
+
+/* No comment provided by engineer. */
+"Remote Mouse and Keyboard Control" = "Contrôle à distance de la souris et du clavier";
 
 /* No comment provided by engineer. */
 "Report Bug" = "Signaler un bogue";
@@ -569,19 +530,10 @@
 "Run Command" = "Exécuter la commande";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "Exécuter la commande : demande";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "Exécuter la commande : réponse";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "Enregistrer des photos dans la photothèque";
 
 /* No comment provided by engineer. */
 "Save videos to the photo library" = "Enregistrer des vidéos dans la photothèque";
-
-/* No comment provided by engineer. */
-"Screensaver: Inhibit Remote" = "Économiseur d'écran : inhibition de la télécommande";
 
 /* No comment provided by engineer. */
 "Select a device from the Devices list to start." = "Sélectionnez un périphérique dans la liste « Périphériques » pour démarrer.";
@@ -621,9 +573,6 @@
 
 /* No comment provided by engineer. */
 "Settings" = "Configuration";
-
-/* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP : accéder à distance et démarrer un serveur de fichiers";
 
 /* No comment provided by engineer. */
 "SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "L'empreinte « SHA256 » du certificat de votre périphérique est :\n%@\n\nL'empreinte digitale « SHA256 » du certificat du périphérique distant est la suivante : \n%@";
@@ -668,12 +617,6 @@
 "System Default" = "Système par défaut";
 
 /* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "Volume du système : contrôle à distance et réponse";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "Prendre une photo : réponse";
-
-/* No comment provided by engineer. */
 "Tap to start pairing" = "Tapotez pour commencer l'association";
 
 /* No comment provided by engineer. */
@@ -711,12 +654,6 @@
 
 /* No comment provided by engineer. */
 "Troubleshooting" = "Dépannage";
-
-/* No comment provided by engineer. */
-"Trusted Networks" = "Réseaux de confiance";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "Thème inconnu";
 
 /* No comment provided by engineer. */
 "Unpair" = "Dissocier";

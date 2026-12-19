@@ -8,9 +8,6 @@
 "**KDE Connect** for iOS" = "**KDE Connect** für iOS";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "%@ für iOS";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© KDE-Gemeinschaft & Mitwirkende";
 
 /* No comment provided by engineer. */
@@ -71,9 +68,6 @@
 "Clipboard Sync" = "Synchronisierung der Zwischenablage";
 
 /* No comment provided by engineer. */
-"Clipboard: Sync" = "Zwischenablage: Synchronisieren";
-
-/* No comment provided by engineer. */
 "Connect" = "Verbinden";
 
 /* No comment provided by engineer. */
@@ -122,9 +116,6 @@
 "Devices" = "Geräte";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "Erkennung & Kopplung";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "Nicht koppeln";
 
 /* No comment provided by engineer. */
@@ -132,9 +123,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "Fertig";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "Doppelt tippen, um den Fehlersuchmodus zu aktivieren";
 
 /* No comment provided by engineer. */
 "Encryption Info" = "Verschlüsselungsinformationen";
@@ -156,9 +144,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "Dateien";
-
-/* No comment provided by engineer. */
-"Find My Device" = "Mein Gerät suchen";
 
 /* No comment provided by engineer. */
 "Forget all" = "Alles vergessen";
@@ -242,13 +227,13 @@
 "Pairing with '%@' succeeded" = "Kopplung mit „%@“ erfolgreich";
 
 /* No comment provided by engineer. */
+"Peer" = "Gegenstelle";
+
+/* No comment provided by engineer. */
 "Ping" = "Ping";
 
 /* No comment provided by engineer. */
 "Ping!" = "Ping!";
-
-/* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma Bigscreen";
 
 /* No comment provided by engineer. */
 "Plugin Settings" = "Moduleinstellungen";
@@ -323,6 +308,9 @@
 "Settings" = "Einstellungen";
 
 /* No comment provided by engineer. */
+"Share" = "Teilen";
+
+/* No comment provided by engineer. */
 "Share: Receive File, Text, and URL" = "Teilen: Datei, Text und Adresse (URL) empfangen";
 
 /* No comment provided by engineer. */
@@ -350,16 +338,16 @@
 "Tap to start pairing" = "Tippen, um Kopplung zu beginnen";
 
 /* No comment provided by engineer. */
-"To %@" = "An &@";
+"There are no commands registered" = "Es sind keine Befehle eingerichtet";
+
+/* No comment provided by engineer. */
+"To %@" = "An %@";
 
 /* No comment provided by engineer. */
 "Toggle Keyboard" = "Tastatur umschalten";
 
 /* No comment provided by engineer. */
 "Troubleshooting" = "Problembeseitigung";
-
-/* No comment provided by engineer. */
-"Trusted Networks" = "Vertrauenswürdige Netzwerke";
 
 /* No comment provided by engineer. */
 "Unpair" = "Entkoppeln";
@@ -390,4 +378,7 @@
 
 /* No comment provided by engineer. */
 "Yes, Unpair" = "Ja, entkoppeln";
+
+/* No comment provided by engineer. */
+"You can add new commands in the KDE Connect System Settings" = "Sie können in den Systemeinstellungen für KDE Connect neue Befehle hinzufügen";
 

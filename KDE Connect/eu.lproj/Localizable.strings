@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ eta beste %lld fitxategi";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "iOSerako %@";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© KDE komunitatea eta kolaboratzaileak";
 
 /* No comment provided by engineer. */
@@ -107,9 +104,6 @@
 "Clipboard: Push & Receive Text" = "Arbela: testua bidali eta jaso";
 
 /* No comment provided by engineer. */
-"Clipboard: Sync" = "Arbela: sinkronizatu";
-
-/* No comment provided by engineer. */
 "Configure Devices By IP" = "Gailuak IP bidez konfiguratu";
 
 /* No comment provided by engineer. */
@@ -153,9 +147,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "Arazketa";
-
-/* No comment provided by engineer. */
-"Debug mode" = "Arazketa-modua";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "Gailuak aurkitzeko prozesua araztea";
@@ -212,9 +203,6 @@
 "Discovered Devices" = "Aurkitutako gailuak";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "Gailuak aurkitzea eta parekatzea";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "Ez parekatu";
 
 /* No comment provided by engineer. */
@@ -222,9 +210,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "Eginda";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "Arazketa-modua aktibatzeko, tak bikoitza egin";
 
 /* No comment provided by engineer. */
 "Double tap to activate debugging device discovery" = "Gailuak aurkitzeko prozesuaren arazketa aktibatzeko, tak bikoitza egin";
@@ -279,9 +264,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "Fitxategiak";
-
-/* No comment provided by engineer. */
-"Find My Device" = "Nire gailua bilatu";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "Urruneko gailu batetik nire telefonoa bilatzeko funtzioa abiarazi da";
@@ -344,31 +326,16 @@
 "Initiate Pairing?" = "Parekatzea hasi?";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "Siriren lasterbideekin integratzea";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "Sistemaren partekatze-panelarekin integratzea garatzen ari dira";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "Nazioartekotzea eta lokalizazioa";
-
-/* No comment provided by engineer. */
 "Invalid" = "Baliogabea";
 
 /* No comment provided by engineer. */
 "KDE Connect" = "KDE Connect";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "Teklatua: urruneko gailua kontrolatu";
-
-/* No comment provided by engineer. */
 "License" = "Lizentzia";
 
 /* Light haptic feedback level */
 "Light" = "Arina";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "Giltzatze-pantaila: urruneko gailua kontrolatu";
 
 /* No comment provided by engineer. */
 "Logs" = "Egunkariak";
@@ -380,25 +347,13 @@
 "Manage received files in the Files app" = "Jasotako fitxategiak Fitxategiak aplikazioan kudeatu";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "Baliteke Windowserako KDE Connectekin ez ibiltzea";
-
-/* No comment provided by engineer. */
-"Maybe through URL Scheme and integration with Siri Shortcuts" = "Agian URL eskema erabiliz eta Siriren lasterbideekin integratuz";
-
-/* No comment provided by engineer. */
 "Maybe with Apple Notification Center Service (ACNS)" = "Agian Apple Notification Center Service (ANCS) erabiliz";
 
 /* Medium haptic feedback level */
 "Medium" = "Ertaina";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "Sagua: urruneko gailua kontrolatu";
-
-/* No comment provided by engineer. */
 "Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "Saguaren kurtsorea mugitzeko, hatz bat pantailan mugitu. Ezkerreko klik egiteko, hatz batekin tak egin. Eskuineko klik egiteko, bi hatzekin tak egin. Arrastatu eta jaregitea aktibatzeko, luze sakatu. Edo, klikak zuzenean bidaltzeko, goiko eskuineko menua erabili.\n\nBertikalki zein horizontalki kiribiltzeko, goiko «Kiribiltze-gurpila» elementutik abiatuta hatz batekin arrastatu. Erdiko klik egiteko, «Kiribiltze-gurpila» elementuan tak egin.";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS: urruneko media kontrolatu eta erantzun";
 
 /* No comment provided by engineer. */
 "Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "Zure gailuak (telefonoa eta ordenagailua adibidez) elkarrekin komunikatzea ahalbidetzen duen plataforma anitzeko aplikazioa";
@@ -432,12 +387,6 @@
 
 /* No comment provided by engineer. */
 "Notice" = "Oharpena";
-
-/* No comment provided by engineer. */
-"Notification: Receive from Others" = "Jakinarazpena: besteengandik jaso";
-
-/* No comment provided by engineer. */
-"Notification: Retrieve by Others" = "Jakinarazpena: besteek berreskuratu";
 
 /* No comment provided by engineer. */
 "OK" = "Ados";
@@ -494,9 +443,6 @@
 "Ping!" = "Ping!";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma Bigscreen";
-
-/* No comment provided by engineer. */
 "Playground" = "Probalekua";
 
 /* No comment provided by engineer. */
@@ -510,9 +456,6 @@
 
 /* No comment provided by engineer. */
 "Preparing Media…" = "Media prestatzen…";
-
-/* No comment provided by engineer. */
-"Presenter: Control Remote" = "Aurkezlea: urruneko gailua kontrolatu";
 
 /* No comment provided by engineer. */
 "Preview: " = "Aurreikuspegia: ";
@@ -569,19 +512,10 @@
 "Run Command" = "Komandoa exekutatu";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "Komandoa exekutatu: eskatu";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "Komandoa exekutatu: erantzun";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "Argazkiak argazki-liburutegian gorde";
 
 /* No comment provided by engineer. */
 "Save videos to the photo library" = "Bideoak argazki-liburutegian gorde";
-
-/* No comment provided by engineer. */
-"Screensaver: Inhibit Remote" = "Pantaila-babeslea: urruneko gailuan aktibatzea eragotzi";
 
 /* No comment provided by engineer. */
 "Select a device from the Devices list to start." = "Hasteko, «Gailuak» zerrendako gailu bat hautatu.";
@@ -621,9 +555,6 @@
 
 /* No comment provided by engineer. */
 "Settings" = "Ezarpenak";
-
-/* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP: urruneko gailuaren fitxategi-sistema atzitu eta fitxategi-zerbitzaria abiarazi";
 
 /* No comment provided by engineer. */
 "SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "Zure gailuaren ziurtagiriaren SHA256 hatz-marka:\n%@\n\nUrruneko gailuaren ziurtagiriaren SHA256 hatz-marka: \n%@";
@@ -668,12 +599,6 @@
 "System Default" = "Sistemako lehenetsia";
 
 /* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "Sistemaren bolumena: urruneko gailuarena kontrolatu eta erantzun";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "Argazkia atera: erantzun";
-
-/* No comment provided by engineer. */
 "Tap to start pairing" = "Parekatzen hasteko, tak egin";
 
 /* No comment provided by engineer. */
@@ -711,12 +636,6 @@
 
 /* No comment provided by engineer. */
 "Troubleshooting" = "Arazoak konpontzea";
-
-/* No comment provided by engineer. */
-"Trusted Networks" = "Konfiantzazko sareak";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "Gai ezezaguna";
 
 /* No comment provided by engineer. */
 "Unpair" = "Parekatzea desegin";

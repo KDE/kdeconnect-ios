@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ و %lld ملفات أخرى";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "%@ لنظام آي أو إس";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© مجتمع كيدي والمساهمون";
 
 /* No comment provided by engineer. */
@@ -86,6 +83,9 @@
 "Category: %@" = "الفئة: %@";
 
 /* No comment provided by engineer. */
+"Change System Volume" = "غيّر حجم صوت النظام";
+
+/* No comment provided by engineer. */
 "Check out the merge requests" = "تحقق من طلبات الدمج";
 
 /* No comment provided by engineer. */
@@ -105,9 +105,6 @@
 
 /* No comment provided by engineer. */
 "Clipboard: Push & Receive Text" = "الحافظة: دفع واستلام النصوص";
-
-/* No comment provided by engineer. */
-"Clipboard: Sync" = "الحافظة: مزامنة";
 
 /* No comment provided by engineer. */
 "Configure Devices By IP" = "اضبط الأجهزة بـ IP";
@@ -134,6 +131,9 @@
 "Contributors" = "المساهمون";
 
 /* No comment provided by engineer. */
+"Control Multimedia Players" = "تحكم بمشغلات وسائط";
+
+/* No comment provided by engineer. */
 "Copy path to the folder containing received files" = "انسخ المسار إلى المجلد الذي يحتوي على الملفات المستلمة";
 
 /* No comment provided by engineer. */
@@ -153,9 +153,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "نقّح";
-
-/* No comment provided by engineer. */
-"Debug mode" = "وضع التنقيح";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "تنقيح اكتشاف الأجهزة";
@@ -212,9 +209,6 @@
 "Discovered Devices" = "الأجهزة المكتشفة";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "الاكتشاف والاقتران";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "لا تقرن";
 
 /* No comment provided by engineer. */
@@ -222,9 +216,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "تمّ";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "انقر مرتين لتفعيل وضع التنقيح";
 
 /* No comment provided by engineer. */
 "Double tap to activate debugging device discovery" = "انقر مرتين لتفعيل تنقيح اكتشاف الأجهزة";
@@ -279,9 +270,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "الملفات";
-
-/* No comment provided by engineer. */
-"Find My Device" = "اعثر على جهازك";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "بُدئ وضع العثور على هاتفِي من جهاز بعيد";
@@ -344,31 +332,16 @@
 "Initiate Pairing?" = "أتبدأ الاقتران؟";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "التكامل مع اختصارات Siri";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "التكامل مع ورقة المشاركة للنظام قيد التطوير";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "التدويل والتوطين";
-
-/* No comment provided by engineer. */
 "Invalid" = "غير صالح";
 
 /* No comment provided by engineer. */
 "KDE Connect" = "جسر كِيدِي";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "لوحة المفاتيح: التحكم البعيد";
-
-/* No comment provided by engineer. */
 "License" = "الرخصة";
 
 /* Light haptic feedback level */
 "Light" = "فاتح";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "شاشة القفل: التحكم البعيد";
 
 /* No comment provided by engineer. */
 "Logs" = "سجلّات";
@@ -380,25 +353,13 @@
 "Manage received files in the Files app" = "أدر الملفات المستلمة في تطبيق الملفات";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "قد لا يعمل مع جسر كيدي لنظام ويندوز";
-
-/* No comment provided by engineer. */
-"Maybe through URL Scheme and integration with Siri Shortcuts" = "ربما من خلال مخطّط URL والتكامل مع اختصارات Siri";
-
-/* No comment provided by engineer. */
 "Maybe with Apple Notification Center Service (ACNS)" = "ربما باستخدام خدمة مركز إشعارات أبل (ACNS)";
 
 /* Medium haptic feedback level */
 "Medium" = "متوسط";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "الفأرة: التحكم البعيد";
-
-/* No comment provided by engineer. */
 "Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "حرّك إصبعاً على الشاشة لتحريك مؤشر الفأرة. انقر بإصبع واحد للنقر باليسار. انقر بإصبعين للنقر باليمين. استخدم الضغط الطويل لتفعيل السحب والإفلات. أو استخدم القائمة في الأعلى على اليمين لإرسال النقرات مباشرة.\n\nاسحب بإصبع واحد من ”عجلة التمرير“ أعلاه للتمرير عمودياً وأفقياً. انقر على ”عجلة التمرير“ للنقر بالوسط.";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS: التحكم بالوسائط البعيدة والاستجابة";
 
 /* No comment provided by engineer. */
 "Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "تطبيق متعدد المنصات يتيح لأجهزتك التواصل (مثل هاتفك وحاسوبك)";
@@ -434,16 +395,16 @@
 "Notice" = "إخطار";
 
 /* No comment provided by engineer. */
-"Notification: Receive from Others" = "الإشعار: الاستلام من الآخرين";
-
-/* No comment provided by engineer. */
-"Notification: Retrieve by Others" = "الإشعار: الاسترداد بواسطة الآخرين";
+"Notifications sync" = "مزامنة الإشعارات";
 
 /* No comment provided by engineer. */
 "OK" = "حسنًا";
 
 /* No comment provided by engineer. */
 "On-Click Haptic Style" = "نمط الاستجابة اللمسية عند النقر";
+
+/* No comment provided by engineer. */
+"Only connected devices with the Share plugin enabled are shown. If a device is missing, pull down or tap Refresh Discovery." = "لا تظهر سوى الأجهزة المتصلة التي تم تمكين المكون الإضافي «شارك» عليها. إذا كان هناك جهاز مفقود، فافتح القائمة المنسدلة أو انقر على «تحديث عملية الكشف».";
 
 /* Unknown haptic feedback level */
 "Other" = "أخرى";
@@ -494,9 +455,6 @@
 "Ping!" = "وخزة!";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "بلازما الشاشة الكبيرة";
-
-/* No comment provided by engineer. */
 "Playground" = "ملعب";
 
 /* No comment provided by engineer. */
@@ -512,7 +470,7 @@
 "Preparing Media…" = "يُعد الوسائط…";
 
 /* No comment provided by engineer. */
-"Presenter: Control Remote" = "عارض العروض التقديمية: التحكم البعيد";
+"Presentation remote" = "تحكم عن بعد بالعروض التقديمية";
 
 /* No comment provided by engineer. */
 "Preview: " = "معاينة: ";
@@ -542,7 +500,13 @@
 "Remembered Devices" = "الأجهزة المتذكَّرة";
 
 /* No comment provided by engineer. */
+"Remote Browse Files" = "تصفّح الملفّات عن بُعد";
+
+/* No comment provided by engineer. */
 "Remote Input" = "الإدخال البعيد";
+
+/* No comment provided by engineer. */
+"Remote Mouse and Keyboard Control" = "التحكم عن بُعد بالفأرة ولوحة المفاتيح";
 
 /* No comment provided by engineer. */
 "Report Bug" = "أبلغ عن علة";
@@ -569,25 +533,19 @@
 "Run Command" = "شغّل أمرًا";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "تشغيل أمر: طلب";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "تشغيل أمر: استجابة";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "احفظ الصور في مكتبة الصور";
 
 /* No comment provided by engineer. */
 "Save videos to the photo library" = "احفظ المقاطع في مكتبة الصور";
 
 /* No comment provided by engineer. */
-"Screensaver: Inhibit Remote" = "حافظة الشاشة: منع التحكم البعيد";
-
-/* No comment provided by engineer. */
 "Select a device from the Devices list to start." = "اختر جهازاً من قائمة الأجهزة للبدء.";
 
 /* No comment provided by engineer. */
 "Send" = "أرسل";
+
+/* No comment provided by engineer. */
+"Send %lld file(s) to" = "أرسل %lld ملفًا إلى";
 
 /* No comment provided by engineer. */
 "Send Double Left Click" = "أرسل نقرة مزدوجة باليسار";
@@ -623,10 +581,10 @@
 "Settings" = "إعدادات";
 
 /* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP: الوصول البعيد وبدء خادوم الملفات";
+"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "بصمة SHA256 لشهادة جهازك هي:\n%@\n\nبصمة SHA256 لشهادة الجهاز البعيد هي:\n%@";
 
 /* No comment provided by engineer. */
-"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "بصمة SHA256 لشهادة جهازك هي:\n%@\n\nبصمة SHA256 لشهادة الجهاز البعيد هي:\n%@";
+"Share" = "شارك";
 
 /* No comment provided by engineer. */
 "Share: Receive File, Text, and URL" = "المشاركة: استلام ملف ونصف ورابط";
@@ -668,12 +626,6 @@
 "System Default" = "مبدئي النظام";
 
 /* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "مستوى صوت النظام: التحكم البعيد والاستجابة";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "التقاط صورة: استجابة";
-
-/* No comment provided by engineer. */
 "Tap to start pairing" = "انقر لبدء الاقتران";
 
 /* No comment provided by engineer. */
@@ -684,6 +636,9 @@
 
 /* No comment provided by engineer. */
 "The options above are irreversible and require a complete app restart to take effect." = "الخيارات أعلاه لا يمكن التراجع عنها وتتطلب إعادة تشغيل كاملة للتطبيق لتطبيقا.";
+
+/* No comment provided by engineer. */
+"There are no commands registered" = "لا يوجد أوامر مسجلة";
 
 /* No comment provided by engineer. */
 "These should be handled automatically, but you may manually perform some in case if they are not." = "ينبغي التعامل مع هذه آلياً، ولكن يمكنك إجراء بعضها يدوياً إذا لم تُعالج.";
@@ -713,12 +668,6 @@
 "Troubleshooting" = "استكشاف الأخطاء وإصلاحها";
 
 /* No comment provided by engineer. */
-"Trusted Networks" = "الشّبكات الموثوقة";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "سمة مجهولة";
-
-/* No comment provided by engineer. */
 "Unpair" = "أزل الاقتران";
 
 /* No comment provided by engineer. */
@@ -743,6 +692,9 @@
 "Waiting for %lld other files to start transferring" = "بانتظار %lld ملفات أخرى لبدء النقل";
 
 /* No comment provided by engineer. */
+"Waiting for a device to connect…" = "في انتظار اتصال الجهاز…";
+
+/* No comment provided by engineer. */
 "Waiting for logs..." = "بانتظار السجلات...";
 
 /* No comment provided by engineer. */
@@ -756,6 +708,9 @@
 
 /* No comment provided by engineer. */
 "Yes, Unpair" = "نعم، أزل الاقتران";
+
+/* No comment provided by engineer. */
+"You can add new commands in the KDE Connect System Settings" = "يمكنك إضافة أوامر جديدة في «إعدادات النظام» في جسر كيدي";
 
 /* No comment provided by engineer. */
 "You can enable or disable Plugins individually. Some Plugins have their own specific settings that can be found in their respective Views." = "يمكنك تفعيل الملحقات أو تعطيلها بشكل فردي. تحتوي بعض الملحقات على إعداداتها الخاصة التي يمكن العثور عليها في العروض الخاصة بها.";

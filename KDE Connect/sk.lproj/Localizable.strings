@@ -11,9 +11,6 @@
 "%@ and %lld other files" = "%@ a ďalšie súbory (%lld)";
 
 /* No comment provided by engineer. */
-"%@ for iOS" = "%@ pre iOS";
-
-/* No comment provided by engineer. */
 "© KDE Community & contributors" = "© komunita KDE a prispievatelia";
 
 /* No comment provided by engineer. */
@@ -86,6 +83,9 @@
 "Category: %@" = "Kategória: %@";
 
 /* No comment provided by engineer. */
+"Change System Volume" = "Zmeniť systémovú hlasitosť";
+
+/* No comment provided by engineer. */
 "Check out the merge requests" = "Pozrite si požiadavky na zlúčenie";
 
 /* No comment provided by engineer. */
@@ -105,9 +105,6 @@
 
 /* No comment provided by engineer. */
 "Clipboard: Push & Receive Text" = "Schránka: odosielanie a prijímanie textu";
-
-/* No comment provided by engineer. */
-"Clipboard: Sync" = "Schránka: synchronizácia";
 
 /* No comment provided by engineer. */
 "Configure Devices By IP" = "Nastaviť zariadenia podľa IP";
@@ -134,6 +131,9 @@
 "Contributors" = "Prispievatelia";
 
 /* No comment provided by engineer. */
+"Control Multimedia Players" = "Ovládať multimediálne prehrávače";
+
+/* No comment provided by engineer. */
 "Copy path to the folder containing received files" = "Kopírovať cestu k priečinku s prijatými súbormi";
 
 /* No comment provided by engineer. */
@@ -153,9 +153,6 @@
 
 /* No comment provided by engineer. */
 "Debug" = "Ladenie";
-
-/* No comment provided by engineer. */
-"Debug mode" = "Režim ladenia";
 
 /* No comment provided by engineer. */
 "Debugging device discovery" = "Ladenie objavovania zariadení";
@@ -212,9 +209,6 @@
 "Discovered Devices" = "Objavené zariadenia";
 
 /* No comment provided by engineer. */
-"Discovery & Pairing" = "Objavovanie a párovanie";
-
-/* No comment provided by engineer. */
 "Do Not Pair" = "Nepárovať";
 
 /* No comment provided by engineer. */
@@ -222,9 +216,6 @@
 
 /* No comment provided by engineer. */
 "Done" = "Hotovo";
-
-/* No comment provided by engineer. */
-"Double tap to activate debug mode" = "Dvojitým ťuknutím zapnete režim ladenia";
 
 /* No comment provided by engineer. */
 "Double tap to activate debugging device discovery" = "Dvojitým ťuknutím zapnete ladenie objavovania zariadení";
@@ -279,9 +270,6 @@
 
 /* No comment provided by engineer. */
 "Files" = "Súbory";
-
-/* No comment provided by engineer. */
-"Find My Device" = "Nájsť moje zariadenie";
 
 /* No comment provided by engineer. */
 "Find My Phone initiated from a remote device" = "Nájsť môj telefón spustené zo vzdialeného zariadenia";
@@ -344,31 +332,16 @@
 "Initiate Pairing?" = "Spustiť párovanie?";
 
 /* No comment provided by engineer. */
-"Integration with Siri Shortcuts" = "Integrácia so skratkami Siri";
-
-/* No comment provided by engineer. */
-"Integration with the system share sheet is in development" = "Integrácia so systémovým panelom zdieľania je vo vývoji";
-
-/* No comment provided by engineer. */
-"Internationalization & Localization" = "Internacionalizácia a lokalizácia";
-
-/* No comment provided by engineer. */
 "Invalid" = "Neplatný";
 
 /* No comment provided by engineer. */
 "KDE Connect" = "KDE Connect";
 
 /* No comment provided by engineer. */
-"Keyboard: Control Remote" = "Klávesnica: ovládanie vzdialeného zariadenia";
-
-/* No comment provided by engineer. */
 "License" = "Licencia";
 
 /* Light haptic feedback level */
 "Light" = "Svetlá";
-
-/* No comment provided by engineer. */
-"Lock Screen: Control Remote" = "Uzamknutá obrazovka: ovládanie vzdialeného zariadenia";
 
 /* No comment provided by engineer. */
 "Logs" = "Záznamy";
@@ -380,25 +353,13 @@
 "Manage received files in the Files app" = "Spravovať prijaté súbory v aplikácii Súbory";
 
 /* No comment provided by engineer. */
-"May not work with KDE Connect for Windows" = "Nemusí fungovať s KDE Connect pre Windows";
-
-/* No comment provided by engineer. */
-"Maybe through URL Scheme and integration with Siri Shortcuts" = "Možno cez schému URL a integráciu so skratkami Siri";
-
-/* No comment provided by engineer. */
 "Maybe with Apple Notification Center Service (ACNS)" = "Možno cez Apple Notification Center Service (ACNS)";
 
 /* Medium haptic feedback level */
 "Medium" = "Stredná";
 
 /* No comment provided by engineer. */
-"Mouse: Control Remote" = "Myš: ovládanie vzdialeného zariadenia";
-
-/* No comment provided by engineer. */
 "Move a finger on the screen to move the mouse cursor. Tap with one finger for left click. Tap with two fingers for right click. Use a long press to activate drag'n drop. Or use the menu on the top right to directly send clicks.\n\nDrag with one finger from the “Scroll Wheel” above to scroll both vertically and horizontally. Tap on the “Scroll Wheel” for middle click." = "Pohybom prsta po obrazovke pohybujete kurzorom myši. Ťuknutím jedným prstom kliknete ľavým tlačidlom. Ťuknutím dvoma prstami kliknete pravým tlačidlom. Dlhým stlačením zapnete ťahanie a pustenie. Alebo kliknutia pošlite priamo cez ponuku vpravo hore.\n\nPotiahnutím jedným prstom od „Posúvacieho kolieska“ vyššie posúvate zvislo aj vodorovne. Ťuknutím na „Posúvacie koliesko“ kliknete stredným tlačidlom.";
-
-/* No comment provided by engineer. */
-"MPRIS: Control Remote Media & Respond" = "MPRIS: ovládanie vzdialených médií a odpovedanie";
 
 /* No comment provided by engineer. */
 "Multi-platform app that allows your devices to communicate (e.g., your phone and your computer)" = "Multiplatformová aplikácia, ktorá umožňuje vašim zariadeniam komunikovať (napr. telefónu a počítaču)";
@@ -434,16 +395,16 @@
 "Notice" = "Oznámenie";
 
 /* No comment provided by engineer. */
-"Notification: Receive from Others" = "Upozornenie: prijímanie od ostatných";
-
-/* No comment provided by engineer. */
-"Notification: Retrieve by Others" = "Upozornenie: získavanie ostatnými";
+"Notifications sync" = "Synchronizácia upozornení";
 
 /* No comment provided by engineer. */
 "OK" = "OK";
 
 /* No comment provided by engineer. */
 "On-Click Haptic Style" = "Štýl haptickej odozvy pri kliknutí";
+
+/* No comment provided by engineer. */
+"Only connected devices with the Share plugin enabled are shown. If a device is missing, pull down or tap Refresh Discovery." = "Zobrazujú sa len pripojené zariadenia so zapnutým modulom Zdieľanie. Ak niektoré zariadenie chýba, potiahnite nadol alebo ťuknite na Obnoviť vyhľadávanie.";
 
 /* Unknown haptic feedback level */
 "Other" = "Iné";
@@ -494,9 +455,6 @@
 "Ping!" = "Ping!";
 
 /* No comment provided by engineer. */
-"Plasma Bigscreen" = "Plasma Bigscreen";
-
-/* No comment provided by engineer. */
 "Playground" = "Pieskovisko";
 
 /* No comment provided by engineer. */
@@ -512,7 +470,7 @@
 "Preparing Media…" = "Pripravujú sa médiá…";
 
 /* No comment provided by engineer. */
-"Presenter: Control Remote" = "Prezentácia: ovládanie vzdialeného zariadenia";
+"Presentation remote" = "Diaľkové ovládanie obrazovky Bigscreen";
 
 /* No comment provided by engineer. */
 "Preview: " = "Náhľad: ";
@@ -542,7 +500,13 @@
 "Remembered Devices" = "Zapamätané zariadenia";
 
 /* No comment provided by engineer. */
+"Remote Browse Files" = "Vzdialené prehliadanie súborov";
+
+/* No comment provided by engineer. */
 "Remote Input" = "Vzdialený vstup";
+
+/* No comment provided by engineer. */
+"Remote Mouse and Keyboard Control" = "Diaľkové ovládanie myši a klávesnice";
 
 /* No comment provided by engineer. */
 "Report Bug" = "Nahlásiť chybu";
@@ -569,25 +533,19 @@
 "Run Command" = "Spustiť príkaz";
 
 /* No comment provided by engineer. */
-"Run Command: Request" = "Spustiť príkaz: žiadosť";
-
-/* No comment provided by engineer. */
-"Run Command: Respond" = "Spustiť príkaz: odpoveď";
-
-/* No comment provided by engineer. */
 "Save photos to the photo library" = "Ukladať fotky do knižnice fotiek";
 
 /* No comment provided by engineer. */
 "Save videos to the photo library" = "Ukladať videá do knižnice fotiek";
 
 /* No comment provided by engineer. */
-"Screensaver: Inhibit Remote" = "Šetrič obrazovky: blokovanie na vzdialenom zariadení";
-
-/* No comment provided by engineer. */
 "Select a device from the Devices list to start." = "Začnite výberom zariadenia zo zoznamu Zariadenia.";
 
 /* No comment provided by engineer. */
 "Send" = "Odoslať";
+
+/* No comment provided by engineer. */
+"Send %lld file(s) to" = "Poslať súbory (%lld) do";
 
 /* No comment provided by engineer. */
 "Send Double Left Click" = "Poslať dvojklik ľavým";
@@ -623,10 +581,10 @@
 "Settings" = "Nastavenia";
 
 /* No comment provided by engineer. */
-"SFTP: Access Remote & Initiate File Server" = "SFTP: prístup k vzdialenému zariadeniu a spustenie súborového servera";
+"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "Odtlačok SHA256 certifikátu vášho zariadenia je:\n%@\n\nOdtlačok SHA256 certifikátu vzdialeného zariadenia je: \n%@";
 
 /* No comment provided by engineer. */
-"SHA256 fingerprint of your device certificate is:\n%@\n\nSHA256 fingerprint of remote device certificate is: \n%@" = "Odtlačok SHA256 certifikátu vášho zariadenia je:\n%@\n\nOdtlačok SHA256 certifikátu vzdialeného zariadenia je: \n%@";
+"Share" = "Zdieľať";
 
 /* No comment provided by engineer. */
 "Share: Receive File, Text, and URL" = "Zdieľanie: prijímanie súborov, textu a URL";
@@ -668,12 +626,6 @@
 "System Default" = "Predvolené systémom";
 
 /* No comment provided by engineer. */
-"System Volume: Control Remote & Respond" = "Hlasitosť systému: ovládanie vzdialeného zariadenia a odpovedanie";
-
-/* No comment provided by engineer. */
-"Take Photo: Respond" = "Odfotiť: odpoveď";
-
-/* No comment provided by engineer. */
 "Tap to start pairing" = "Ťuknutím začnete párovanie";
 
 /* No comment provided by engineer. */
@@ -684,6 +636,9 @@
 
 /* No comment provided by engineer. */
 "The options above are irreversible and require a complete app restart to take effect." = "Voľby vyššie sú nevratné a vyžadujú úplný reštart aplikácie, aby sa prejavili.";
+
+/* No comment provided by engineer. */
+"There are no commands registered" = "Nie sú registrované žiadne príkazy";
 
 /* No comment provided by engineer. */
 "These should be handled automatically, but you may manually perform some in case if they are not." = "Tieto by sa mali vykonať automaticky, ale ak sa tak nestane, niektoré môžete vykonať ručne.";
@@ -713,12 +668,6 @@
 "Troubleshooting" = "Riešenie problémov";
 
 /* No comment provided by engineer. */
-"Trusted Networks" = "Dôveryhodné siete";
-
-/* No comment provided by engineer. */
-"Unknown Theme" = "Neznáma téma";
-
-/* No comment provided by engineer. */
 "Unpair" = "Zrušiť spárovanie";
 
 /* No comment provided by engineer. */
@@ -743,6 +692,9 @@
 "Waiting for %lld other files to start transferring" = "Čaká sa na začatie prenosu ďalších súborov (%lld)";
 
 /* No comment provided by engineer. */
+"Waiting for a device to connect…" = "Čaká sa na pripojenie zariadenia…";
+
+/* No comment provided by engineer. */
 "Waiting for logs..." = "Čaká sa na záznamy...";
 
 /* No comment provided by engineer. */
@@ -756,6 +708,9 @@
 
 /* No comment provided by engineer. */
 "Yes, Unpair" = "Áno, zrušiť spárovanie";
+
+/* No comment provided by engineer. */
+"You can add new commands in the KDE Connect System Settings" = "Môžete pridať nové príkazy v systémových nastaveniach aplikácie KDE Connect";
 
 /* No comment provided by engineer. */
 "You can enable or disable Plugins individually. Some Plugins have their own specific settings that can be found in their respective Views." = "Moduly môžete zapnúť alebo vypnúť jednotlivo. Niektoré moduly majú vlastné nastavenia, ktoré nájdete v ich príslušných zobrazeniach.";
