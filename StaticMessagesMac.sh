@@ -166,13 +166,13 @@ function import_po_files # First parameter contains PO files in locale-named dir
 if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
     case "${1:-}" in
         import)
-            import_po_files "po"
+            import_po_files "po${2:+/$2}"
             ;;
         export)
             export_pot_file "$FILENAME.pot"
             ;;
         *)
-            printf 'usage: %s {import|export}\n' "$0" >&2
+            printf 'usage: %s {import [language]|export}\n' "$0" >&2
             exit 1
             ;;
     esac
