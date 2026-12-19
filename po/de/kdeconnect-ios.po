@@ -1,18 +1,19 @@
 # SPDX-FileCopyrightText: 2026 Alois Spitzbart <spitz234@hotmail.com>
+# SPDX-FileCopyrightText: 2026 Alexander Becker <alex-at-kde-l10n-de@freenet.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeconnect-ios._static_\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-29 00:12+0200\n"
-"PO-Revision-Date: 2026-10-18 23:26+0200\n"
-"Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
+"PO-Revision-Date: 2026-12-17 22:37+0100\n"
+"Last-Translator: Alexander Becker <alex-at-kde-l10n-de@freenet.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. Bundle display name
 #. Bundle name
@@ -38,10 +39,8 @@ msgstr "None of the shared items could be read."
 msgid "Open KDE Connect to choose the device to send the files to."
 msgstr "Open KDE Connect to choose the device to send the files to."
 
-#, fuzzy
-#| msgid "Preparing Media…"
 msgid "Preparing files…"
-msgstr "Medien werden vorbereitet …"
+msgstr "Dateien werden vorbereitet …"
 
 #. Privacy - Local Network Usage Description
 #, fuzzy
@@ -658,9 +657,8 @@ msgstr "Kopplung mit „%@“ fehlgeschlagen"
 msgid "Pairing with '%@' succeeded"
 msgstr "Kopplung mit „%@“ erfolgreich"
 
-#, fuzzy
 msgid "Peer"
-msgstr "Peer"
+msgstr "Gegenstelle"
 
 msgid "Ping"
 msgstr "Ping"
@@ -835,9 +833,8 @@ msgstr "Sending file %lld of %lld"
 msgid "Settings"
 msgstr "Einstellungen"
 
-#, fuzzy
 msgid "Share"
-msgstr "Share"
+msgstr "Teilen"
 
 #, fuzzy
 msgid "Share/File Transfer"
@@ -903,9 +900,8 @@ msgstr ""
 "The options above are irreversible and require a complete app restart to "
 "take effect."
 
-#, fuzzy
 msgid "There are no commands registered"
-msgstr "There are no commands registered"
+msgstr "Es sind keine Befehle eingerichtet"
 
 #, fuzzy
 msgid ""
@@ -932,7 +928,7 @@ msgid "Through the system share sheet"
 msgstr "Through the system share sheet"
 
 msgid "To %@"
-msgstr "An &@"
+msgstr "An %@"
 
 #, fuzzy
 msgid ""
@@ -991,9 +987,9 @@ msgstr "Wiki & Benutzerhandbuch"
 msgid "Yes, Unpair"
 msgstr "Ja, entkoppeln"
 
-#, fuzzy
 msgid "You can add new commands in the KDE Connect System Settings"
-msgstr "You can add new commands in the KDE Connect System Settings"
+msgstr ""
+"Sie können in den Systemeinstellungen für KDE Connect neue Befehle hinzufügen"
 
 #, fuzzy
 msgid ""
