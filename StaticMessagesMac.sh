@@ -93,6 +93,8 @@ function import_po_files # First parameter contains PO files in locale-named dir
 
     # PO files are named after the catalog, so their parent directory identifies
     # the locale (for example, po/de/kdeconnect-ios.po).
+    # Locales with an @ modifier (e.g. ca@valencia) are skipped: they are not
+    # valid Apple locale identifiers and App Store Connect rejects them.
     while IFS= read -r -d '' po; do
         language=$(basename "$(dirname "$po")")
         duplicate=0
@@ -106,7 +108,7 @@ function import_po_files # First parameter contains PO files in locale-named dir
             languages+=("$language")
             export_languages+=(-exportLanguage "$language")
         fi
-    done < <(find "$podir" -type f -name '*.po' -print0)
+    done < <(find "$podir" -type f -name '*.po' -not -path '*@*' -print0)
 
     if [ "${#languages[@]}" -eq 0 ]; then
         echo "No PO files found in $podir." >&2
@@ -145,7 +147,7 @@ function import_po_files # First parameter contains PO files in locale-named dir
             }
             found=1
         done < <(find "$xcloc/Localized Contents" -type f \( -name '*.xliff' -o -name '*.xlf' \) -print0)
-    done < <(find "$podir" -type f -name '*.po' -print0)
+    done < <(find "$podir" -type f -name '*.po' -not -path '*@*' -print0)
 
     if [ "$found" -eq 0 ]; then
         echo "No XLIFF templates were produced by xcodebuild." >&2
