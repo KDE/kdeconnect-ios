@@ -32,7 +32,7 @@ struct PeerSettingsView: View {
         ForEach(self.$directIPs.indices, id: \.self) { ind in
             HStack {
                 if self.selectedIndex == ind && self.editingIndex == ind {
-                    TextField("", text: self.$directIPs[ind])
+                    TextField("", text: ipBinding(at: ind))
                         .padding(.horizontal, 4)
                         .background(.background)
                         .foregroundColor(.primary)
@@ -60,6 +60,17 @@ struct PeerSettingsView: View {
             .background(self.selectedIndex == ind ? (self.colorScheme == .light ? .blue : .orange) : .white)
             .frame(alignment: .leading)
         }
+    }
+    
+    func ipBinding(at index: Int) -> Binding<String> {
+        Binding(
+            get: { directIPs.indices.contains(index) ? directIPs[index] : "" },
+            set: { newValue in
+                if directIPs.indices.contains(index) {
+                    directIPs[index] = newValue
+                }
+            }
+        )
     }
     
     var mainFrame: some View {
@@ -99,6 +110,7 @@ struct PeerSettingsView: View {
                 }
                 Button("-") {
                     if self.selectedIndex != -1 {
+                        self.editingIndex = -1
                         self.directIPs.remove(at: self.selectedIndex)
                         self.selectedIndex = -1
                     }
