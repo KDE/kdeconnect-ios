@@ -123,20 +123,78 @@ final class ShareViewController: UIViewController {
         }
         let fallbackName = fileName(for: provider, typeIdentifier: typeIdentifier)
         
-        try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
-            // The temporary file is deleted once this handler returns, so copy it right away.
-            _ = provider.loadFileRepresentation(forTypeIdentifier: typeIdentifier) { url, error in
-                do {
-                    guard let url = url else {
-                        throw error ?? CocoaError(.fileReadUnknown)
+        do {
+            try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
+                // The temporary file is deleted once this handler returns, so copy it right away.
+                _ = provider.loadFileRepresentation(forTypeIdentifier: typeIdentifier) { url, error in
+                    do {
+                        guard let url = url else {
+                            throw error ?? CocoaError(.fileReadUnknown)
+                        }
+                        if Self.isBplist(url) && provider.canLoadObject(ofClass: UIImage.self) {
+                            throw ShareError.imageWasBplist
+                        }
+                        var name = url.lastPathComponent.isEmpty ? fallbackName : url.lastPathComponent
+                        if (name as NSString).pathExtension.isEmpty,
+                           let ext = UTType(typeIdentifier)?.preferredFilenameExtension {
+                            name += ".\(ext)"
+                        }
+                        try FileManager.default.copyItem(at: url, to: directory.appendingPathComponent(name))
+                        continuation.resume()
+                    } catch {
+                        continuation.resume(throwing: error)
                     }
-                    let name = url.lastPathComponent.isEmpty ? fallbackName : url.lastPathComponent
-                    try FileManager.default.copyItem(at: url, to: directory.appendingPathComponent(name))
-                    continuation.resume()
-                } catch {
-                    continuation.resume(throwing: error)
                 }
             }
+        } catch ShareError.imageWasBplist {
+            // Apps that share an image object instead of an image file can give us the
+            // object saved as a binary plist. Load the image from it and save it as PNG.
+            logger.info("Shared image is a bplist, loading it as a UIImage instead")
+            let image = try await loadImage(provider, typeIdentifier: typeIdentifier)
+            guard let data = image.pngData() else {
+                throw CocoaError(.fileReadCorruptFile)
+            }
+            let name = (fallbackName as NSString).deletingPathExtension + ".png"
+            try data.write(to: directory.appendingPathComponent(name))
+        }
+    }
+    
+    private enum ShareError: Error {
+        case imageWasBplist
+    }
+    
+    private static func isBplist(_ url: URL) -> Bool {
+        guard let handle = try? FileHandle(forReadingFrom: url) else { return false }
+        defer { try? handle.close() }
+        return handle.readData(ofLength: 6) == Data("bplist".utf8)
+    }
+    
+    /// Loads the shared UIImage, unarchiving it from the raw data if it can't be loaded directly.
+    private func loadImage(_ provider: NSItemProvider, typeIdentifier: String) async throws -> UIImage {
+        do {
+            return try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<UIImage, Error>) in
+                _ = provider.loadObject(ofClass: UIImage.self) { object, error in
+                    if let image = object as? UIImage {
+                        continuation.resume(returning: image)
+                    } else {
+                        continuation.resume(throwing: error ?? CocoaError(.fileReadCorruptFile))
+                    }
+                }
+            }
+        } catch {
+            let data = try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Data, Error>) in
+                _ = provider.loadDataRepresentation(forTypeIdentifier: typeIdentifier) { data, dataError in
+                    if let data = data {
+                        continuation.resume(returning: data)
+                    } else {
+                        continuation.resume(throwing: dataError ?? error)
+                    }
+                }
+            }
+            guard let image = try? NSKeyedUnarchiver.unarchivedObject(ofClass: UIImage.self, from: data) else {
+                throw error
+            }
+            return image
         }
     }
     
