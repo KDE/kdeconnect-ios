@@ -32,6 +32,8 @@
 #import "Device.h"
 #import "KDE_Connect-Swift.h"
 
+#import <netinet/in.h>
+
 @import os.log;
 
 #define PAYLOAD_PORT 1739
@@ -596,7 +598,17 @@
 
 #pragma mark - Receiving Payloads for Share Plugin
 
-- (void)createSocketForReceivingPayloadOfNP:(NetworkPacket *)np incomingFromHost:(NSString *)host {
++ (NSData *)address:(NSData *)address withPort:(uint16_t)port {
+    NSMutableData *result = [address mutableCopy];
+    if ([GCDAsyncSocket isIPv4Address:address]) {
+        ((struct sockaddr_in *)result.mutableBytes)->sin_port = htons(port);
+    } else if ([GCDAsyncSocket isIPv6Address:address]) {
+        ((struct sockaddr_in6 *)result.mutableBytes)->sin6_port = htons(port);
+    }
+    return result;
+}
+
+- (void)createSocketForReceivingPayloadOfNP:(NetworkPacket *)np incomingFromAddress:(NSData *)address {
     // Create file handle for writing data chunk by chunk to temporary file
     NSError *errorGettingDefaultDestination;
     NSURL *destinationDirectory = [NSURL defaultDestinationDirectoryAndReturnError:&errorGettingDefaultDestination];
@@ -655,7 +667,7 @@
     NSError *error = nil;
     uint16_t tcpPort = [[[np payloadTransferInfo] valueForKey:@"port"] unsignedIntValue];
     // Create new connection here
-    if (![socket connectToHost:host onPort:tcpPort error:&error]){
+    if (![socket connectToAddress:[LanLink address:address withPort:tcpPort] error:&error]){
         os_log_with_type(logger, OS_LOG_TYPE_FAULT,
                          "Lanlink connect to payload host failed due to %{public}@",
                          error);
@@ -761,7 +773,7 @@
                        forKey:@"filename"];
             }
             [self createSocketForReceivingPayloadOfNP:np
-                                     incomingFromHost:[sock connectedHost]];
+                                  incomingFromAddress:[sock connectedAddress]];
         } else {
             [self.linkDelegate onPacketReceived:np];
         }
