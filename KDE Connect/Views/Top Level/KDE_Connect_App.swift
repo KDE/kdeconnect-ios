@@ -55,53 +55,55 @@ import SwiftUI
     var body: some Scene {
 #if !os(macOS)
         WindowGroup {
-            MainTabView()
-                .preferredColorScheme(kdeConnectSettingsForTopLevel.chosenTheme)
-                .onAppear {
+            ProtectedDataGate {
+                MainTabView()
+                    .preferredColorScheme(kdeConnectSettingsForTopLevel.chosenTheme)
+                    .onAppear {
 #if DEBUG
-                    if ProcessInfo.processInfo.arguments.contains("setupScreenshotDevices") {
-                        UIPreview.setupFakeDevices()
-                    }
+                        if ProcessInfo.processInfo.arguments.contains("setupScreenshotDevices") {
+                            UIPreview.setupFakeDevices()
+                        }
 #endif
-                    backgroundService.startDiscovery()
-                    motionManager.gyroUpdateInterval = 0.025
-                    ShareExtensionInbox.removeStaleBatches()
-                    recoverPendingShare()
+                        backgroundService.startDiscovery()
+                        motionManager.gyroUpdateInterval = 0.025
+                        ShareExtensionInbox.removeStaleBatches()
+                        recoverPendingShare()
                     
-                    UIApplication.shared.isIdleTimerDisabled = true
-                }
-                .onReceive(NotificationCenter.default.publisher(for: UIApplication.willEnterForegroundNotification)) { _ in
-                    // None of the links are kept alive in background
-                    backgroundService.refreshDiscovery()
-                    recoverPendingShare()
-                }
-                .onReceive(NotificationCenter.default
-                    .publisher(for: UIApplication
-                        .didEnterBackgroundNotification)
-                ) { _ in
-                    // Aggressively terminate the socket is the best way
-                    // to prevent weird broken pipe/invalid socket issue
-                    backgroundService.stopDiscovery()
-                }
-                .environmentObject(KdeConnectSettings.shared)
-                .environmentObject(connectedDevicesViewModel)
-                .environmentObject(alertManager)
-                .alert(
-                    alertManager.currentAlert.title,
-                    isPresented: $alertManager.alertPresent,
-                    actions: alertManager.currentAlert.buttons,
-                    message: alertManager.currentAlert.content
-                )
-                .onOpenURL { url in
-                    // Files shared from other apps through the Share Extension
-                    if pendingShare == nil, let share = PendingShare(url: url) {
-                        pendingShare = share
+                        UIApplication.shared.isIdleTimerDisabled = true
                     }
-                }
-                .sheet(item: $pendingShare, onDismiss: recoverPendingShare) { share in
-                    ShareToDeviceView(share: share)
-                        .interactiveDismissDisabled()
-                }
+                    .onReceive(NotificationCenter.default.publisher(for: UIApplication.willEnterForegroundNotification)) { _ in
+                        // None of the links are kept alive in background
+                        backgroundService.refreshDiscovery()
+                        recoverPendingShare()
+                    }
+                    .onReceive(NotificationCenter.default
+                        .publisher(for: UIApplication
+                            .didEnterBackgroundNotification)
+                    ) { _ in
+                        // Aggressively terminate the socket is the best way
+                        // to prevent weird broken pipe/invalid socket issue
+                        backgroundService.stopDiscovery()
+                    }
+                    .environmentObject(KdeConnectSettings.shared)
+                    .environmentObject(connectedDevicesViewModel)
+                    .environmentObject(alertManager)
+                    .alert(
+                        alertManager.currentAlert.title,
+                        isPresented: $alertManager.alertPresent,
+                        actions: alertManager.currentAlert.buttons,
+                        message: alertManager.currentAlert.content
+                    )
+                    .onOpenURL { url in
+                        // Files shared from other apps through the Share Extension
+                        if pendingShare == nil, let share = PendingShare(url: url) {
+                            pendingShare = share
+                        }
+                    }
+                    .sheet(item: $pendingShare, onDismiss: recoverPendingShare) { share in
+                        ShareToDeviceView(share: share)
+                            .interactiveDismissDisabled()
+                    }
+            }
         }
 #else
         WindowGroup("Connect", id: "connect") {
@@ -163,3 +165,25 @@ import SwiftUI
     }
 #endif
 }
+
+#if !os(macOS)
+private struct ProtectedDataGate<Content: View>: View {
+    @ViewBuilder let content: () -> Content
+    @State private var isUnlocked = UIApplication.shared.isProtectedDataAvailable
+    
+    var body: some View {
+        if isUnlocked {
+            content()
+        } else {
+            Color(.systemBackground)
+                .ignoresSafeArea()
+                .onReceive(NotificationCenter.default.publisher(for: UIApplication.protectedDataDidBecomeAvailableNotification)) { _ in
+                    isUnlocked = true
+                }
+                .onReceive(NotificationCenter.default.publisher(for: UIApplication.willEnterForegroundNotification)) { _ in
+                    isUnlocked = UIApplication.shared.isProtectedDataAvailable
+                }
+        }
+    }
+}
+#endif
