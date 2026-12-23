@@ -8,6 +8,12 @@ import Foundation
 import Security
 import CryptoKit
 
+extension OSStatus {
+    var isKeychainTemporarilyUnavailable: Bool {
+        self == errSecInteractionNotAllowed || self == errSecNotAvailable
+    }
+}
+
 @objc class CertificateService: NSObject {
     // Certificate Service provider, to be used for all certificate and Keychain operations
     @objc static let shared: CertificateService = CertificateService()
@@ -35,6 +41,9 @@ import CryptoKit
         let status: OSStatus = SecItemCopyMatching(keychainItemQuery, &identityItem)
         var identityApp = identityItem as! SecIdentity?
         Logger().info("getIdentityFromKeychain completed with \(status)")
+        guard !status.isKeychainTemporarilyUnavailable else {
+            fatalError("Could not load the host identity, the keychain is unavailable (status: \(status))")
+        }
 #else
         var identityApp: SecIdentity? = nil
         let getquery = [
