@@ -36,12 +36,20 @@ struct DevicesDetailView: View {
     }
     
     var body: some View {
-        if isStillConnected, let device = backgroundService._devices[detailsDeviceId] {
+        if let device = backgroundService._devices[detailsDeviceId] {
             VStack {
                 deviceActionsList(device: device)
                 
                 NavigationLink(destination: DeviceDetailPluginSettingsView(detailsDeviceId: self.detailsDeviceId), isActive: $showingPluginSettingsView) {
                     EmptyView()
+                }
+            }
+            .accessibilityHidden(!isStillConnected)
+            .overlay {
+                if !isStillConnected {
+                    deviceOffline
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        .background(Color(.systemGroupedBackground))
                 }
             }
             .navigationTitle(device._deviceInfo.name)
@@ -94,6 +102,7 @@ struct DevicesDetailView: View {
                     } label: {
                         Image(systemName: "ellipsis.circle")
                     }
+                    .disabled(!isStillConnected)
                 }
             }
             .mediaImporter(isPresented: $showingPhotosPicker, allowedMediaTypes: .all, allowsMultipleSelection: true) { result in
@@ -131,20 +140,33 @@ struct DevicesDetailView: View {
                 }
             }
             .onAppear {
-                if device._pluginsEnableStatus[.runCommand] as? Bool == true,
-                   let runCommand = device._plugins[.runCommand] as? RunCommand {
-                    runCommand.requestCommandList()
+                requestCommandList(device: device)
+            }
+            .onChange(of: isStillConnected) { isConnected in
+                if isConnected {
+                    requestCommandList(device: device)
                 }
             }
         } else {
-            VStack {
-                Spacer()
-                Image(systemName: "wifi.slash")
-                    .foregroundColor(.red)
-                    .font(.system(size: 40))
-                Text("Device Offline")
-                Spacer()
-            }
+            deviceOffline
+        }
+    }
+    
+    private var deviceOffline: some View {
+        VStack {
+            Spacer()
+            Image(systemName: "wifi.slash")
+                .foregroundColor(.red)
+                .font(.system(size: 40))
+            Text("Device Offline")
+            Spacer()
+        }
+    }
+    
+    private func requestCommandList(device: Device) {
+        if device._pluginsEnableStatus[.runCommand] as? Bool == true,
+           let runCommand = device._plugins[.runCommand] as? RunCommand {
+            runCommand.requestCommandList()
         }
     }
     
