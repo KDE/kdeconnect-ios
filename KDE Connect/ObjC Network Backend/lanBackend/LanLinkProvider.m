@@ -41,6 +41,9 @@
 #import <CommonCrypto/CommonCryptor.h>
 
 #import <time.h>
+#import <netinet/in.h>
+#import <netinet/tcp.h>
+#import <sys/socket.h>
 
 @import os.log;
 
@@ -711,8 +714,20 @@
     }
 }
 
+- (void) enableNoDelay:(GCDAsyncSocket*)sock
+{
+    [sock performBlock:^{
+        int noDelay = 1;
+        if (setsockopt([sock socketFD], IPPROTO_TCP, TCP_NODELAY, &noDelay, sizeof(noDelay)) != 0) {
+            os_log_with_type(self->logger, OS_LOG_TYPE_ERROR, "Could not set TCP_NODELAY: %{darwin.errno}d", errno);
+        }
+    }];
+}
+
 - (void) finishAddingSocket:(GCDAsyncSocket*)sock forIdentityPacket:(NetworkPacket*)np
 {
+    [self enableNoDelay:sock];
+
     NSString *deviceId = [np objectForKey:@"deviceId"];
     id peerCert = [_peerCertBySocket objectForKey:sock];
     [_peerCertBySocket removeObjectForKey:sock];
