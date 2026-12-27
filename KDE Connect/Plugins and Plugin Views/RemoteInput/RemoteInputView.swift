@@ -49,9 +49,15 @@ struct RemoteInputView: View {
                 sendRightClick()
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
-            .gesture(
-                DragGesture()
+            .tapRecognizer(tapSensitivity: 0.2, singleTapAction: sendSingleTap, doubleTapAction: sendDoubleTap)
+            .onLongPressGesture {
+                sendSingleHold()
+            }
+            .simultaneousGesture( // Must go after the tap and long press gestures, so it doesn't block them
+                DragGesture(minimumDistance: 0)
                     .onChanged { gesture in
+                        // The first event is the touch down, before any movement
+                        guard gesture.translation != .zero || previousHorizontalDragOffset != 0 || previousVerticalDragOffset != 0 else { return }
                         let dxDrag: Float = Float(gesture.translation.width) - previousHorizontalDragOffset
                         let dyDrag: Float = Float(gesture.translation.height) - previousVerticalDragOffset
                         // if (Dx > 0.3 || Dy > 0.3) { // Do we want this check here?
@@ -68,10 +74,6 @@ struct RemoteInputView: View {
                         logger.debug("Drag ended, resetting to 0.0")
                     }
             )
-            .tapRecognizer(tapSensitivity: 0.2, singleTapAction: sendSingleTap, doubleTapAction: sendDoubleTap)
-            .onLongPressGesture {
-                sendSingleHold()
-            }
             .overlay( // FIXME: Migrate to new overlay() when iOS 15 comes out
                 VStack {
                     Image(systemName: "rectangle.portrait.arrowtriangle.2.outward")
