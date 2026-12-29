@@ -46,6 +46,7 @@
 
 #define MILLIS_DELAY_BETWEEN_CONNECTIONS_FROM_SAME_IP 500
 #define MAX_TRACKED_CONNECTION_TIMES 1024
+#define HANDSHAKE_TIMEOUT_SECONDS 10 // Same as Android
 
 @interface V8IdentityExchangeDelegate : NSObject <GCDAsyncSocketDelegate>
 @property (nonatomic) LanLinkProvider *lanLinkProvider;
@@ -63,6 +64,9 @@
 }
 - (void)socket:(GCDAsyncSocket *)sock didReadData:(NSData *)data withTag:(long)tag {
     [_lanLinkProvider.v8delegates removeObject:self];
+    if (![_lanLinkProvider isPendingSocket:sock]) {
+        return; // Closed while this callback was queued
+    }
     NetworkPacket *secureIdentity = [NetworkPacket unserialize:data];
     if (!secureIdentity || ![DeviceInfo isValidIdentityPacketWithNetworkPacket:secureIdentity]) {
         [_lanLinkProvider rejectSocket:sock];
@@ -401,9 +405,7 @@
     [socket writeData:inpData withTimeout:0 tag:PACKET_TAG_IDENTITY];
     
     //add to pending connection list
-    @synchronized(_pendingSockets) {
-        [_pendingSockets addObject:socket];
-    }
+    [self addPendingSocket:socket];
 }
 
 - (void)udpSocketDidClose:(GCDAsyncUdpSocket *)sock withError:(NSError *)error {
@@ -462,9 +464,7 @@
         [newSocket disconnect];
         return;
     }
-    @synchronized(_pendingSockets) {
-        [_pendingSockets addObject:newSocket];
-    }
+    [self addPendingSocket:newSocket];
     long index=[_pendingSockets indexOfObject:newSocket];
     //retrieve id packet
     [newSocket readDataToData:[GCDAsyncSocket LFData] withTimeout:-1 maxLength:MAX_IDENTITY_PACKET_SIZE tag:index];
@@ -637,6 +637,32 @@
     }
 }
 
+// The reads done during the handshake have no timeout of their own. This limits the time for the
+// whole handshake instead, including TLS, so it can't be extended by sending data slowly.
+- (void)addPendingSocket:(GCDAsyncSocket *)sock
+{
+    @synchronized(_pendingSockets) {
+        [_pendingSockets addObject:sock];
+    }
+    __weak GCDAsyncSocket *weakSock = sock;
+    dispatch_after(dispatch_time(DISPATCH_TIME_NOW, HANDSHAKE_TIMEOUT_SECONDS * NSEC_PER_SEC), socketQueue, ^{
+        GCDAsyncSocket *pendingSock = weakSock;
+        if (!pendingSock || ![self isPendingSocket:pendingSock]) {
+            return;
+        }
+        os_log_with_type(self->logger, OS_LOG_TYPE_INFO, "Handshake timed out");
+        [self removePendingSocket:pendingSock];
+        [pendingSock disconnect]; // Will call socketDidDisconnect on its current delegate
+    });
+}
+
+- (BOOL)isPendingSocket:(GCDAsyncSocket *)sock
+{
+    @synchronized(_pendingSockets) {
+        return [_pendingSockets containsObject:sock];
+    }
+}
+
 - (void)removePendingSocket:(GCDAsyncSocket *)sock
 {
     @synchronized(_pendingSockets) {
@@ -661,6 +687,9 @@
 // After securing, create a LanLink for further communications
 - (void)socketDidSecure:(GCDAsyncSocket *)sock
 {
+    if (![self isPendingSocket:sock]) {
+        return; // Closed while this callback was queued
+    }
     os_log_with_type(logger, self.debugLogLevel, "Connection is secure LanLinkProvider");
 
     NetworkPacket* np = (NetworkPacket *)sock.userData;

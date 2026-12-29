@@ -49,6 +49,8 @@
 
 /// Closes a connection that didn't become a link, and forgets about it
 - (void)rejectSocket:(GCDAsyncSocket *)sock;
+/// Returns NO if the connection was closed or it already became a link
+- (BOOL)isPendingSocket:(GCDAsyncSocket *)sock;
 - (void)removePendingSocket:(GCDAsyncSocket *)sock;
 
 @end
