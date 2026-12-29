@@ -40,8 +40,12 @@
 #import <CommonCrypto/CommonDigest.h>
 #import <CommonCrypto/CommonCryptor.h>
 
+#import <time.h>
+
 @import os.log;
 
+#define MILLIS_DELAY_BETWEEN_CONNECTIONS_FROM_SAME_IP 500
+#define MAX_TRACKED_CONNECTION_TIMES 1024
 
 @interface V8IdentityExchangeDelegate : NSObject <GCDAsyncSocketDelegate>
 @property (nonatomic) LanLinkProvider *lanLinkProvider;
@@ -86,6 +90,8 @@
 @property(nonatomic) GCDAsyncSocket *tcpSocket;
 @property(nonatomic) NSMutableArray<GCDAsyncSocket *> *pendingSockets;
 @property(nonatomic) NSMutableArray<NetworkPacket *> *pendingNPs;
+// Only use from socketQueue. Times are in ns, monotonic
+@property(nonatomic) NSMutableDictionary<NSString *, NSNumber *> *lastTcpTimeByIp;
 @property(nonatomic) SecCertificateRef _certificate;
 //@property(nonatomic) NSString * _certificateRequestPEM;
 @property(nonatomic) SecIdentityRef _identity;
@@ -112,6 +118,7 @@
         _v8delegates = [NSMutableArray arrayWithCapacity:1];
         _pendingSockets=[NSMutableArray arrayWithCapacity:1];
         _pendingNPs = [NSMutableArray arrayWithCapacity:1];
+        _lastTcpTimeByIp = [NSMutableDictionary dictionaryWithCapacity:1];
         self.connectedLinks = [NSMutableDictionary dictionaryWithCapacity:1];
         socketQueue=dispatch_queue_create("com.kde.org.kdeconnect.socketqueue", NULL);
 
@@ -408,6 +415,31 @@
 }
 
 #pragma mark TCP Socket Delegate
+- (BOOL)rateLimitTcpByIp:(NSString *)host
+{
+    // Treat IPv4-mapped IPv6 addresses as IPv4
+    if ([host hasPrefix:@"::ffff:"]) {
+        host = [host substringFromIndex:[@"::ffff:" length]];
+    }
+
+    uint64_t now = clock_gettime_nsec_np(CLOCK_MONOTONIC_RAW);
+    NSSet<NSString *> *expired = [_lastTcpTimeByIp keysOfEntriesPassingTest:^BOOL(NSString *ip, NSNumber *time, BOOL *stop) {
+        return now - [time unsignedLongLongValue] >= MILLIS_DELAY_BETWEEN_CONNECTIONS_FROM_SAME_IP * NSEC_PER_MSEC;
+    }];
+    [_lastTcpTimeByIp removeObjectsForKeys:[expired allObjects]];
+
+    if (_lastTcpTimeByIp[host]) {
+        os_log_with_type(logger, OS_LOG_TYPE_INFO, "Discarding second TCP connection from %{mask.hash}@ received too quickly", host);
+        return YES;
+    }
+    if ([_lastTcpTimeByIp count] >= MAX_TRACKED_CONNECTION_TIMES) {
+        os_log_with_type(logger, OS_LOG_TYPE_INFO, "Too many recent TCP connections, ignoring %{mask.hash}@", host);
+        return YES;
+    }
+    _lastTcpTimeByIp[host] = @(now);
+    return NO;
+}
+
 /**
  * Called when a socket accepts a connection.
  * Another socket is automatically spawned to handle it.
@@ -423,6 +455,12 @@
 - (void)socket:(GCDAsyncSocket *)sock didAcceptNewSocket:(GCDAsyncSocket *)newSocket
 {
     os_log_with_type(logger, self.debugLogLevel, "TCP server: didAcceptNewSocket");
+    NSString *host = [newSocket connectedHost]; // nil if it's already disconnected
+    if (!host || [self rateLimitTcpByIp:host]) {
+        newSocket.delegate = nil;
+        [newSocket disconnect];
+        return;
+    }
     @synchronized(_pendingSockets) {
         [_pendingSockets addObject:newSocket];
     }
