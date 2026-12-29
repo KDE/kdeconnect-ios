@@ -100,6 +100,10 @@ typealias ObservablePlugin = Plugin & ObservableObject
     /// The IDs of the plugins that can talk to a device with the given capabilities
     @objc static func plugins(forIncomingCapabilities incoming: [NetworkPacket.`Type`],
                               outgoingCapabilities outgoing: [NetworkPacket.`Type`]) -> [PluginID] {
+        if incoming.isEmpty || outgoing.isEmpty {
+            // Assume all are supported
+            return pluginInfo.keys.sorted { $0.rawValue < $1.rawValue }
+        }
         return pluginInfo.filter { _, info in
             !info.supportedPacketTypes.isDisjoint(with: outgoing) || !info.outgoingPacketTypes.isDisjoint(with: incoming)
         }.keys.sorted { $0.rawValue < $1.rawValue }
