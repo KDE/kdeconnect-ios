@@ -764,10 +764,12 @@
         }
         // If contains transfer info, connect to remote using a new socket to transfer payload
         // Note: Ubuntu 20.04 sends `payloadSize` and (empty) `payloadTransferInfo` for all packets.
-        if ([np payloadTransferInfo] && [[np payloadTransferInfo] objectForKey:@"port"]) {
+        // Ignore the payloads from unpaired devices. onPacketReceived won't process those packets either, unless it's a pair packet.
+        BOOL isPaired = [(Device *)self.linkDelegate isPaired];
+        if (isPaired && [[[np payloadTransferInfo] objectForKey:@"port"] isKindOfClass:[NSNumber class]]) {
             // "If that field is not set it should generate a filename."
             // https://invent.kde.org/network/kdeconnect-kde/-/blob/master/plugins/share/README
-            if (![np objectForKey:@"filename"]) {
+            if (![np stringForKey:@"filename"]) { // Missing or not a string
                 [np setObject:NSLocalizedString(@"untitled",
                                                 "Filename to use for an unnamed file")
                        forKey:@"filename"];

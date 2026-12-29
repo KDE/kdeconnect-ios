@@ -132,19 +132,28 @@
     [_Body setObject:value forKey:key];
 }
 
+// Returns nil for the ones that can't be converted to a number.
+- (id)numericObjectForKey:(NSString *)key {
+    id value = [self objectForKey:key];
+    if ([value isKindOfClass:[NSNumber class]] || [value isKindOfClass:[NSString class]]) {
+        return value;
+    }
+    return nil;
+}
+
 - (BOOL)boolForKey:(NSString*)key {
-    return [[self objectForKey:key] boolValue];
+    return [[self numericObjectForKey:key] boolValue];
 }
 
 - (float)floatForKey:(NSString*)key {
-    return [[self objectForKey:key] floatValue];
+    return [[self numericObjectForKey:key] floatValue];
 }
 - (NSInteger)integerForKey:(NSString*)key {
-    return [[self objectForKey:key] integerValue];
+    return [[self numericObjectForKey:key] integerValue];
 }
 
 - (double)doubleForKey:(NSString*)key {
-    return [[self objectForKey:key] doubleValue];
+    return [[self numericObjectForKey:key] doubleValue];
 }
 
 - (id)objectForKey:(NSString *)key{
@@ -152,7 +161,8 @@
 }
 
 - (NSString*)stringForKey:(NSString *)key{
-    return [_Body objectForKey:key];
+    id value = [self objectForKey:key];
+    return [value isKindOfClass:[NSString class]] ? value : nil;
 }
 
 #pragma mark Serialize
@@ -182,15 +192,26 @@
 
 + (NetworkPacket*) unserialize:(NSData*)data
 {
-    NetworkPacket* np=[[NetworkPacket alloc] init];
     NSError* err=nil;
-    NSDictionary* info=[NSJSONSerialization JSONObjectWithData:data options:NSJSONReadingMutableContainers error:&err];
+    id json=[NSJSONSerialization JSONObjectWithData:data options:NSJSONReadingMutableContainers error:&err];
 
-    // FIXME: add missing null check
-    np.type = [info valueForKey:@"type"];
-    [np set_Body:[info valueForKey:@"body"]];
-    [np set_PayloadSize:[[info valueForKey:@"payloadSize"]longValue]];
-    [np setPayloadTransferInfo:[info valueForKey:@"payloadTransferInfo"]];
+    if (![json isKindOfClass:[NSDictionary class]]) {
+        return nil;
+    }
+    NSDictionary *info = json;
+    id type = [info objectForKey:@"type"];
+    id body = [info objectForKey:@"body"];
+    if (![type isKindOfClass:[NSString class]] || ![body isKindOfClass:[NSDictionary class]]) {
+        return nil;
+    }
+    id payloadSize = [info objectForKey:@"payloadSize"];
+    id payloadTransferInfo = [info objectForKey:@"payloadTransferInfo"];
+
+    NetworkPacket* np=[[NetworkPacket alloc] init];
+    np.type = type;
+    [np set_Body:body];
+    [np set_PayloadSize:[payloadSize isKindOfClass:[NSNumber class]] ? [payloadSize longValue] : 0];
+    [np setPayloadTransferInfo:[payloadTransferInfo isKindOfClass:[NSDictionary class]] ? payloadTransferInfo : nil];
     
     // NSLog(@"Parsed type: %@", [info valueForKey:@"type"]);
     
@@ -199,12 +220,6 @@
         NSInteger temp;
         long size=(temp=[np integerForKey:@"size"])?temp:-1;
         [np set_PayloadSize:size];
-    }
-    [np setPayloadTransferInfo:[info valueForKey:@"payloadTransferInfo"]];
-    
-    // FIXME: error check too late
-    if (err) {
-        return nil;
     }
     return np;
 }

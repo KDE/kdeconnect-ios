@@ -353,7 +353,7 @@
     os_log_with_type(logger, OS_LOG_TYPE_INFO, "linkprovider:received a udp packet from %{mask.hash}@",[np objectForKey:@"deviceName"]);
     //not id packet
     
-    if (![DeviceInfo isValidIdentityPacketWithNetworkPacket:np]) {
+    if (!np || ![DeviceInfo isValidIdentityPacketWithNetworkPacket:np]) {
         os_log_with_type(logger, self.debugLogLevel, "LanLinkProvider:expecting an id packet");
         return;
     }
@@ -518,19 +518,20 @@
                 return;
             }
 
-            NSString *targetDeviceId = [np objectForKey:@"targetDeviceId"];
-            NSNumber *targetProtocolVersionNumber = [np objectForKey:@"targetProtocolVersion"];
-            if (targetDeviceId != nil && ![targetDeviceId isEqualToString:[KdeConnectSettings getUUID]]) {
+            // Not necessarily a string, it can be any JSON type
+            id targetDeviceId = [np objectForKey:@"targetDeviceId"];
+            if (targetDeviceId != nil && ![targetDeviceId isEqual:[KdeConnectSettings getUUID]]) {
                 os_log_with_type(logger, OS_LOG_TYPE_ERROR,
                                 "Received a connection request for a device that isn't me: %{public}@",
                                 targetDeviceId);
                 [self rejectSocket:sock];
                 return;
             }
-            if (targetProtocolVersionNumber != nil && [targetProtocolVersionNumber integerValue] != [KdeConnectSettings CurrentProtocolVersion]) {
+            NSInteger targetProtocolVersion = [np integerForKey:@"targetProtocolVersion"];
+            if ([np objectForKey:@"targetProtocolVersion"] != nil && targetProtocolVersion != [KdeConnectSettings CurrentProtocolVersion]) {
                 os_log_with_type(logger, OS_LOG_TYPE_ERROR,
                                 "Received a connection request for a protocol version that isn't mine: %ld",
-                                (long)[targetProtocolVersionNumber integerValue]);
+                                (long)targetProtocolVersion);
                 [self rejectSocket:sock];
                 return;
             }
