@@ -281,7 +281,6 @@ extension OSStatus {
             kSecAttrLabel: deviceId as Any,
             kSecClass: kSecClassCertificate,
         ] as CFDictionary
-        // NOTE: cannot remove from tempRemoteCerts
         let status = SecItemDelete(keychainItemQuery)
         if status != errSecSuccess && status != errSecItemNotFound {
             logger.warning("Failed to delete saved certificate for device \(deviceId, privacy: .private(mask: .hash)) with status \(status, privacy: .public)")
@@ -342,18 +341,6 @@ extension OSStatus {
 #endif
     }
 
-    // FIXME: the temp remote cert functions are here because I dind't find a way to do this from Objective-C inside LanLink.
-    var tempRemoteCerts: [String: SecCertificate] = [:]
-
-    @objc func storeTempRemoteCert(fromTrust: SecTrust, deviceId: String) {
-        let remoteCert: SecCertificate = extractRemoteCertFromTrust(trust: fromTrust)!
-        tempRemoteCerts[deviceId] = remoteCert
-    }
-
-    @objc func getTempRemoteCert(deviceId: String) -> SecCertificate {
-        return tempRemoteCerts[deviceId]!
-    }
-    
     // Unused and reference functions
 //    @objc static func verifyRemoteCertificate(trust: SecTrust) -> Bool {
 //

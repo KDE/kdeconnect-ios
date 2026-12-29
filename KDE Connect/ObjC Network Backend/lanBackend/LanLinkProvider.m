@@ -99,6 +99,9 @@
 @property(nonatomic) NSMutableArray<GCDAsyncSocket *> *pendingSockets;
 // Only use from socketQueue. Times are in ns, monotonic
 @property(nonatomic) NSMutableDictionary<NSString *, NSNumber *> *lastTcpTimeByIp;
+// Only use from socketQueue. The certificate each socket presented during its TLS handshake. Not
+// indexed by device id, because several sockets can claim the same id before we know who they are.
+@property(nonatomic) NSMapTable<GCDAsyncSocket *, id> *peerCertBySocket;
 @property(nonatomic) SecCertificateRef _certificate;
 //@property(nonatomic) NSString * _certificateRequestPEM;
 @property(nonatomic) SecIdentityRef _identity;
@@ -125,6 +128,7 @@
         _v8delegates = [NSMutableArray arrayWithCapacity:1];
         _pendingSockets=[NSMutableArray arrayWithCapacity:1];
         _lastTcpTimeByIp = [NSMutableDictionary dictionaryWithCapacity:1];
+        _peerCertBySocket = [NSMapTable weakToStrongObjectsMapTable];
         self.connectedLinks = [NSMutableDictionary dictionaryWithCapacity:1];
         socketQueue=dispatch_queue_create("com.kde.org.kdeconnect.socketqueue", NULL);
 
@@ -710,7 +714,14 @@
 - (void) finishAddingSocket:(GCDAsyncSocket*)sock forIdentityPacket:(NetworkPacket*)np
 {
     NSString *deviceId = [np objectForKey:@"deviceId"];
-    SecCertificateRef cert = [[CertificateService shared] getTempRemoteCertWithDeviceId:deviceId];
+    id peerCert = [_peerCertBySocket objectForKey:sock];
+    [_peerCertBySocket removeObjectForKey:sock];
+    if (!peerCert) {
+        os_log_with_type(logger, OS_LOG_TYPE_FAULT, "Secured socket has no peer certificate, aborting");
+        [self rejectSocket:sock];
+        return;
+    }
+    SecCertificateRef cert = (__bridge SecCertificateRef)peerCert;
     DeviceInfo* deviceInfo = [DeviceInfo fromNetworkPacket:np cert:cert];
 
     // if existing LanLink exists, DON'T create a new one
@@ -754,7 +765,8 @@
     if ([[CertificateService shared] verifyCertificateEqualityWithTrust:trust
                                            fromRemoteDeviceWithDeviceID:deviceId]) {
         os_log_with_type(logger, OS_LOG_TYPE_INFO, "LanLinkProvider's didReceiveTrust received Certificate from %{mask.hash}@, trusting", [sock connectedHost]);
-        [[CertificateService shared] storeTempRemoteCertFromTrust:trust deviceId:deviceId];
+        SecCertificateRef cert = [[CertificateService shared] extractRemoteCertFromTrustWithTrust:trust];
+        [_peerCertBySocket setObject:(__bridge id)cert forKey:sock];
         completionHandler(YES);// give YES if we want to trust, NO if we don't
     } else {
         completionHandler(NO);
