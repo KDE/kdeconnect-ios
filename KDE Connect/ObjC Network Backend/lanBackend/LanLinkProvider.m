@@ -64,17 +64,20 @@
 - (void)socket:(GCDAsyncSocket *)sock didReadData:(NSData *)data withTag:(long)tag {
     [_lanLinkProvider.v8delegates removeObject:self];
     NetworkPacket *secureIdentity = [NetworkPacket unserialize:data];
-    if (![DeviceInfo isValidIdentityPacketWithNetworkPacket:secureIdentity]) {
+    if (!secureIdentity || ![DeviceInfo isValidIdentityPacketWithNetworkPacket:secureIdentity]) {
+        [_lanLinkProvider rejectSocket:sock];
         return;
     }
     NSString *newDeviceId = [secureIdentity objectForKey:@"deviceId"];
     NSInteger newProtocolVersion = [secureIdentity integerForKey:@"protocolVersion"];
     if (_protocolVersion != newProtocolVersion || ![_deviceId isEqualToString:newDeviceId]) {
+        [_lanLinkProvider rejectSocket:sock];
         return;
     }
     [_lanLinkProvider finishAddingSocket:sock forIdentityPacket:secureIdentity];
 }
 - (void)socketDidDisconnect:(GCDAsyncSocket *)sock withError:(NSError *)err {
+    [_lanLinkProvider removePendingSocket:sock];
     [_lanLinkProvider.v8delegates removeObject:self];
 }
 @end
@@ -88,8 +91,8 @@
 }
 @property(nonatomic) GCDAsyncUdpSocket *udpSocket;
 @property(nonatomic) GCDAsyncSocket *tcpSocket;
+// Connections that didn't become a link yet. The userData of each is the identity packet we got for it, if any
 @property(nonatomic) NSMutableArray<GCDAsyncSocket *> *pendingSockets;
-@property(nonatomic) NSMutableArray<NetworkPacket *> *pendingNPs;
 // Only use from socketQueue. Times are in ns, monotonic
 @property(nonatomic) NSMutableDictionary<NSString *, NSNumber *> *lastTcpTimeByIp;
 @property(nonatomic) SecCertificateRef _certificate;
@@ -117,7 +120,6 @@
         _tcpSocket=nil;
         _v8delegates = [NSMutableArray arrayWithCapacity:1];
         _pendingSockets=[NSMutableArray arrayWithCapacity:1];
-        _pendingNPs = [NSMutableArray arrayWithCapacity:1];
         _lastTcpTimeByIp = [NSMutableDictionary dictionaryWithCapacity:1];
         self.connectedLinks = [NSMutableDictionary dictionaryWithCapacity:1];
         socketQueue=dispatch_queue_create("com.kde.org.kdeconnect.socketqueue", NULL);
@@ -261,7 +263,6 @@
                 [socket disconnect];
             }
             [_pendingSockets removeAllObjects];
-            [_pendingNPs removeAllObjects];
         }
 
         // connectedLinks is also mutated from the socket queues (e.g. onLinkDestroyed when a
@@ -373,6 +374,7 @@
         }
     }
 
+    socket.userData = np;
     NSError* error=nil;
     if (![socket connectToHost:host onPort:tcpPort error:&error]) {
         // If TCP connection failed, make new packet with _tcpPort, then broadcast again
@@ -400,8 +402,7 @@
     
     //add to pending connection list
     @synchronized(_pendingSockets) {
-        [_pendingNPs insertObject:np atIndex:0];
-        [_pendingSockets insertObject:socket atIndex:0];
+        [_pendingSockets addObject:socket];
     }
 }
 
@@ -479,10 +480,6 @@
 {
     os_log_with_type(logger, OS_LOG_TYPE_INFO, "tcp socket didConnectToHost %{mask.hash}@", host);
 
-    //create LanLink and inform the background
-    NSUInteger index=[_pendingSockets indexOfObject:sock];
-    NetworkPacket* np=[_pendingNPs objectAtIndex:index];
-
     NSArray *myCerts = [[NSArray alloc] initWithObjects: (__bridge id)_identity, nil];
     NSDictionary *tlsSettings = [[NSDictionary alloc] initWithObjectsAndKeys:
         (id)[NSNumber numberWithBool:YES],                  (id)kCFStreamSSLIsServer,
@@ -492,7 +489,6 @@
     nil];
 
     os_log_with_type(logger, self.debugLogLevel, "Start Server TLS");
-    sock.userData = np;
     [sock startTLS:tlsSettings]; // Will call didReceiveTrust and then socketDidSecure
 }
 
@@ -509,8 +505,9 @@
     for (NSString* dataStr in packetArray) {
         if ([dataStr length] > 0) {
             NetworkPacket* np=[NetworkPacket unserialize:[dataStr dataUsingEncoding:NSUTF8StringEncoding]];
-            if (![DeviceInfo isValidIdentityPacketWithNetworkPacket:np]) {
+            if (!np || ![DeviceInfo isValidIdentityPacketWithNetworkPacket:np]) {
                 os_log_with_type(logger, OS_LOG_TYPE_INFO, "lp expecting an id packet instead of %{public}@", np.type);
+                [self rejectSocket:sock];
                 return;
             }
 
@@ -520,12 +517,14 @@
                 os_log_with_type(logger, OS_LOG_TYPE_ERROR,
                                 "Received a connection request for a device that isn't me: %{public}@",
                                 targetDeviceId);
+                [self rejectSocket:sock];
                 return;
             }
             if (targetProtocolVersionNumber != nil && [targetProtocolVersionNumber integerValue] != [KdeConnectSettings CurrentProtocolVersion]) {
                 os_log_with_type(logger, OS_LOG_TYPE_ERROR,
                                 "Received a connection request for a protocol version that isn't mine: %ld",
                                 (long)[targetProtocolVersionNumber integerValue]);
+                [self rejectSocket:sock];
                 return;
             }
 
@@ -535,6 +534,7 @@
                 NSInteger receivedProtocolVersion = [np integerForKey:@"protocolVersion"];
                 if ([deviceInfo protocolVersion] > receivedProtocolVersion) {
                     os_log_with_type(logger, OS_LOG_TYPE_INFO, "Refusing to connect to a device using an older protocol version");
+                    [self rejectSocket:sock];
                     return;
                 }
             }
@@ -558,8 +558,11 @@
             os_log_with_type(logger, self.debugLogLevel, "Start Client TLS");
             sock.userData = np;
             [sock startTLS: tlsSettings]; // Will call didReceiveTrust and then socketDidSecure
+            return;
         }
     }
+    // The line was empty or wasn't valid UTF-8
+    [self rejectSocket:sock];
 }
 
 /**
@@ -630,10 +633,23 @@
         os_log_with_type(logger, (err) ? OS_LOG_TYPE_ERROR : OS_LOG_TYPE_INFO,
                          "tcp socket disconnected with error: %{public}@",
                          err);
-        @synchronized(_pendingSockets) {
-            [_pendingSockets removeObject:sock];
-        }
+        [self removePendingSocket:sock];
     }
+}
+
+- (void)removePendingSocket:(GCDAsyncSocket *)sock
+{
+    @synchronized(_pendingSockets) {
+        [_pendingSockets removeObject:sock];
+    }
+}
+
+- (void)rejectSocket:(GCDAsyncSocket *)sock
+{
+    os_log_with_type(logger, OS_LOG_TYPE_INFO, "Closing rejected connection from %{mask.hash}@", [sock connectedHost]);
+    sock.delegate = nil;
+    [sock disconnect];
+    [self removePendingSocket:sock];
 }
 
 - (BOOL)socketShouldManuallyEvaluateTrust:(GCDAsyncSocket *)sock
@@ -682,7 +698,7 @@
     if (!isNewLink) {
         if (![(__bridge id)link._deviceInfo.cert isEqual:(__bridge id)cert]) {
             os_log_with_type(logger, OS_LOG_TYPE_ERROR, "LanLink was asked to replace a socket but the certificate doesn't match, aborting");
-            [sock disconnect];
+            [self rejectSocket:sock];
             return;
         }
         [link setSocket:sock];
@@ -694,6 +710,8 @@
             [[self _linkProviderDelegate] onConnectionReceived:link];
         }
     }
+    // The link owns the socket now
+    [self removePendingSocket:sock];
     // Only start reading once the link has a Device, so it knows if the device is paired
     [link readNextPacket];
 }

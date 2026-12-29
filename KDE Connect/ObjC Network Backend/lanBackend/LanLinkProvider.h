@@ -47,4 +47,8 @@
 
 - (void) finishAddingSocket:(GCDAsyncSocket*)sock forIdentityPacket:(NetworkPacket*)np;
 
+/// Closes a connection that didn't become a link, and forgets about it
+- (void)rejectSocket:(GCDAsyncSocket *)sock;
+- (void)removePendingSocket:(GCDAsyncSocket *)sock;
+
 @end
