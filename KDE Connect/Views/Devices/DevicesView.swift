@@ -439,14 +439,24 @@ struct DevicesView: View {
     }
 }
 
-struct DevicesView_Previews: PreviewProvider {
-    static var previews: some View {
-        NavigationView {
-            DevicesView()
-                .listStyle(.sidebar)
-                .environmentObject(KdeConnectSettings.shared)
-        }
+#if DEBUG
+private func devicesViewPreview() -> some View {
+    NavigationView {
+        DevicesView()
+            .listStyle(.sidebar)
+            .environmentObject(KdeConnectSettings.shared)
     }
 }
+
+#Preview("Devices") {
+    UIPreview.setupFakeDevices()
+    return devicesViewPreview()
+}
+
+#Preview("No devices") {
+    UIPreview.clearFakeDevices()
+    return devicesViewPreview()
+}
+#endif
 
 #endif

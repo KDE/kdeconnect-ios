@@ -69,6 +69,13 @@ enum UIPreview {
         connectedDevicesViewModel.savedDevices = devicesDictionary(for: .iPhone, .android)
     }
     
+    static func clearFakeDevices() {
+        backgroundService.devices = [:]
+        connectedDevicesViewModel.connectedDevices = [:]
+        connectedDevicesViewModel.visibleDevices = [:]
+        connectedDevicesViewModel.savedDevices = [:]
+    }
+
     static func makeDevice(id: DeviceID, type: DeviceType, name: String) -> Device {
         return Device(
             link: BaseLink(
@@ -76,16 +83,27 @@ enum UIPreview {
                     id: id.rawValue,
                     name: name,
                     type: type,
-                    cert: CertificateService.shared.getHostCertificate(),
+                    cert: fakeCertificate,
                     protocolVersion: KdeConnectSettings.CurrentProtocolVersion,
                     incomingCapabilities: NetworkPacket.allPacketTypes,
                     outgoingCapabilities: NetworkPacket.allPacketTypes
                 )
             ),
-            delegate: backgroundService
+            delegate: nil
         )!
     }
     
+    static let fakeCertificate: SecCertificate = SecCertificateCreateWithData(nil, Data(base64Encoded: """
+        MIIBxDCCAWmgAwIBAgIUW93Ww4oOx+ufM+nfzbQrcLZKWy8wCgYIKoZIzj0EAwIwNjEMMAoGA1UE
+        CgwDS0RFMRQwEgYDVQQLDAtLREUgQ29ubmVjdDEQMA4GA1UEAwwHcHJldmlldzAgFw0yNjEyMzAy
+        MjI1MTdaGA8yMTI2MTIwNjIyMjUxN1owNjEMMAoGA1UECgwDS0RFMRQwEgYDVQQLDAtLREUgQ29u
+        bmVjdDEQMA4GA1UEAwwHcHJldmlldzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJpRBFoNymIJ
+        jTIAQ8VMk9TA2oafML+GTQXeNQbIl5NrBJbliE6t7JMZy4EvX3UYkEqxiRuz8q/8sJ88RWSv9sKj
+        UzBRMB0GA1UdDgQWBBT9wsAgb8iOUy56W9YPaHmInkK0NzAfBgNVHSMEGDAWgBT9wsAgb8iOUy56
+        W9YPaHmInkK0NzAPBgNVHRMBAf8EBTADAQH/MAoGCCqGSM49BAMCA0kAMEYCIQDmUXo+OSExWCAG
+        /xGBUP8wbglv9NL0barPG4qqsi7lFQIhAKUxOQpzg3NBBdq0Dq08JuTD5ZGgki3n2d/Nn2Z67wAM
+        """, options: .ignoreUnknownCharacters)! as CFData)!
+
     static func devicesDictionary(for ids: DeviceID...) -> [String: String] {
         Dictionary(uniqueKeysWithValues: ids.map { ($0.rawValue, backgroundService.devices[$0.rawValue]!._deviceInfo.name) })
     }

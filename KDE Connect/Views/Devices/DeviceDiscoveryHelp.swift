@@ -79,5 +79,6 @@ struct DeviceDiscoveryHelp: View {
 struct DeviceDiscoveryHelp_Previews: PreviewProvider {
     static var previews: some View {
         DeviceDiscoveryHelp()
+            .environmentObject(KdeConnectSettings.shared)
     }
 }

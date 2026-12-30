@@ -188,12 +188,10 @@ struct FileTransferStatusSection: View {
     }
 }
 
+#if DEBUG
 struct FileTransferStatusSection_Previews: PreviewProvider {
     static let share = Share(
-        controlDevice: Device(
-            link: BaseLink(DeviceInfo.getOwn()),
-            delegate: nil
-        )
+        controlDevice: UIPreview.makeDevice(id: .macBook, type: .laptop, name: "Device Name")
     )
     
     private static func setupForFileTransferUIPreview(in share: Share) {
@@ -269,7 +267,9 @@ struct FileTransferStatusSection_Previews: PreviewProvider {
                 setupForFileTransferUIPreview(in: share)
             }
         }
+        .environmentObject(KdeConnectSettings.shared)
     }
 }
+#endif
 
 #endif

@@ -248,7 +248,7 @@ struct DevicesDetailView: View {
 #if DEBUG
 struct DevicesDetailView_Previews: PreviewProvider {
     static var previews: some View {
-        let detailsDeviceId = "MacBook"
+        let detailsDeviceId = UIPreview.DeviceID.macBook.rawValue
         UIPreview.setupFakeDevices()
         
         return NavigationView {

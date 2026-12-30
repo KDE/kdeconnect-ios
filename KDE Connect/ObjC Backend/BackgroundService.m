@@ -95,7 +95,11 @@
        //[[SettingsStore alloc] initWithPath:KDECONNECT_REMEMBERED_DEV_FILE_PATH];
         
         _backgroundServiceDelegate = connectedDeviceViewModel;
-        
+
+        if ([[NSProcessInfo processInfo].environment[@"XCODE_RUNNING_FOR_PREVIEWS"] isEqualToString:@"1"]) {
+            return self;
+        }
+
         _networkChangeMonitor = [[NetworkChangeMonitor alloc] init];
         _networkChangeMonitor.delegate = self;
         

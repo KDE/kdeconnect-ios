@@ -283,10 +283,13 @@ struct RemoteInputView: View {
     }
 }
 
+#if DEBUG
 struct MousePadView_Previews: PreviewProvider {
     static var previews: some View {
-        RemoteInputView(detailsDeviceId: "HI")
+        UIPreview.setupFakeDevices()
+        return RemoteInputView(detailsDeviceId: UIPreview.DeviceID.macBook.rawValue)
     }
 }
+#endif
 
 #endif

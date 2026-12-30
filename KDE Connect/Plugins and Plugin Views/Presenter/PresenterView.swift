@@ -249,10 +249,13 @@ struct PresenterView: View {
     }
 }
 
+#if DEBUG
 struct PresenterView_Previews: PreviewProvider {
     static var previews: some View {
-        PresenterView(detailsDeviceId: "Hi")
+        UIPreview.setupFakeDevices()
+        return PresenterView(detailsDeviceId: UIPreview.DeviceID.macBook.rawValue)
     }
 }
+#endif
 
 #endif
