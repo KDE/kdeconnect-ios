@@ -74,7 +74,7 @@ struct RemoteInputView: View {
                         logger.debug("Drag ended, resetting to 0.0")
                     }
             )
-            .overlay( // FIXME: Migrate to new overlay() when iOS 15 comes out
+            .overlay(alignment: .bottom) {
                 VStack {
                     Image(systemName: "rectangle.portrait.arrowtriangle.2.outward")
                         .resizable()
@@ -106,7 +106,7 @@ struct RemoteInputView: View {
                         .padding(.top, 5)
                     Spacer()
                 }
-            , alignment: .bottom)
+            }
             
             if (showingSensitivitySlider) {
                 Slider(
@@ -217,15 +217,16 @@ struct RemoteInputView: View {
             }
         }
         .onAppear {
-            cursorSensitivityFromSlider = backgroundService._devices[detailsDeviceId]!._cursorSensitivity
+            let device = backgroundService._devices[detailsDeviceId]!
+            cursorSensitivityFromSlider = device._cursorSensitivity
             // If new device, give default sensitivity of 3.0
             if (cursorSensitivityFromSlider < 0.5) {
                 cursorSensitivityFromSlider = 3.0
-                backgroundService._devices[detailsDeviceId]!._cursorSensitivity = 3.0
+                device._cursorSensitivity = 3.0
             }
             // New device's hapticStyle is automatically 0 (light) as it came from Obj-C initialization
-            
-            hapticSettings = backgroundService._devices[detailsDeviceId]!.hapticStyle
+
+            hapticSettings = device.hapticStyle
         }
     }
     

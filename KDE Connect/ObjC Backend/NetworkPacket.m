@@ -101,15 +101,7 @@
 //
 - (BOOL) bodyHasKey:(NSString*)key
 {
-    // FIXME: this implementation is most likely inaccurate;
-    // might have bug when key starts with "@" because for valueForKey:
-    //  If key does not start with “@”, invokes `objectForKey:`.
-    //  If key does start with “@”, strips the “@” and
-    //      invokes [super valueForKey:] with the rest of the key.
-    if ([self._Body valueForKey:key]!=nil) {
-        return true;
-    }
-    return false;
+    return [_Body objectForKey:key] != nil;
 };
 
 - (void)setBool:(BOOL)value forKey:(NSString*)key {

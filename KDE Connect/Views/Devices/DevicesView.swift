@@ -32,6 +32,15 @@ struct DevicesView: View {
     var savedDevicesIds: [String] {
         viewModel.savedDevices.keys.sorted()
     }
+    var connectedDevices: [(id: String, name: String)] {
+        viewModel.connectedDevices.sorted { $0.key < $1.key }.map { (id: $0.key, name: $0.value) }
+    }
+    var visibleDevices: [(id: String, name: String)] {
+        viewModel.visibleDevices.sorted { $0.key < $1.key }.map { (id: $0.key, name: $0.value) }
+    }
+    var savedDevices: [(id: String, name: String)] {
+        viewModel.savedDevices.sorted { $0.key < $1.key }.map { (id: $0.key, name: $0.value) }
+    }
     
     @State private var showingConfigureDevicesByIPView: Bool = false
     // The selected device is kept outside of the list rows, so that the details view
@@ -150,7 +159,7 @@ struct DevicesView: View {
                 Text("No currently connected devices.")
                     .padding(.vertical, 8)
             } else {
-                ForEach(connectedDevicesIds, id: \.self) { key in
+                ForEach(connectedDevices, id: \.id) { key, name in
                     Button {
                         selectedDeviceId = key
                         showingDeviceDetailView = true
@@ -161,8 +170,7 @@ struct DevicesView: View {
                                 .font(.title2)
                             VStack(alignment: .leading) {
                                 HStack {
-                                    // FIXME: replace ??? with proper error message
-                                    Text(viewModel.connectedDevices[key] ?? "???")
+                                    Text(name)
                                         .font(.title3)
                                         .fontWeight(.bold)
                                     if let device = backgroundService._devices[key] {
@@ -170,14 +178,15 @@ struct DevicesView: View {
                                             .font(.title3)
                                     }
                                 }
-                                BatteryStatus(device: backgroundService._devices[key]!) { battery in
-                                    HStack {
-                                        Image(systemName: battery.statusSFSymbolName)
-                                            .font(.footnote)
-                                            // FIXME: wrong foreground color
-                                            .foregroundColor(battery.statusColor)
-                                        Text("\(percent: battery.remoteChargeLevel)")
-                                            .font(.footnote)
+                                if let device = backgroundService._devices[key] {
+                                    BatteryStatus(device: device) { battery in
+                                        HStack {
+                                            Image(systemName: battery.statusSFSymbolName)
+                                                .font(.footnote)
+                                                .foregroundColor(battery.statusColor)
+                                            Text("\(percent: battery.remoteChargeLevel)")
+                                                .font(.footnote)
+                                        }
                                     }
                                 }
                                 // TODO: Might want to add the device description as
@@ -210,7 +219,7 @@ struct DevicesView: View {
                 Text("No additional devices are discovered on this network.")
                     .padding(.vertical, 8)
             } else {
-                ForEach(visibleDevicesIds, id: \.self) { key in
+                ForEach(visibleDevices, id: \.id) { key, name in
                     Button {
                         alertManager.queueAlert(prioritize: true, title: "Initiate Pairing?") {
                             currentPairingDeviceName(id: key).map {
@@ -229,8 +238,7 @@ struct DevicesView: View {
                                 .font(.title2)
                             VStack(alignment: .leading) {
                                 HStack {
-                                    // FIXME: replace ??? with proper error message
-                                    Text(viewModel.visibleDevices[key] ?? "???")
+                                    Text(name)
                                         .font(.title3)
                                         .fontWeight(.bold)
                                         .foregroundColor(.primary)
@@ -284,7 +292,7 @@ struct DevicesView: View {
                 Text("Previously connected devices will appear here.")
                     .padding(.vertical, 8)
             } else {
-                ForEach(savedDevicesIds, id: \.self) { key in
+                ForEach(savedDevices, id: \.id) { key, name in
                     Button {
                         // currPairingDeviceId = key
                         // showingOnSelectSavedDeviceAlert = true
@@ -295,8 +303,7 @@ struct DevicesView: View {
                                 .font(.title2)
                             VStack(alignment: .leading) {
                                 HStack {
-                                    // FIXME: replace ??? with proper error message
-                                    Text(viewModel.savedDevices[key] ?? "???")
+                                    Text(name)
                                         .font(.title3)
                                         .fontWeight(.bold)
                                     if let device = backgroundService._devices[key] {
@@ -343,14 +350,12 @@ struct DevicesView: View {
     }
 
     func deleteDevice(at offsets: IndexSet) {
-        offsets
-            .map { (offset: $0, id: savedDevicesIds[$0]) }
-            .forEach { device in
-                // TODO: Update Device.m to indicate nullability
-                let name = backgroundService._devices[device.id]!._deviceInfo.name
-                logger.info("Remembered device \(name, privacy: .private(mask: .hash)) removed at index \(device.offset)")
-                backgroundService.unpairDevice(device.id)
-            }
+        let devices = savedDevices
+        for offset in offsets {
+            let device = devices[offset]
+            logger.info("Remembered device \(device.name, privacy: .private(mask: .hash)) removed at index \(offset)")
+            backgroundService.unpairDevice(device.id)
+        }
     }
     
     func onPairRequest(fromDeviceWithID deviceId: String!) {
