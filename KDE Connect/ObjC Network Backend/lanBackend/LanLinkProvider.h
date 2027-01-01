@@ -45,7 +45,7 @@
         onFreePortStartingAt:(uint16_t)minPort
                        error:(NSError **)errPtr;
 
-- (void) finishAddingSocket:(GCDAsyncSocket*)sock forIdentityPacket:(NetworkPacket*)np;
+- (void) finishAddingSocket:(GCDAsyncSocket*)sock connectionNumber:(int64_t)connectionNumber forIdentityPacket:(NetworkPacket*)np;
 
 /// Closes a connection that didn't become a link, and forgets about it
 - (void)rejectSocket:(GCDAsyncSocket *)sock;

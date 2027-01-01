@@ -55,13 +55,15 @@
 @property (nonatomic) LanLinkProvider *lanLinkProvider;
 @property (nonatomic) NSString *deviceId;
 @property (nonatomic) NSInteger protocolVersion;
+@property (nonatomic) int64_t sentConnectionNumber;
 @end
 @implementation V8IdentityExchangeDelegate
-- (instancetype)init:(LanLinkProvider *)provider deviceId:(NSString *)deviceId protocolVersion:(NSInteger)protocolVersion {
+- (instancetype)init:(LanLinkProvider *)provider deviceId:(NSString *)deviceId protocolVersion:(NSInteger)protocolVersion sentConnectionNumber:(int64_t)sentConnectionNumber {
     if (self = [super init]) {
         _lanLinkProvider = provider;
         _deviceId = deviceId;
         _protocolVersion = protocolVersion;
+        _sentConnectionNumber = sentConnectionNumber;
     }
     return self;
 }
@@ -81,7 +83,9 @@
         [_lanLinkProvider rejectSocket:sock];
         return;
     }
-    [_lanLinkProvider finishAddingSocket:sock forIdentityPacket:secureIdentity];
+    int64_t connectionNumber = [LanLink combineSentConnectionNumber:_sentConnectionNumber
+                                                           received:[secureIdentity objectForKey:@"connectionNumber"]];
+    [_lanLinkProvider finishAddingSocket:sock connectionNumber:connectionNumber forIdentityPacket:secureIdentity];
 }
 - (void)socketDidDisconnect:(GCDAsyncSocket *)sock withError:(NSError *)err {
     [_lanLinkProvider removePendingSocket:sock];
@@ -102,6 +106,8 @@
 @property(nonatomic) NSMutableArray<GCDAsyncSocket *> *pendingSockets;
 // Only use from socketQueue. Times are in ns, monotonic
 @property(nonatomic) NSMutableDictionary<NSString *, NSNumber *> *lastTcpTimeByIp;
+// Same, but for the UDP packets that made us start a connection
+@property(nonatomic) NSMutableDictionary<NSString *, NSNumber *> *lastUdpTimeByIp;
 // Only use from socketQueue. The certificate each socket presented during its TLS handshake. Not
 // indexed by device id, because several sockets can claim the same id before we know who they are.
 @property(nonatomic) NSMapTable<GCDAsyncSocket *, id> *peerCertBySocket;
@@ -131,6 +137,7 @@
         _v8delegates = [NSMutableArray arrayWithCapacity:1];
         _pendingSockets=[NSMutableArray arrayWithCapacity:1];
         _lastTcpTimeByIp = [NSMutableDictionary dictionaryWithCapacity:1];
+        _lastUdpTimeByIp = [NSMutableDictionary dictionaryWithCapacity:1];
         _peerCertBySocket = [NSMapTable weakToStrongObjectsMapTable];
         self.connectedLinks = [NSMutableDictionary dictionaryWithCapacity:1];
         socketQueue=dispatch_queue_create("com.kde.org.kdeconnect.socketqueue", NULL);
@@ -385,6 +392,8 @@
         }
     }
 
+    [self recordUdpFromIp:host];
+
     socket.userData = np;
     NSError* error=nil;
     if (![socket connectToHost:host onPort:tcpPort error:&error]) {
@@ -408,6 +417,7 @@
     NSInteger targetProtocolVersion = [np integerForKey:@"protocolVersion"];
     [inp setInteger:targetProtocolVersion forKey:@"targetProtocolVersion"];
     [inp setObject:deviceId forKey:@"targetDeviceId"];
+    [inp setBool:YES forKey:@"supportsTieBreak"];
     NSData *inpData = [inp serialize];
     [socket writeData:inpData withTimeout:0 tag:PACKET_TAG_IDENTITY];
     
@@ -425,18 +435,41 @@
 }
 
 #pragma mark TCP Socket Delegate
-- (BOOL)rateLimitTcpByIp:(NSString *)host
+- (NSString *)normalizeIp:(NSString *)host
 {
     // Treat IPv4-mapped IPv6 addresses as IPv4
-    if ([host hasPrefix:@"::ffff:"]) {
-        host = [host substringFromIndex:[@"::ffff:" length]];
-    }
+    return [host hasPrefix:@"::ffff:"] ? [host substringFromIndex:[@"::ffff:" length]] : host;
+}
 
-    uint64_t now = clock_gettime_nsec_np(CLOCK_MONOTONIC_RAW);
-    NSSet<NSString *> *expired = [_lastTcpTimeByIp keysOfEntriesPassingTest:^BOOL(NSString *ip, NSNumber *time, BOOL *stop) {
+- (void)removeExpiredTimes:(NSMutableDictionary<NSString *, NSNumber *> *)lastTimeByIp now:(uint64_t)now
+{
+    NSSet<NSString *> *expired = [lastTimeByIp keysOfEntriesPassingTest:^BOOL(NSString *ip, NSNumber *time, BOOL *stop) {
         return now - [time unsignedLongLongValue] >= MILLIS_DELAY_BETWEEN_CONNECTIONS_FROM_SAME_IP * NSEC_PER_MSEC;
     }];
-    [_lastTcpTimeByIp removeObjectsForKeys:[expired allObjects]];
+    [lastTimeByIp removeObjectsForKeys:[expired allObjects]];
+}
+
+- (void)recordUdpFromIp:(NSString *)host
+{
+    uint64_t now = clock_gettime_nsec_np(CLOCK_MONOTONIC_RAW);
+    [self removeExpiredTimes:_lastUdpTimeByIp now:now];
+    if ([_lastUdpTimeByIp count] < MAX_TRACKED_CONNECTION_TIMES) {
+        _lastUdpTimeByIp[[self normalizeIp:host]] = @(now);
+    }
+}
+
+- (BOOL)hasRecentUdpFromIp:(NSString *)host
+{
+    [self removeExpiredTimes:_lastUdpTimeByIp now:clock_gettime_nsec_np(CLOCK_MONOTONIC_RAW)];
+    return host != nil && _lastUdpTimeByIp[[self normalizeIp:host]] != nil;
+}
+
+- (BOOL)rateLimitTcpByIp:(NSString *)host
+{
+    host = [self normalizeIp:host];
+
+    uint64_t now = clock_gettime_nsec_np(CLOCK_MONOTONIC_RAW);
+    [self removeExpiredTimes:_lastTcpTimeByIp now:now];
 
     if (_lastTcpTimeByIp[host]) {
         os_log_with_type(logger, OS_LOG_TYPE_INFO, "Discarding second TCP connection from %{mask.hash}@ received too quickly", host);
@@ -532,6 +565,13 @@
                 os_log_with_type(logger, OS_LOG_TYPE_ERROR,
                                 "Received a connection request for a protocol version that isn't mine: %ld",
                                 (long)targetProtocolVersion);
+                [self rejectSocket:sock];
+                return;
+            }
+
+            // We might be connecting to them already because of their UDP packet, and only the tie-break can handle simultaneous connections
+            if (![np boolForKey:@"supportsTieBreak"] && [self hasRecentUdpFromIp:[sock connectedHost]]) {
+                os_log_with_type(logger, OS_LOG_TYPE_INFO, "Discarding connection from %{mask.hash}@ received too quickly after an UDP packet", [sock connectedHost]);
                 [self rejectSocket:sock];
                 return;
             }
@@ -704,14 +744,21 @@
     NSInteger protocolVersion = [np integerForKey:@"protocolVersion"];
     NSString *deviceId = [np objectForKey:@"deviceId"];
     if (protocolVersion >= 8) {
-        V8IdentityExchangeDelegate *delegate = [[V8IdentityExchangeDelegate alloc] init:self deviceId:deviceId protocolVersion:protocolVersion];
+        int64_t sentNumber;
+        @synchronized (self.connectedLinks) {
+            sentNumber = [LanLink generateConnectionNumber:((LanLink *)self.connectedLinks[deviceId]).connectionNumber];
+        }
+        V8IdentityExchangeDelegate *delegate = [[V8IdentityExchangeDelegate alloc] init:self deviceId:deviceId protocolVersion:protocolVersion sentConnectionNumber:sentNumber];
         [self.v8delegates addObject:delegate];
         NetworkPacket *myIdentity = [NetworkPacket createIdentityPacket];
+        if (sentNumber != 0) {
+            [myIdentity setObject:@(sentNumber) forKey:@"connectionNumber"];
+        }
         [sock writeData:[myIdentity serialize] withTimeout:0 tag:PACKET_TAG_IDENTITY];
         [sock setDelegate:delegate]; // the delegate will call finishAddingSocket
         [sock readDataToData:[GCDAsyncSocket LFData] withTimeout:-1 maxLength:MAX_IDENTITY_PACKET_SIZE tag:0];
     } else {
-        [self finishAddingSocket:sock forIdentityPacket:np];
+        [self finishAddingSocket:sock connectionNumber:0 forIdentityPacket:np];
     }
 }
 
@@ -725,7 +772,7 @@
     }];
 }
 
-- (void) finishAddingSocket:(GCDAsyncSocket*)sock forIdentityPacket:(NetworkPacket*)np
+- (void) finishAddingSocket:(GCDAsyncSocket*)sock connectionNumber:(int64_t)connectionNumber forIdentityPacket:(NetworkPacket*)np
 {
     [self enableNoDelay:sock];
 
@@ -746,7 +793,7 @@
     @synchronized (self.connectedLinks) {
         link = (LanLink *)self.connectedLinks[deviceId];
         if (!link) {
-            link = [[LanLink alloc] init:sock deviceInfo:deviceInfo];
+            link = [[LanLink alloc] init:sock connectionNumber:connectionNumber deviceInfo:deviceInfo];
             self.connectedLinks[deviceId] = link;
             isNewLink = YES;
         }
@@ -757,7 +804,14 @@
             [self rejectSocket:sock];
             return;
         }
-        [link setSocket:sock];
+        if ([link shouldKeepCurrentConnection:connectionNumber]) {
+            os_log_with_type(logger, OS_LOG_TYPE_INFO,
+                             "Both devices connected at the same time, keeping the current connection to %{mask.hash}@",
+                             deviceId);
+            [self rejectSocket:sock];
+            return;
+        }
+        [link setSocket:sock connectionNumber:connectionNumber];
         // reuse existing link once socket secures
         [[self _linkProviderDelegate] onDeviceIdentityUpdatePacketReceived:deviceInfo];
     } else {

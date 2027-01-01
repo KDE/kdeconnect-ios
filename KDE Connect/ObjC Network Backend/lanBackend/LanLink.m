@@ -42,6 +42,9 @@
 #define CHUNK_SIZE (1024 * 32)
 #define MAX_UNPAIRED_PACKET_SIZE (64 * 1024)
 
+#define MAX_CONNECTION_NUMBER ((1LL << 53) - 1) // Larger integers aren't exact in JSON
+#define MAX_CONNECTION_NUMBER_STEP (1U << 31)
+
 @interface LanLink()
 {
     uint16_t _payloadPort;
@@ -75,6 +78,7 @@
 @synthesize _fileServerSocket;
 
 - (LanLink *) init:(GCDAsyncSocket*)socket
+  connectionNumber:(int64_t)connectionNumber
         deviceInfo:(DeviceInfo*)deviceInfo
 {
     if (self = [super init:deviceInfo])
@@ -82,7 +86,7 @@
         logger = os_log_create([NSString kdeConnectOSLogSubsystem].UTF8String,
                                NSStringFromClass([self class]).UTF8String);
         _pendingPairNP=nil;
-        [self setSocket:socket];
+        [self setSocket:socket connectionNumber:connectionNumber];
         
         _socketsForOutgoingPayload = [NSMutableArray arrayWithCapacity:1];
         _pendingOutgoingItems = [NSMutableArray arrayWithCapacity:1];
@@ -196,12 +200,13 @@
     return YES;
 }
 
-- (void)setSocket:(GCDAsyncSocket *)newSocket {
+- (void)setSocket:(GCDAsyncSocket *)newSocket connectionNumber:(int64_t)newConnectionNumber {
     if (_socket) {
         _socket.delegate = nil;
         [_socket disconnect];
     }
     _socket = newSocket;
+    _connectionNumber = newConnectionNumber;
     [_socket setDelegate:self];
     os_log_with_type(logger, OS_LOG_TYPE_INFO,
                      "new lan link socket for device:%{mask.hash}@ configured",
@@ -216,6 +221,27 @@
     BOOL isPaired = [(Device *)self.linkDelegate isPaired];
     NSUInteger maxLength = isPaired ? MAX_PACKET_SIZE : MAX_UNPAIRED_PACKET_SIZE;
     [_socket readDataToData:[GCDAsyncSocket LFData] withTimeout:-1 maxLength:maxLength tag:PACKET_TAG_NORMAL];
+}
+
+- (BOOL)shouldKeepCurrentConnection:(int64_t)newConnectionNumber {
+    return [_socket isConnected] && newConnectionNumber != 0 && _connectionNumber > newConnectionNumber;
+}
+
++ (int64_t)generateConnectionNumber:(int64_t)currentNumber {
+    int64_t number = currentNumber + 1 + arc4random_uniform(MAX_CONNECTION_NUMBER_STEP);
+    return number <= MAX_CONNECTION_NUMBER ? number : 0;
+}
+
++ (int64_t)combineSentConnectionNumber:(int64_t)sent received:(id)received {
+    // Booleans are also a NSNumber
+    if (![received isKindOfClass:[NSNumber class]] || CFGetTypeID((__bridge CFTypeRef)received) == CFBooleanGetTypeID()) {
+        return 0;
+    }
+    double value = [received doubleValue]; // Exact for all the valid numbers
+    if (sent <= 0 || !(value >= 1 && value <= MAX_CONNECTION_NUMBER) || value != floor(value)) {
+        return 0;
+    }
+    return MAX(sent, (int64_t)value);
 }
 
 - (void) disconnect
